@@ -8,7 +8,8 @@ const MAX = 200000;
 export async function readPdf(file, say) {
   const pdf = await import('../lib/pdf/pdf.min.mjs');
   pdf.GlobalWorkerOptions.workerSrc = new URL('../lib/pdf/pdf.worker.min.mjs', import.meta.url).href;
-  const doc = await pdf.getDocument({ data: await file.arrayBuffer(), cMapUrl: new URL('../lib/pdf/cmaps/', import.meta.url).href, cMapPacked: true, isEvalSupported: false }).promise;
+  const job = pdf.getDocument({ data: await file.arrayBuffer(), cMapUrl: new URL('../lib/pdf/cmaps/', import.meta.url).href, cMapPacked: true, isEvalSupported: false });
+  const doc = await job.promise;
   const pages = [];
   for (let i = 1; i <= Math.min(doc.numPages, 200); i++) {
     say?.(`Reading page ${i} of ${doc.numPages}…`);
@@ -16,7 +17,7 @@ export async function readPdf(file, say) {
     for (const it of c.items) { if (!('str' in it)) continue; if (y !== null && Math.abs(it.transform[5] - y) > 14) s += '\n'; s += it.str + (it.hasEOL ? '\n' : ''); y = it.transform[5]; }
     pages.push(s.trim());
   }
-  await doc.destroy(); return pages.join('\n\n').trim();
+  await job.destroy(); return pages.join('\n\n').trim();
 }
 export async function readPhoto(file, lang, say) {
   const T = (await import('../lib/ocr/tesseract.esm.min.js')).default; const at = (p) => new URL(`../lib/ocr/${p}`, import.meta.url).href;

@@ -30,7 +30,7 @@ function bubble(m, i) {
   <details class="think" ${m.think ? '' : 'hidden'}><summary>How it worked this out</summary><div>${block(m.think || '')}</div></details><div class="body">${m.text ? block(m.text) : live && i === C.msgs.length - 1 ? '<p class="wait">Thinking<span>…</span></p>' : ''}</div>${madeCard(m, i)}
   ${m.cut ? '<p class="soft">The reply reached its length limit. Ask it to continue, or choose Detailed in Options.</p>' : ''}${u ? `<p class="soft">${u}.</p>` : ''}
   ${m.offline ? `<div class="row">${btn('Turn on the AI', 'ai-page', { k: 'main', i: 'chip' })}${m.used?.[0] ? btn('Practise this', 'topic-practice', { v: m.used[0] }) : ''}</div>` : ''}
-  ${!m.offline && !m.fixed && m.text && !(live && i === C.msgs.length - 1) ? `<div class="tools">${btn('Copy', 'm-copy', { v: i })}${can.speak ? btn('Read aloud', 'm-say', { v: i }) : ''}${btn('Save to notes', 'm-note', { v: i })}${last ? btn('Try again', 'm-again') : ''}</div>${last ? `<div class="chips">${[['simpler', 'Make it simpler'], ['more', 'Go deeper'], ['example', 'Another example'], ['check', 'Double-check this'], ['test', 'Test me on this']].map(([k, l]) => btn(l, 'm-follow', { v: k })).join('')}</div>` : ''}` : ''}</article>`;
+  ${!m.offline && !m.fixed && !m.made && m.text && !(live && i === C.msgs.length - 1) ? `<div class="tools">${btn('Copy', 'm-copy', { v: i })}${can.speak ? btn('Read aloud', 'm-say', { v: i }) : ''}${btn('Save to notes', 'm-note', { v: i })}${last ? btn('Try again', 'm-again') : ''}</div>${last ? `<div class="chips">${[['simpler', 'Make it simpler'], ['more', 'Go deeper'], ['example', 'Another example'], ['check', 'Double-check this'], ['test', 'Test me on this']].map(([k, l]) => btn(l, 'm-follow', { v: k })).join('')}</div>` : ''}` : ''}</article>`;
 }
 const modeGrid = () => GROUPS.map((g) => `<fieldset class="modes"><legend>${g}</legend>${Object.entries(MODES).filter(([, m]) => m.group === g).map(([k, m]) => `<button type="button" class="mode ${C.mode === k ? 'on' : ''}" data-do="mode" data-v="${k}" aria-pressed="${C.mode === k}"><b>${m.name}</b><small>${m.hint}</small></button>`).join('')}</fieldset>`).join('');
 
@@ -47,7 +47,7 @@ routes.tutor = { title: 'Tutor', async view() {
   if (queued) { const q = queued; queued = null; send(q.text, q); } else if (ai.status === 'off' && state.model && !routes.tutor.tried) { routes.tutor.tried = true; downloaded(state.model).then((y) => y && ai.status === 'off' && load(state.model, opts().long)); }
 } };
 const attached = () => (attach ? `<span class="tag">${esc(attach.title)} ${btn('', 'detach', { i: 'close', t: 'Remove this note', k: 'icon small' })}</span>` : '');
-const end = () => { const l = $('#log'); if (l) l.scrollTop = l.scrollHeight; };
+const end = () => { const l = $('#log'); if (l && C.msgs.length) l.scrollTop = l.scrollHeight; };
 const keepChat = async () => { C.at = Date.now(); const { draft, ...c } = C; await db.put('chats', c); };
 
 // Opens the tutor with something to do straight away. Used all over the app.
@@ -64,7 +64,7 @@ function lessonReply(text, topic) {
   const hits = topic && BY_ID[topic] ? [{ topic: BY_ID[topic] }] : search(text, state.tracks, 2);
   if (!hits.length) return { text: 'I could not find a lesson that matches. Try the name of a topic, such as **photosynthesis** or **quadratics**.\n\nTurn on the AI to ask about anything.', used: [] };
   const t = hits[0].topic;
-  return { text: `This comes from the lesson **${t.title}**.\n\n${t.notes.map((n) => `- ${n.text}`).join('\n')}\n\n**Example:** ${t.example.q.join(' ')}\n${t.example.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}`, used: hits.map((h) => h.topic.id) };
+  return { text: `This comes from the lesson **${t.title}**.\n\n${t.notes.map((n) => `- ${n.text}`).join('\n')}\n\n**Example:** ${t.example.q.join(' ')}\n${t.example.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}`, used: hits.filter((h) => !h.score || h.score > hits[0].score * 0.6).map((h) => h.topic.id) };
 }
 function cleanMade(kind, d) {
   const s = (x) => String(x ?? '').trim(); const title = s(d.title).slice(0, 100) || 'Untitled';
@@ -111,7 +111,7 @@ async function send(text, x = {}) {
     reply.used = b.used.map((t) => t.id); reply.notes = [...new Set(notes.map((n) => n.title))];
     const r = await chat(b.messages, { ...b, think: o.think, onText: (t) => { reply.text = t.text; reply.think = t.think; paint.text(); } });
     reply.text = r.text || (r.think ? 'I used all my space on thinking. Ask again with a simpler question, or turn off **Think before answering**.' : 'I have no answer for that. Try asking in another way.'); reply.think = r.think; reply.cut = r.end === 'length' && !!r.text;
-  } catch (e) { console.error(e); reply.text ||= `The reply stopped. ${ai.error || 'Try again, or choose a smaller AI if this keeps happening.'}`; }
+  } catch (e) { console.warn(e); reply.text ||= `The reply stopped. ${ai.error || 'Try again, or choose a smaller AI if this keeps happening.'}`; }
   finally { if (live !== reply) return; live = null; C === stay && await keepChat(); if (location.hash === '#/tutor' || location.hash.startsWith('#/tutor')) { await render(true); end(); } const s = $('#say'); if (s) s.textContent = 'The tutor has replied.'; if (o.speak && reply.text && !reply.offline) speak(reply.text); }
 }
 const pieces = (n, m) => { const f = m.essay ? [] : [{ title: n.title, id: n.id, text: n.text.slice(0, opts().long ? 9000 : 3000) }]; return f; };
@@ -139,7 +139,7 @@ actions['made-cards'] = async (el) => { const d = C.msgs[el.dataset.v].made; (st
 actions['made-map'] = async (el) => { const d = C.msgs[el.dataset.v].made; await saveNote(`Mind map: ${d.title}`, d.items.map((b) => `${b.title}\n${b.points.map((p) => `- ${p}`).join('\n')}`).join('\n\n')); toast('Saved to My notes.'); };
 actions.modes = () => sheet('Choose what the tutor does', modeGrid());
 actions.mode = (el) => { if (live) return; C.mode = el.dataset.v; $('#sheet')?.close(); render(true).then(() => $('#msg')?.focus()); };
-actions['chat-new'] = () => { if (live) { toast('Wait for the current reply to finish.'); return; } C = blank(C.mode); attach = null; render(); };
+actions['chat-new'] = () => { if (live) { toast('Wait for the current reply to finish.'); return; } C = blank(); attach = null; render(); };
 actions.photo = () => photoSheet((t) => { C.draft = [C.draft, t].filter(Boolean).join('\n'); render(true); });
 actions.attach = async () => { const ns = await db.all('notes'); sheet('Use one of my notes', ns.length ? `<ul class="list">${ns.map((n) => `<li><button type="button" data-do="attach-this" data-v="${esc(n.id)}"><span>${esc(n.title)}</span></button></li>`).join('')}</ul>` : '<p>You have no notes yet.</p><a class="b main" href="#/notes">Add notes</a>'); };
 actions['attach-this'] = async (el) => { attach = await db.get('notes', el.dataset.v); $('#sheet').close(); $('#attached').innerHTML = attached(); $('#msg').focus(); };
@@ -169,7 +169,7 @@ routes.ai = { title: 'AI', nav: 'tutor', async view() {
   return `<a class="up" href="#/tutor">${icon('back')}Tutor</a><h1 tabindex="-1">Choose your AI</h1><p class="lead">The AI runs on your device. You download it once, it is free, and it works offline afterwards. What you type stays with you.</p>
   ${d.ok ? '' : `<div class="notice"><strong>The AI cannot run here.</strong> ${esc(d.why)} Lessons, practice and lesson answers in the tutor still work.</div>`}<div id="ai-now">${nowBox()}</div>
   <p>Bigger AIs give better answers but need a stronger device. Use Wi-Fi for the download.</p>
-  <ul class="models">${MODELS.map((m) => { const no = !d.ok || (m.f16 && !d.f16) || (d.phone && m.mem > 2); return `<li class="${m.id === d.best && d.ok ? 'best' : ''}"><div><h2>${m.name}${m.id === d.best && d.ok ? ' <em>Best for this device</em>' : ''}</h2><p>${m.for}</p><small>${m.real}. Download about ${m.dl} GB, uses about ${m.mem} GB of memory.</small></div><div class="row">${ai.model === m.id && ai.status === 'ready' ? btn('Turn off', 'ai-off') : btn(have[m.id] ? 'Turn on' : `Download ${m.dl} GB`, 'ai-on', { v: m.id, k: m.id === d.best ? 'main' : '', off: no })}${have[m.id] ? btn('Delete', 'ai-del', { v: m.id, k: 'quiet-danger' }) : ''}</div>${no && d.ok ? '<small class="soft">Too big for this device.</small>' : ''}</li>`; }).join('')}</ul>`;
+  <ul class="models">${[...MODELS].sort((a, b) => (b.id === d.best) - (a.id === d.best)).map((m) => { const no = !d.ok || (m.f16 && !d.f16) || (d.phone && m.mem > 2); return `<li class="${m.id === d.best && d.ok ? 'best' : ''}"><div><h2>${m.name}${m.id === d.best && d.ok ? ' <em>Best for this device</em>' : ''}</h2><p>${m.for}</p><small>${m.real}. Download about ${m.dl} GB, uses about ${m.mem} GB of memory.</small></div><div class="row">${ai.model === m.id && ai.status === 'ready' ? btn('Turn off', 'ai-off') : btn(have[m.id] ? 'Turn on' : `Download ${m.dl} GB`, 'ai-on', { v: m.id, k: m.id === d.best ? 'main' : '', off: no })}${have[m.id] ? btn('Delete', 'ai-del', { v: m.id, k: 'quiet-danger' }) : ''}</div>${no && d.ok ? '<small class="soft">Too big for this device.</small>' : ''}</li>`; }).join('')}</ul>`;
 }, after() { let was = ai.status; onLeave(onChange(() => { const n = $('#ai-now'); if (n) n.innerHTML = nowBox(); if (was !== ai.status) { was = ai.status; if (ai.status === 'ready' || ai.status === 'off') render(true); } })); } };
 const nowBox = () => ai.status === 'loading' ? `<div class="notice" role="status"><strong>${byId(ai.model).name}</strong> ${esc(ai.text)} ${ai.pct}%<progress max="100" value="${ai.pct}"></progress><p>Keep this page open. You can use other parts of the app while you wait.</p>${btn('Cancel', 'ai-off')}</div>` : ai.status === 'error' ? `<div class="notice bad" role="alert"><strong>That did not work.</strong> ${esc(ai.error)}</div>` : ai.status === 'ready' ? `<div class="notice good" role="status"><strong>${byId(ai.model).name} is on.</strong> ${ai.speed ? `It last wrote about ${ai.speed} word pieces a second. ` : ''}<a href="#/tutor">Go to the tutor</a></div>` : '';
 actions['ai-on'] = async (el) => { const m = byId(el.dataset.v); if (!(await downloaded(m.id)) && !(await ask(`Download ${m.name}?`, `This downloads about ${m.dl} GB from Hugging Face, a public library of AI models. Use Wi-Fi if you can.`, 'Download'))) return; state.model = m.id; save(); scrollTo({ top: 0 }); load(m.id, opts().long); };
