@@ -1,0 +1,435 @@
+# e-tense | Grammar | Tenses and verb forms | 时态与动词形式 | 時制と動詞の形 | p s o g j
+## notes
+- **Simple past** for finished time: "I **saw** her yesterday."
+- **Present perfect** links the past to now: "I **have seen** her twice." Do not use it with *yesterday* or *last week*.
+- **Past perfect** is the earlier of two past events: "The train **had left** when we arrived."
+- After **to**, **did** and modal verbs (can, must, should), use the **base form**.
+- After a preposition, use **-ing**: "good at **swimming**".
+- With **since** use a starting point. With **for** use a length of time.
+## example
+Correct this: "She didn't went to school since Monday."
+1. *Since Monday* links the past to now, so use the present perfect.
+2. The past participle of *go* is *gone*, or *been* for attending a place.
+3. **"She hasn't been to school since Monday."**
+## watch
+- "Did he **went**?" should be "Did he **go**?"
+- "I look forward to **meet** you" should be "to **meeting** you". Here *to* is a preposition.
+## cards
+Verb form after "did" :: Base form
+Since or for: "___ three years" :: For
+Past participle of "write" :: Written
+## terms
+present perfect | 现在完成时 | 現在完了
+past participle | 过去分词 | 過去分詞
+## quiz
+? By the time the police arrived, the thief ___.
+= had escaped
+- has escaped
+- escapes
+- was escape
+! The escape came before another past event, so use the past perfect.
+? She ___ in Osaka since 2019.
+= has lived
+- lived
+- is living
+- lives
+! *Since 2019* runs up to now.
+? He is interested in ___ photographs.
+= taking
+- take
+- to take
+- took
+! Use -ing after the preposition *in*.
+? If I ___ you, I would apologise.
+= were
+- am
+- will be
+- have been
+! An unreal present condition uses the past form, and *were* is the formal choice.
+? The letters ___ yesterday.
+= were posted
+- posted
+- have been posted
+- are posted
+! Letters do not post themselves, so use the passive, in the simple past for *yesterday*.
+
+# e-sva | Grammar | Subject–verb agreement | 主谓一致 | 主語と動詞の一致 | p s o g j
+## notes
+- Find the **real subject** and ignore the words between it and the verb: "The **box** of apples **is** heavy."
+- **Each, every, everyone, nobody** take a **singular** verb.
+- **Either…or / neither…nor:** the verb agrees with the **nearer** noun.
+- **Along with, together with, as well as** do **not** change the subject.
+- Uncountable nouns (information, furniture, advice) take a **singular** verb.
+- "**A number of** students **are**", but "**the number of** students **is**".
+## example
+Choose: "The teacher, together with her students, (is / are) here."
+1. *Together with her students* is extra information.
+2. The subject is *the teacher*, which is singular.
+3. **is**
+## watch
+- "One of my friends **are**" should be "**is**". The subject is *one*.
+- "Informations" is not a word. Say "pieces of information".
+## cards
+"Everyone ___ ready" (is/are) :: is
+"Neither he nor his brothers ___ here" (was/were) :: were
+"The number of cars ___ rising" (is/are) :: is
+## terms
+subject | 主语 | 主語
+singular / plural | 单数 / 复数 | 単数 / 複数
+## quiz
+? One of the windows ___ broken.
+= is
+- are
+- were
+- have been
+! The subject is *one*.
+? A number of pupils ___ absent today.
+= are
+- is
+- was
+- has been
+! *A number of* means *several*, so it is plural.
+? The furniture in these rooms ___ new.
+= is
+- are
+- were
+- have been
+! *Furniture* is uncountable.
+? Neither the players nor the coach ___ happy.
+= was
+- were
+- are
+- have been
+! The nearer noun is *the coach*, which is singular.
+
+# e-join | Grammar | Joining and changing sentences | 句子合并与转换 | 文の結合と書き換え | p s o g j
+## notes
+- **Although / even though** + clause. **Despite / in spite of** + noun or -ing. Never use *although* and *but* together.
+- **Unless** means **if not**.
+- **Who** for people, **which** for things, **whose** for belonging.
+- Reported speech: move the tense back and change time words. "I am tired," he said → He said that he **was** tired.
+- Active to passive: the object becomes the subject, with **be + past participle**.
+- "**No sooner had** he left **than** it rained." Notice the word order.
+## example
+Join with *despite*: "It rained heavily. They finished the match."
+1. *Despite* needs a noun or -ing form.
+2. Turn "It rained heavily" into "the heavy rain".
+3. **"Despite the heavy rain, they finished the match."**
+## watch
+- "Despite it rained" is wrong. Use "Despite the rain" or "Although it rained".
+- In reported questions, use statement order: He asked where I **was** (not "where was I").
+## cards
+Unless means :: If not
+Despite is followed by :: A noun or an -ing form
+"Tomorrow" in reported speech becomes :: The next day / the following day
+## terms
+relative pronoun | 关系代词 | 関係代名詞
+reported speech | 间接引语 | 間接話法
+passive voice | 被动语态 | 受動態
+## quiz
+? ___ he was ill, he sat the exam.
+= Although
+- Despite
+- But
+- In spite of
+! *He was ill* is a full clause, so use *although*.
+? "Where do you live?" she asked me. → She asked me
+= where I lived.
+- where did I live.
+- where do I live.
+- where I live?
+! Use statement order and move the tense back.
+? You will miss the bus ___ you leave now.
+= unless
+- if
+- because
+- although
+! It means *if you do not leave now*.
+? The girl ___ bicycle was stolen is my cousin.
+= whose
+- who
+- which
+- whom
+! The bicycle belongs to her.
+
+# e-vocab | Vocabulary | Vocabulary in context and cloze | 词汇与完形填空 | 語彙と空所補充 | p s o a g j
+## notes
+- Read the **whole passage once** before filling any blank.
+- Look for clues: **contrast** (but, however, yet), **cause** (because, so) and **examples** (such as).
+- Use word parts: *un-, mis-, re-, anti-* and *-less, -ful, -tion*.
+- Learn **collocations**, words that go together: **make** a mistake, **do** homework, **heavy** rain, **take** responsibility.
+- Check tone: *slim* is kind, *skinny* is not. This is **connotation**.
+- After choosing, read the sentence again with your answer in place.
+## example
+"The path looked safe, but it was in fact ___."
+1. *But* signals a contrast with *safe*.
+2. *In fact* confirms an opposite.
+3. A word like **dangerous** or **treacherous** fits.
+## watch
+- *Affect* is usually a verb, *effect* is usually a noun.
+- Choosing a word with the right meaning but the wrong **part of speech**.
+## cards
+Affect or effect: "The rain had no ___" :: Effect
+Make or do: "___ a decision" :: Make
+Connotation means :: The feeling a word carries
+## terms
+collocation | 搭配 | コロケーション
+synonym | 同义词 | 同義語
+## quiz
+? The instructions were so ___ that nobody knew what to do.
+= ambiguous
+- precise
+- lucid
+- brief
+! Nobody understood, so the instructions were unclear.
+? Which sentence is correct?
+= Lack of sleep affects your memory.
+- Lack of sleep effects your memory.
+- Lack of sleep has an affect on your memory.
+- Lack of sleep affect your memory.
+! *Affect* is the verb here, and the subject is singular.
+? She was reluctant to speak. *Reluctant* means
+= unwilling
+- eager
+- unable
+- frightened
+! A reluctant person does not want to do something, though they could.
+? Choose the word with the most negative tone.
+= stingy
+- thrifty
+- careful with money
+- economical
+! *Stingy* criticises the person. *Thrifty* praises.
+
+# e-comp | Reading | Reading comprehension | 阅读理解 | 長文読解 | p s o a i g j
+## notes
+- Read the **questions first**, then the passage, then the questions again.
+- **Literal** questions: the answer is stated. **Inferential** questions: give your conclusion **plus the evidence**.
+- "In your own words" means **change the key words**, not the names or facts.
+- For "what does *it* refer to", put your answer back in the sentence to test it.
+- Match the **marks**: 2 marks usually need 2 separate points.
+- In multiple choice, watch for options that are **true but not in the text**, or **too extreme** (always, never, only).
+## example
+"Mr Tan glanced at his watch for the fifth time and tapped his foot." How did he feel?
+1. Repeated checking and tapping are clues.
+2. Feeling: **impatient**.
+3. Evidence: he looked at his watch **five times** and tapped his foot.
+## watch
+- Giving a feeling with no evidence.
+- Copying a long chunk and hoping the answer is inside it.
+## cards
+An inference needs :: A conclusion plus evidence from the text
+"In your own words" means :: Replace the key words of the text
+Warning words in multiple-choice options :: Always, never, only, all
+## terms
+inference | 推断 | 推論
+main idea | 主旨 | 要旨
+## quiz
+? "Lena's umbrella dripped in the hall as she peeled off her soaked coat." What can you infer?
+= It had been raining outside
+- Lena had been swimming
+- Lena had bought a new coat
+- The hall roof was leaking
+! A wet umbrella and coat together point to rain.
+? A question asks "Which statement is supported by the passage?" An option is true in real life but not mentioned. You should
+= reject it
+- choose it
+- choose it if it is the longest
+- leave the question blank
+! Only the passage counts as evidence.
+? "Few people visited the museum, and those who did rarely stayed long." The writer suggests the museum was
+= not very interesting to visitors
+- extremely crowded
+- closed to the public
+- free to enter
+! Few visitors and short stays both suggest a lack of interest.
+? What is the best first step for a "summarise the main idea" question?
+= Find what most paragraphs have in common
+- Copy the first sentence
+- Choose the most difficult word
+- Count the paragraphs
+! The main idea covers the whole text, not one detail.
+
+# e-summ | Writing | Summary writing | 摘要写作 | 要約 | s o a j
+## notes
+- Underline **only** points that answer the question.
+- Leave out **examples, repetition, quotations and opinions** that are not asked for.
+- **Join related points** in one sentence to save words.
+- Use your **own words** where you can, but never change the meaning.
+- Keep the writer's view. **Do not add yours.**
+- Check the **word limit** last.
+## example
+Shorten: "Many people, including students, office workers and retirees, find that walking every day helps them to feel calmer and sleep more soundly."
+1. Drop the list of examples.
+2. Keep the two benefits.
+3. **"Daily walking makes people calmer and improves their sleep."**
+## watch
+- Starting with "The passage is about". It wastes words.
+- Going over the limit. Words past it are often **not marked**.
+## cards
+What should you leave out of a summary? :: Examples, repetition and your own opinion
+How do you save words? :: Combine related points in one sentence
+What do you check last? :: The word limit and the meaning
+## terms
+summary | 摘要 | 要約
+paraphrase | 改写 | 言い換え
+## quiz
+? Which belongs in a summary of "reasons bees are declining"?
+= Pesticides weaken bees
+- One farmer named Joe keeps 12 hives
+- Bees are beautiful
+- Honey was eaten in ancient Egypt
+! Only this is a reason.
+? Best short form of "due to the fact that":
+= because
+- in spite of
+- in order to
+- owing to the fact
+! One word does the same job.
+? A summary should not include
+= your own opinion
+- the main points
+- linking words
+- paraphrased ideas
+! A summary reports the text only.
+
+# e-essay | Writing | Argument essays | 议论文写作 | 意見文・小論文 | s o a i g j
+## notes
+- Decide your **stand** first, and answer the **exact question**, including words like *always* and *in your society*.
+- Introduction: context, key terms, stand. Keep it short.
+- Body paragraph, **PEEL**: Point → Evidence → Explanation → Link to the question.
+- Include a **counter-argument** and explain why your view still holds. This lifts a grade.
+- Use **specific** examples: a place, a year, a named policy. "Many people" is weak.
+- Conclusion: answer the question directly. **No new points.**
+## example
+Question: "Should school uniforms be compulsory?" Write one PEEL paragraph plan.
+1. **Point:** uniforms reduce visible differences in wealth.
+2. **Evidence:** students cannot compare branded clothes in school.
+3. **Explanation:** this lowers pressure on poorer families and lets friendships form on other grounds.
+4. **Link:** so there is a good case for making them compulsory.
+## watch
+- Describing the topic instead of **arguing**.
+- Ignoring an absolute word. "Is it **always** wrong to lie?" needs an exception tested.
+## cards
+PEEL stands for :: Point, Evidence, Explanation, Link
+Where does the counter-argument help most? :: Before you explain why your view still holds
+What must a conclusion avoid? :: New points
+## terms
+thesis statement | 论点 | 主張
+evidence | 论据 | 根拠
+## quiz
+? Which is the strongest topic sentence for "Technology harms friendship"?
+= Constant notifications weaken friendship by breaking up real conversations.
+- Technology is used by many people today.
+- I will now talk about technology.
+- Friendship is important to everyone.
+! It makes one clear claim and links it to the question.
+? Which evidence is the most convincing?
+= A named study with its year and finding
+- "Everybody knows that…"
+- A guess about the future
+- A dictionary definition
+! It is specific and can be checked.
+? In "Is failure always useful?", the word that needs the most attention is
+= always
+- is
+- failure
+- useful
+! An absolute word is easiest to challenge, so the argument turns on it.
+? What does the "Explanation" part of PEEL do?
+= Shows how the evidence proves the point
+- Repeats the evidence
+- Starts a new point
+- Gives a definition
+! Markers look for the reasoning, not just the example.
+
+# e-narr | Writing | Story and descriptive writing | 记叙与描写 | 物語・描写文 | p s o g
+## notes
+- Plan five steps: **opening, build-up, problem, solution, ending**.
+- **Show, don't tell.** Not "He was scared" but "His hands shook as he reached for the door."
+- Start **close to the action**. Skip waking up and brushing teeth.
+- Use **the five senses**, but choose two or three strong details.
+- Use **strong verbs**: *crept, dashed, slammed* instead of *went, closed loudly*.
+- End with a **change**: what the character learned, lost or decided.
+## example
+Improve: "It was a hot day and I was tired."
+1. Pick a detail that shows heat and one that shows tiredness.
+2. **"My shirt clung to my back, and each step up the hill felt heavier than the last."**
+## watch
+- Ending with "It was all a dream."
+- Changing tense halfway. **Choose past tense and keep it.**
+## cards
+Show, don't tell means :: Use actions and details instead of naming the feeling
+Five parts of a story plan :: Opening, build-up, problem, solution, ending
+A strong ending shows :: How the character has changed
+## terms
+narrative | 记叙文 | 物語文
+description | 描写 | 描写
+## quiz
+? Which sentence best **shows** anger?
+= She slammed the book shut and turned her back on him.
+- She was very angry.
+- She felt angry and upset.
+- Her anger was great.
+! The actions let the reader work out the feeling.
+? Which opening pulls the reader in best?
+= The lift stopped between floors, and the lights went out.
+- One fine day, I woke up and brushed my teeth.
+- My name is Sam and this is my story.
+- In this composition I will write about a lift.
+! It starts at a tense moment.
+? Which verb best replaces "walked quietly"?
+= crept
+- marched
+- strolled
+- stamped
+! *Creep* means to move slowly and quietly.
+
+# e-lit | Reading | Literary and language analysis | 文学与语言分析 | 文学・言語分析 | s o a i
+## notes
+- **Metaphor** says one thing is another. **Simile** compares with *like* or *as*. **Personification** gives human qualities.
+- **Imagery** appeals to the senses. A **symbol** stands for a bigger idea.
+- **Tone** is the writer's attitude. **Mood** is the feeling created in the reader.
+- **Irony** is a gap between what is said or expected and what is true.
+- In non-fiction look for **purpose, audience, structure and word choice**.
+- Analyse in three moves: **name it → quote briefly → explain the effect**.
+## example
+Analyse: "The city swallowed him."
+1. Technique: **metaphor / personification**. The city acts like a creature.
+2. Key word: *swallowed*.
+3. Effect: he seems **small and helpless**, as if he vanishes into something vast.
+## watch
+- **Technique spotting** with no effect earns little.
+- "It makes the reader want to read on" is too vague. Say **what** the reader feels and **why**.
+## cards
+Simile or metaphor: "brave as a lion" :: Simile
+Tone is :: The writer's attitude
+Three moves of analysis :: Name it, quote it, explain the effect
+## terms
+metaphor | 隐喻 | 隠喩
+irony | 反讽 | 皮肉・アイロニー
+## quiz
+? "The wind whispered through the trees." This is
+= personification
+- a simile
+- irony
+- exaggeration
+! Whispering is something people do.
+? A fire station burns down. This is an example of
+= irony
+- a simile
+- alliteration
+- a metaphor
+! It is the opposite of what you would expect.
+? Which is the best analysis of the simile "her voice was like ice"?
+= It suggests she is cold and unfriendly, so the reader feels her distance
+- It is a simile because it uses "like"
+- It makes the sentence more interesting
+- It shows that she is outside in winter
+! It explains both the meaning and the effect.
+? An advert repeats "you" in every line. The main effect is to
+= speak to each reader directly
+- show the passage of time
+- hide the writer's purpose
+- make the text formal
+! Direct address builds a personal link with the audience.

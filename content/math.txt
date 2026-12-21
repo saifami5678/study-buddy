@@ -1,0 +1,956 @@
+# m-frac | Number | Fractions | 分数 | 分数 | p s
+## notes
+- To add or subtract, **make the denominators the same first**. $\frac{1}{3}+\frac{1}{4}=\frac{4}{12}+\frac{3}{12}=\frac{7}{12}$
+- To multiply, **multiply the tops, multiply the bottoms**, then simplify.
+- To divide, **keep the first, flip the second, multiply**: $\frac{3}{4}\div\frac{2}{5}=\frac{3}{4}\times\frac{5}{2}=\frac{15}{8}$
+- "**Of**" means multiply. "**Of the remainder**" means find what is left first.
+## example
+Ali spent $\frac{1}{3}$ of his money on a book and $\frac{1}{4}$ of the remainder on a pen. He had \$30 left. How much did he have at first?
+1. After the book, $1-\frac{1}{3}=\frac{2}{3}$ remains.
+2. The pen took $\frac{1}{4}$ of that, so he kept $\frac{3}{4}\times\frac{2}{3}=\frac{1}{2}$ of his money.
+3. $\frac{1}{2}$ is \$30, so he had **\$60** at first.
+## watch
+- Adding the denominators: $\frac{1}{3}+\frac{1}{4}$ is not $\frac{2}{7}$.
+- Taking a fraction of the total when the question says "of the remainder".
+## cards
+What do you do before adding fractions? :: Make the denominators the same
+How do you divide by a fraction? :: Flip the second fraction and multiply
+What does "of the remainder" tell you to do first? :: Work out what is left
+## terms
+numerator | 分子 | 分子
+denominator | 分母 | 分母
+## quiz
+? What is $\frac{2}{5}+\frac{1}{3}$?
+= $\frac{11}{15}$
+- $\frac{3}{8}$
+- $\frac{3}{15}$
+- $\frac{7}{15}$
+! The common denominator is 15: $\frac{6}{15}+\frac{5}{15}=\frac{11}{15}$.
+? What is $\frac{3}{4}\div\frac{1}{8}$?
+~ 6 | | (3/4)/(1/8)
+! Flip and multiply: $\frac{3}{4}\times 8=6$.
+? Mei read $\frac{2}{5}$ of a 200-page book on Monday and $\frac{1}{3}$ of the remainder on Tuesday. How many pages are left?
+~ 80 | pages | 200*(3/5)*(2/3)
+! After Monday, 120 pages remain. Tuesday takes 40, so 80 are left.
+? Which fraction is the largest?
+= $\frac{5}{6}$
+- $\frac{3}{4}$
+- $\frac{7}{9}$
+- $\frac{2}{3}$
+! Compare how far each is from 1. $\frac{5}{6}$ is only $\frac{1}{6}$ away, the smallest gap.
+? $\frac{3}{8}$ of a number is 27. What is the number?
+~ 72 | | 27/(3/8)
+! One eighth is $27\div 3=9$, so the whole is $9\times 8=72$.
+
+# m-ratio | Number | Ratio and percentage | 比与百分比 | 比と割合 | p s o
+## notes
+- A ratio compares **parts**. In $3:5$ there are 8 parts altogether.
+- To share an amount, **find one part first**, then multiply.
+- Percentage change $=\dfrac{\text{change}}{\text{original}}\times 100\%$. **Always divide by the original.**
+- A 20% increase means **multiply by 1.2**. A 20% decrease means **multiply by 0.8**.
+- To undo a percentage change, **divide** by the multiplier.
+## example
+A bag costs \$68 after a 15% discount. What was the original price?
+1. After the discount, \$68 is 85% of the original.
+2. Original $=68\div 0.85$.
+3. The original price was **\$80**.
+## watch
+- Adding 15% back to \$68. The 15% was of the original price, not the sale price.
+- Mixing units in a ratio. Change to the same unit first.
+## cards
+Percentage change formula? :: Change ÷ original × 100%
+Multiplier for a 12% increase? :: 1.12
+Multiplier for a 35% decrease? :: 0.65
+## terms
+ratio | 比 | 比
+percentage | 百分比 | 百分率
+## quiz
+? \$240 is shared between Amy and Ben in the ratio $3:5$. How much does Ben get?
+~ 150 | dollars | 240*5/8
+! There are 8 parts, so one part is \$30. Ben gets $5\times 30=150$.
+? A price rises from \$50 to \$60. What is the percentage increase?
+~ 20 | % | (60-50)/50*100
+! The change is 10 and the original is 50, so $\frac{10}{50}\times 100=20\%$.
+? A shirt costs \$42 after a 30% discount. What was the original price?
+~ 60 | dollars | 42/0.7
+! \$42 is 70% of the original: $42\div 0.7=60$.
+? A price goes up by 10%, then down by 10%. Compared with the start, it is now
+= 1% lower
+- the same
+- 1% higher
+- 10% lower
+! $1.1\times 0.9=0.99$, which is 1% less than the start.
+? The ratio of boys to girls is $4:7$. There are 12 more girls than boys. How many children are there?
+~ 44 | children | 12/3*11
+! The difference is 3 parts = 12, so one part is 4. There are $11\times 4=44$ children.
+
+# m-speed | Measurement | Speed, distance and time | 速度、距离与时间 | 速さ・距離・時間 | p s
+## notes
+- **Speed = distance ÷ time.** From this, distance = speed × time.
+- **Average speed = total distance ÷ total time.** It is not the average of the speeds.
+- Keep units matched: km with hours, or m with seconds.
+- To change km/h to m/s, **divide by 3.6**.
+## example
+A car travels 60 km at 60 km/h, then 60 km at 30 km/h. Find its average speed.
+1. First part takes 1 h. Second part takes 2 h.
+2. Total distance is 120 km and total time is 3 h.
+3. Average speed is $120\div 3=$ **40 km/h**, not 45 km/h.
+## watch
+- Averaging two speeds directly.
+- Writing 1 h 30 min as 1.3 h. It is **1.5 h**.
+## cards
+Average speed? :: Total distance ÷ total time
+Change 72 km/h to m/s :: 72 ÷ 3.6 = 20 m/s
+45 minutes in hours? :: 0.75 h
+## terms
+average speed | 平均速度 | 平均の速さ
+## quiz
+? A train travels 180 km in 2.5 hours. What is its speed in km/h?
+~ 72 | km/h | 180/2.5
+! $180\div 2.5=72$.
+? Change 90 km/h to m/s.
+~ 25 | m/s | 90/3.6
+! $90\div 3.6=25$.
+? Tom walks 3 km at 6 km/h and then runs 6 km at 12 km/h. What is his average speed in km/h?
+~ 9 | km/h | 9/(3/6+6/12)
+! Each part takes 0.5 h, so it is 9 km in 1 h.
+? Two cyclists start 45 km apart and ride towards each other at 12 km/h and 18 km/h. After how many hours do they meet?
+~ 1.5 | h | 45/(12+18)
+! The gap closes at $12+18=30$ km/h, so $45\div 30=1.5$ h.
+? How long is 2.25 hours?
+= 2 h 15 min
+- 2 h 25 min
+- 2 h 20 min
+- 2 h 5 min
+! 0.25 h is a quarter of an hour, which is 15 minutes.
+
+# m-area | Measurement | Area, circles and volume | 面积、圆与体积 | 面積・円・体積 | p s o
+## notes
+- Triangle: $\frac{1}{2}\times$ base $\times$ height. The height must be **perpendicular** to the base.
+- Circle: circumference $=2\pi r$, area $=\pi r^2$.
+- Prism or cylinder: volume = **area of cross-section × length**.
+- {s o} Cone or pyramid: volume $=\frac{1}{3}\times$ base area $\times$ height.
+- {s o} When lengths scale by $k$, **area scales by $k^2$ and volume by $k^3$**.
+## example
+Find the area of a quarter circle of radius 14 cm. Take $\pi=\frac{22}{7}$.
+1. Full circle: $\frac{22}{7}\times 14\times 14=616$ cm².
+2. A quarter of that is $616\div 4=$ **154 cm²**.
+## watch
+- Using the diameter in $\pi r^2$. **Halve it first.**
+- For the perimeter of a quarter circle, remember the two straight edges.
+## cards
+Area of a circle? :: πr²
+Volume of a cylinder? :: πr²h
+{s o} Lengths double. What happens to volume? :: It becomes 8 times as big
+## terms
+radius | 半径 | 半径
+volume | 体积 | 体積
+## quiz
+? A triangle has base 12 cm and height 7 cm. Find its area in cm².
+~ 42 | cm² | 0.5*12*7
+! $\frac{1}{2}\times 12\times 7=42$.
+? A circle has diameter 14 cm. Take $\pi=\frac{22}{7}$. Find its area in cm².
+~ 154 | cm² | 22/7*7*7
+! The radius is 7, so $\frac{22}{7}\times 49=154$.
+? A tank 50 cm by 40 cm by 30 cm is half full. How many litres of water does it hold?
+~ 30 | litres | 50*40*30/2/1000
+! $60\,000$ cm³ ÷ 2 = $30\,000$ cm³, and 1000 cm³ is 1 litre.
+? {s o} Two similar bottles have heights 10 cm and 20 cm. The small one holds 150 ml. How much does the large one hold in ml?
+~ 1200 | ml | 150*8
+! The length scale is 2, so volume scales by $2^3=8$.
+? Which gives the perimeter of a semicircle of radius $r$?
+= $\pi r+2r$
+- $\pi r$
+- $2\pi r$
+- $\pi r+r$
+! Half the circumference is $\pi r$, plus the straight diameter $2r$.
+
+# m-word | Number | Averages and problem sums | 平均数与应用题 | 平均と文章題 | p s
+## notes
+- **Average = total ÷ number.** So **total = average × number**.
+- Draw a **model** (bars) when a question compares two or more amounts.
+- **Constant total:** when A gives to B, the total does not change.
+- **Constant difference:** two people's ages always differ by the same amount.
+- Work **backwards** when you know the end but not the start.
+## example
+Ann has 3 times as many stickers as Bo. After Ann gives Bo 20, they have the same. How many did Ann have at first?
+1. Draw Ann as 3 units and Bo as 1 unit.
+2. To be equal, Ann gives away half the difference: 1 unit.
+3. 1 unit = 20, so Ann had $3\times 20=$ **60**.
+## watch
+- Averaging averages. Go back to the **totals**.
+- When Ann gives 20 to Bo, the **difference** drops by 40, not 20.
+## cards
+How do you get a total from an average? :: Average × number
+What stays the same as two people grow older? :: The difference in their ages
+A gives 10 to B. The gap changes by :: 20
+## terms
+average | 平均数 | 平均
+## quiz
+? The average of 4 numbers is 25. A fifth number, 40, is added. What is the new average?
+~ 28 | | (100+40)/5
+! The new total is 140, and $140\div 5=28$.
+? Tim is 8 and his mother is 36. In how many years will she be 3 times as old as him?
+~ 6 | years | (36-8)/2-8
+! The difference stays 28 = 2 units, so Tim is 14, which is 6 years later.
+? Jo spent half her money, then \$15, and had \$25 left. How much did she have at first, in dollars?
+~ 80 | dollars | (25+15)*2
+! Work backwards: $25+15=40$ is half, so she had \$80.
+? A farm has 20 chickens and cows with 56 legs in all. How many cows are there?
+~ 8 | cows | (56-40)/2
+! If all were chickens there would be 40 legs. The extra 16 legs come from cows with 2 more each.
+
+# m-linear | Algebra | Expressions and linear equations | 代数式与一次方程 | 式と一次方程式 | s o
+## notes
+- **Do the same thing to both sides** to keep an equation balanced.
+- Expand brackets by multiplying **every** term inside: $-2(x-3)=-2x+6$.
+- Clear fractions by multiplying through by the common denominator.
+- With inequalities, **flip the sign when you multiply or divide by a negative**.
+## example
+Solve $3(x-2)=x+8$.
+1. Expand: $3x-6=x+8$.
+2. Take $x$ from both sides: $2x-6=8$.
+3. Add 6 and halve: **$x=7$**.
+4. Check: $3(5)=15$ and $7+8=15$.
+## watch
+- Losing a minus sign when expanding $-(x-4)$. It is $-x+4$.
+- Forgetting to flip the sign in $-2x<6$. The answer is $x>-3$.
+## cards
+Expand −3(x − 4) :: −3x + 12
+When do you flip an inequality sign? :: When multiplying or dividing by a negative
+How do you check a solution? :: Put it back in the original equation
+## terms
+equation | 方程 | 方程式
+inequality | 不等式 | 不等式
+## quiz
+? Solve $5x-7=2x+11$. What is $x$?
+~ 6 | | (11+7)/(5-2)
+! $3x=18$, so $x=6$.
+? Expand and simplify $4(x+2)-3(x-1)$.
+= $x+11$
+- $x+5$
+- $x+7$
+- $7x+11$
+! $4x+8-3x+3=x+11$. Note that $-3\times -1=+3$.
+? Solve $\frac{x}{3}+\frac{x}{4}=7$. What is $x$?
+~ 12 | | 7/(1/3+1/4)
+! Multiply by 12: $4x+3x=84$, so $x=12$.
+? Solve $-2x<6$.
+= $x>-3$
+- $x<-3$
+- $x>3$
+- $x<3$
+! Dividing by $-2$ flips the sign.
+? The sum of three consecutive whole numbers is 72. What is the largest?
+~ 25 | | 72/3+1
+! $3n+3=72$ gives $n=23$, so the numbers are 23, 24, 25.
+
+# m-simul | Algebra | Simultaneous equations | 联立方程 | 連立方程式 | s o j
+## notes
+- Two unknowns need **two equations**.
+- **Elimination:** match the coefficients, then add or subtract.
+- **Substitution:** make one letter the subject and put it into the other equation. Use this when one equation is quadratic.
+- On a graph, the solution is **where the lines cross**.
+## example
+Solve $2x+3y=13$ and $x-y=-1$.
+1. From the second, $x=y-1$.
+2. Substitute: $2(y-1)+3y=13$, so $5y=15$.
+3. **$y=3$, $x=2$**.
+## watch
+- Subtracting a negative term wrongly.
+- Stopping after one letter. Find **both**.
+## cards
+When do you add the equations? :: When matching terms have opposite signs
+Best method when one equation is quadratic? :: Substitution
+What does no solution look like on a graph? :: Parallel lines
+## terms
+elimination | 消元法 | 加減法
+substitution | 代入法 | 代入法
+## quiz
+? $x+y=10$ and $x-y=4$. What is $x$?
+~ 7 | | (10+4)/2
+! Add the equations: $2x=14$.
+? $3x+2y=16$ and $x+2y=8$. What is $y$?
+~ 2 | | (8-(16-8)/2)/2
+! Subtract: $2x=8$, so $x=4$ and $2y=4$.
+? 2 pens and 3 rulers cost \$8. 4 pens and 1 ruler cost \$6. What does 1 ruler cost in dollars?
+~ 2 | dollars | (2*8-6)/5
+! Double the first: $4p+6r=16$. Subtract the second: $5r=10$.
+? $y=x+1$ meets $y=x^2-1$. What are the $x$ values?
+= $2$ and $-1$
+- $-2$ and $1$
+- $1$ and $2$
+- $0$ and $-1$
+! $x^2-1=x+1$ gives $x^2-x-2=0$, so $(x-2)(x+1)=0$.
+? The lines $y=2x+3$ and $y=2x-5$ have
+= no point in common
+- one point in common
+- two points in common
+- every point in common
+! They have the same gradient but different intercepts, so they are parallel.
+
+# m-index | Number | Indices, surds and standard form | 指数、根式与科学记数法 | 指数・平方根 | s o i g j
+## notes
+- $a^m\times a^n=a^{m+n}$ and $a^m\div a^n=a^{m-n}$. **Add when multiplying, subtract when dividing.**
+- $(a^m)^n=a^{mn}$, $a^0=1$, $a^{-n}=\frac{1}{a^n}$, $a^{\frac{1}{n}}=\sqrt[n]{a}$.
+- Standard form is $A\times 10^n$ with **$1\le A<10$**.
+- Rationalise by multiplying top and bottom: $\frac{1}{\sqrt{2}}=\frac{\sqrt{2}}{2}$.
+## example
+Evaluate $27^{\frac{2}{3}}$.
+1. The bottom of the power is the root: $\sqrt[3]{27}=3$.
+2. The top is the power: $3^2=$ **9**.
+## watch
+- $2^{-3}$ is $\frac{1}{8}$, not $-8$.
+- $\sqrt{a+b}$ is not $\sqrt{a}+\sqrt{b}$.
+## cards
+a⁰ :: 1 (when a is not 0)
+a to the power −n :: 1 ÷ aⁿ
+Simplify √50 :: 5√2
+## terms
+index / exponent | 指数 | 指数
+square root | 平方根 | 平方根
+## quiz
+? Evaluate $16^{\frac{3}{4}}$.
+~ 8 | | 16**0.75
+! The fourth root of 16 is 2, and $2^3=8$.
+? Simplify $\dfrac{x^5\times x^{-2}}{x^{4}}$.
+= $\frac{1}{x}$
+- $x$
+- $x^7$
+- $\frac{1}{x^{7}}$
+! $5-2-4=-1$, and $x^{-1}=\frac{1}{x}$.
+? Write $0.00047$ in standard form.
+= $4.7\times 10^{-4}$
+- $4.7\times 10^{-3}$
+- $47\times 10^{-5}$
+- $4.7\times 10^{4}$
+! Move the point 4 places right to get 4.7, so the power is $-4$.
+? Simplify $\sqrt{12}+\sqrt{27}$.
+= $5\sqrt{3}$
+- $\sqrt{39}$
+- $6\sqrt{3}$
+- $13\sqrt{3}$
+! $2\sqrt{3}+3\sqrt{3}=5\sqrt{3}$.
+? Solve $2^{x+1}=32$. What is $x$?
+~ 4 | | Math.log2(32)-1
+! $32=2^5$, so $x+1=5$.
+
+# m-quad | Algebra | Quadratics | 二次方程与函数 | 二次関数・二次方程式 | o i g j a
+## notes
+- To solve by factorising, **make one side zero first**.
+- Formula: $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$.
+- The **discriminant** $b^2-4ac$ counts real roots: positive gives 2, zero gives 1, negative gives none.
+- Completed square $a(x-h)^2+k$ shows the **turning point $(h,k)$**.
+- Sum of roots $=-\frac{b}{a}$, product of roots $=\frac{c}{a}$.
+## example
+Find the minimum of $y=x^2-6x+11$.
+1. Halve the $x$ coefficient: $(x-3)^2=x^2-6x+9$.
+2. So $y=(x-3)^2+2$.
+3. The minimum is **2, when $x=3$**.
+## watch
+- Dividing both sides by $x$. You lose the root $x=0$.
+- Reading the turning point of $(x-3)^2+2$ as $(-3,2)$. It is $(3,2)$.
+## cards
+What does b² − 4ac < 0 mean? :: No real roots
+Turning point of y = (x + 2)² − 5 :: (−2, −5)
+Sum of the roots of ax² + bx + c = 0 :: −b/a
+## terms
+discriminant | 判别式 | 判別式
+parabola | 抛物线 | 放物線
+## quiz
+? What is the larger root of $x^2-7x+10=0$?
+~ 5 | | (7+Math.sqrt(49-40))/2
+! $(x-2)(x-5)=0$, so the roots are 2 and 5.
+? For which value of $k$ does $x^2+6x+k=0$ have equal roots?
+~ 9 | | 36/4
+! $36-4k=0$, so $k=9$.
+? The turning point of $y=(x+4)^2-7$ is
+= $(-4,-7)$
+- $(4,-7)$
+- $(-4,7)$
+- $(4,7)$
+! The bracket is zero when $x=-4$, and then $y=-7$.
+? The roots of $2x^2-5x+1=0$ are $\alpha$ and $\beta$. What is $\alpha+\beta$?
+~ 2.5 | | 5/2
+! Sum of roots is $-\frac{b}{a}=\frac{5}{2}$.
+? Solve $x^2<9$.
+= $-3<x<3$
+- $x<3$
+- $x<-3$ or $x>3$
+- $x<\pm 3$
+! The curve $y=x^2-9$ is below the axis between its roots.
+
+# m-coord | Geometry | Coordinate geometry | 坐标几何 | 図形と方程式 | o i g j
+## notes
+- Gradient $m=\dfrac{y_2-y_1}{x_2-x_1}$.
+- Line: $y=mx+c$ or $y-y_1=m(x-x_1)$.
+- Parallel lines have **equal gradients**. Perpendicular gradients **multiply to $-1$**.
+- Distance $=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$. Midpoint: **average the coordinates**.
+- Circle, centre $(a,b)$: $(x-a)^2+(y-b)^2=r^2$.
+## example
+Find the line through $(2,5)$ perpendicular to $y=\frac{1}{2}x+1$.
+1. The gradient is $\frac{1}{2}$, so the perpendicular gradient is $-2$.
+2. $y-5=-2(x-2)$.
+3. **$y=-2x+9$**.
+## watch
+- Swapping $x$ and $y$ in the gradient formula.
+- Reading $r^2$ as $r$ in a circle equation.
+## cards
+Perpendicular gradient to 3/4 :: −4/3
+Midpoint of (2, 3) and (8, 7) :: (5, 5)
+Radius of x² + y² = 49 :: 7
+## terms
+gradient / slope | 斜率 | 傾き
+midpoint | 中点 | 中点
+## quiz
+? What is the gradient of the line through $(1,2)$ and $(4,11)$?
+~ 3 | | (11-2)/(4-1)
+! $\frac{9}{3}=3$.
+? What is the distance between $(1,2)$ and $(7,10)$?
+~ 10 | | Math.hypot(6,8)
+! $\sqrt{36+64}=10$.
+? Which line is perpendicular to $y=3x-1$?
+= $y=-\frac{1}{3}x+4$
+- $y=3x+4$
+- $y=\frac{1}{3}x+4$
+- $y=-3x+4$
+! $3\times -\frac{1}{3}=-1$.
+? The circle $(x-2)^2+(y+3)^2=25$ has
+= centre $(2,-3)$, radius 5
+- centre $(-2,3)$, radius 5
+- centre $(2,-3)$, radius 25
+- centre $(-2,3)$, radius 25
+! Each bracket is zero at the centre, and $r=\sqrt{25}$.
+
+# m-trig | Geometry | Pythagoras and trigonometry | 勾股定理与三角 | 三平方の定理と三角比 | s o i g j
+## notes
+- Right-angled triangle: **$a^2+b^2=c^2$**, where $c$ is the longest side.
+- **SOH CAH TOA**: $\sin=\frac{O}{H}$, $\cos=\frac{A}{H}$, $\tan=\frac{O}{A}$.
+- Any triangle, sine rule: $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}$. Use it when you know a **side and its opposite angle**.
+- Cosine rule: $a^2=b^2+c^2-2bc\cos A$. Use it for **two sides and the angle between**, or three sides.
+- Area $=\frac{1}{2}ab\sin C$.
+## example
+A triangle has sides 7 cm and 8 cm with $60^\circ$ between them. Find the third side.
+1. Two sides and the included angle, so use the cosine rule.
+2. $a^2=49+64-2(7)(8)(0.5)=57$.
+3. $a=\sqrt{57}\approx$ **7.55 cm**.
+## watch
+- Calculator in radians when the question is in degrees.
+- The sine rule can give **two** possible angles, $\theta$ and $180^\circ-\theta$.
+## cards
+sin 30° :: 1/2
+cos 60° :: 1/2
+tan 45° :: 1
+When do you use the cosine rule? :: Two sides and the angle between, or all three sides
+## terms
+sine rule | 正弦定理 | 正弦定理
+cosine rule | 余弦定理 | 余弦定理
+## quiz
+? A right-angled triangle has shorter sides 9 cm and 12 cm. How long is the hypotenuse in cm?
+~ 15 | cm | Math.hypot(9,12)
+! $81+144=225=15^2$.
+? A 10 m ladder makes $30^\circ$ with the ground. How high up the wall does it reach, in metres?
+~ 5 | m | 10*Math.sin(Math.PI/6)
+! $10\sin 30^\circ=5$.
+? In triangle ABC, $b=5$, $c=8$, $A=60^\circ$. What is $a$?
+~ 7 | | Math.sqrt(25+64-2*5*8*0.5)
+! $a^2=25+64-40=49$.
+? A triangle has sides 6 cm and 10 cm with $30^\circ$ between them. What is its area in cm²?
+~ 15 | cm² | 0.5*6*10*0.5
+! $\frac{1}{2}\times 6\times 10\times 0.5=15$.
+? You know all three sides and want an angle. Which rule fits?
+= Cosine rule
+- Sine rule
+- Pythagoras' theorem
+- SOH CAH TOA
+! With no angle known, only the cosine rule can start.
+
+# m-circle | Geometry | Circle theorems | 圆的性质 | 円の性質 | o g j
+## notes
+- Angle at the centre is **twice** the angle at the circumference on the same arc.
+- Angle in a semicircle is **$90^\circ$**.
+- Angles in the **same segment** are equal.
+- Opposite angles of a cyclic quadrilateral **add to $180^\circ$**.
+- A tangent meets the radius at **$90^\circ$**.
+- **Alternate segment theorem:** the angle between a tangent and a chord equals the angle in the opposite segment.
+## example
+O is the centre and angle AOB $=130^\circ$. C is on the major arc. Find angle ACB.
+1. Both angles stand on arc AB.
+2. The angle at the circumference is half: $130\div 2=$ **$65^\circ$**.
+## watch
+- Leaving out the **reason**. Exam marks need the theorem named.
+- Treating a quadrilateral as cyclic when one corner is the centre.
+## cards
+Angle in a semicircle? :: 90°
+Opposite angles of a cyclic quadrilateral? :: Add up to 180°
+Tangent and radius? :: Meet at 90°
+## terms
+tangent | 切线 | 接線
+cyclic quadrilateral | 圆内接四边形 | 円に内接する四角形
+## quiz
+? The angle at the centre is $148^\circ$. What is the angle at the circumference on the same arc, in degrees?
+~ 74 | ° | 148/2
+! It is half of $148^\circ$.
+? One angle of a cyclic quadrilateral is $82^\circ$. What is the opposite angle, in degrees?
+~ 98 | ° | 180-82
+! Opposite angles add to $180^\circ$.
+? AB is a diameter, C is on the circle and angle CAB $=35^\circ$. What is angle CBA, in degrees?
+~ 55 | ° | 180-90-35
+! Angle ACB is $90^\circ$, so $180-90-35=55$.
+? TA is a tangent at A and O is the centre. Angle OTA $=28^\circ$. What is angle AOT, in degrees?
+~ 62 | ° | 90-28
+! Angle OAT is $90^\circ$ because a tangent meets the radius at a right angle.
+
+# m-prob | Statistics | Probability | 概率 | 確率 | s o a i g j
+## notes
+- Probability $=\dfrac{\text{favourable outcomes}}{\text{total outcomes}}$, between 0 and 1.
+- **AND** for independent events: multiply. **OR** for mutually exclusive events: add.
+- In general $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
+- "**At least one**" is easiest as $1-P(\text{none})$.
+- Conditional: $P(A\mid B)=\dfrac{P(A\cap B)}{P(B)}$.
+## example
+A bag has 3 red and 5 blue balls. Two are drawn without replacement. Find P(both red).
+1. First red: $\frac{3}{8}$.
+2. Second red, with one gone: $\frac{2}{7}$.
+3. $\frac{3}{8}\times\frac{2}{7}=$ **$\frac{3}{28}$**.
+## watch
+- Forgetting to lower the total when there is **no replacement**.
+- Adding when events can happen together, which counts the overlap twice.
+## cards
+P(at least one) :: 1 − P(none)
+P(A given B) :: P(A and B) ÷ P(B)
+Independent events A and B: P(A and B) :: P(A) × P(B)
+## terms
+probability | 概率 | 確率
+independent events | 独立事件 | 独立な事象
+## quiz
+? Two fair dice are thrown. What is the probability that the total is 7?
+= $\frac{1}{6}$
+- $\frac{1}{12}$
+- $\frac{7}{36}$
+- $\frac{5}{36}$
+! There are 6 ways out of 36.
+? A fair coin is tossed 3 times. What is the probability of at least one head? Give a decimal.
+~ 0.875 | | 1-0.5**3
+! $1-\left(\frac{1}{2}\right)^3=\frac{7}{8}$.
+? $P(A)=0.5$, $P(B)=0.4$ and $P(A\cap B)=0.2$. What is $P(A\cup B)$?
+~ 0.7 | | 0.5+0.4-0.2
+! $0.5+0.4-0.2=0.7$.
+? $P(A\cap B)=0.12$ and $P(B)=0.3$. What is $P(A\mid B)$?
+~ 0.4 | | 0.12/0.3
+! $0.12\div 0.3=0.4$.
+? A box has 4 good and 2 faulty bulbs. Two are taken without replacement. What is the probability that both are good?
+= $\frac{2}{5}$
+- $\frac{4}{9}$
+- $\frac{1}{3}$
+- $\frac{2}{3}$
+! $\frac{4}{6}\times\frac{3}{5}=\frac{12}{30}=\frac{2}{5}$.
+
+# m-stats | Statistics | Averages and spread | 统计：平均与离散 | データの分析 | s o i g j
+## notes
+- **Mean** = total ÷ number. **Median** = middle value in order. **Mode** = most common.
+- **Total = mean × number.** This solves most "missing value" questions.
+- Range = highest − lowest. Interquartile range $=Q_3-Q_1$, which **ignores extreme values**.
+- **Standard deviation** measures spread about the mean. Smaller means **more consistent**.
+- Variance $=\dfrac{\sum x^2}{n}-\bar{x}^2$.
+- Correlation does **not** prove cause.
+## example
+The mean of 5 marks is 72. A sixth mark brings the mean to 74. Find the sixth mark.
+1. Old total: $5\times 72=360$.
+2. New total: $6\times 74=444$.
+3. Sixth mark: $444-360=$ **84**.
+## watch
+- Finding the median without putting the data in order.
+- Averaging two means when the groups have different sizes.
+## cards
+How do you find a total from a mean? :: Mean × number of values
+Which average is least affected by an extreme value? :: Median
+What does a small standard deviation mean? :: The data are consistent
+## terms
+median | 中位数 | 中央値
+standard deviation | 标准差 | 標準偏差
+## quiz
+? Find the median of 7, 3, 9, 4, 12.
+~ 7 | | [7,3,9,4,12].sort((a,b)=>a-b)[2]
+! In order: 3, 4, 7, 9, 12. The middle is 7.
+? The mean of 4 numbers is 15. Three of them are 10, 14 and 17. What is the fourth?
+~ 19 | | 60-41
+! The total is 60, and $60-41=19$.
+? Find the standard deviation of 2, 4, 4, 4, 5, 5, 7, 9.
+~ 2 | | (d=>Math.sqrt(d.reduce((s,x)=>s+(x-5)**2,0)/8))([2,4,4,4,5,5,7,9])
+! The mean is 5 and the squared differences total 32. $\sqrt{32\div 8}=2$.
+? Class A has mean 60, SD 5. Class B has mean 60, SD 12. Which is true?
+= Class A's marks are more consistent
+- Class B did better on average
+- Class A has more students
+- Class B's marks are closer together
+! The means are equal. The smaller SD means the marks are closer to the mean.
+? A group of 10 has mean 6 and a group of 30 has mean 8. What is the mean of all 40?
+~ 7.5 | | (60+240)/40
+! Totals are 60 and 240: $300\div 40=7.5$.
+
+# m-log | Functions | Exponentials and logarithms | 指数与对数 | 指数関数・対数関数 | o a i g j
+## notes
+- **$y=a^x$ means $x=\log_a y$.** A log is just a power.
+- $\log a+\log b=\log ab$, $\log a-\log b=\log\frac{a}{b}$, $\log a^n=n\log a$.
+- $\ln x$ is log base $e$, so $\ln e^x=x$ and $e^{\ln x}=x$.
+- Change of base: $\log_a b=\dfrac{\ln b}{\ln a}$.
+- You can only take the log of a **positive** number.
+## example
+Solve $\log_2 x+\log_2(x-2)=3$.
+1. Combine: $\log_2 x(x-2)=3$, so $x(x-2)=8$.
+2. $x^2-2x-8=0$ gives $x=4$ or $x=-2$.
+3. Reject $-2$, since its log does not exist. **$x=4$**.
+## watch
+- $\log(a+b)$ is **not** $\log a+\log b$.
+- Forgetting to reject values that make a log negative inside.
+## cards
+log₂ 8 :: 3
+ln 1 :: 0
+log a − log b :: log(a ÷ b)
+## terms
+logarithm | 对数 | 対数
+## quiz
+? Evaluate $\log_3 81$.
+~ 4 | | Math.log(81)/Math.log(3)
+! $3^4=81$.
+? Simplify $\log 50+\log 2$ (base 10).
+~ 2 | | Math.log10(100)
+! $\log(50\times 2)=\log 100=2$.
+? Solve $e^{2x}=9$.
+= $x=\ln 3$
+- $x=\ln 9$
+- $x=\frac{9}{2e}$
+- $x=2\ln 9$
+! $2x=\ln 9=2\ln 3$, so $x=\ln 3$.
+? Solve $\log_2(x+3)=5$. What is $x$?
+~ 29 | | 2**5-3
+! $x+3=2^5=32$.
+? A sample halves every 3 hours. What fraction remains after 12 hours?
+= $\frac{1}{16}$
+- $\frac{1}{4}$
+- $\frac{1}{8}$
+- $\frac{1}{12}$
+! There are 4 half-lives: $\left(\frac{1}{2}\right)^4$.
+
+# m-seq | Functions | Sequences and series | 数列 | 数列 | a i g j
+## notes
+- Arithmetic (AP): **add** $d$ each time. $u_n=a+(n-1)d$, $S_n=\frac{n}{2}[2a+(n-1)d]$.
+- Geometric (GP): **multiply** by $r$ each time. $u_n=ar^{n-1}$, $S_n=\dfrac{a(1-r^n)}{1-r}$.
+- Sum to infinity $S_\infty=\dfrac{a}{1-r}$ exists **only if $|r|<1$**.
+- For any series, $u_n=S_n-S_{n-1}$ when $n\ge 2$.
+## example
+An AP has $u_3=11$ and $u_8=31$. Find $S_{10}$.
+1. $5d=20$, so $d=4$ and $a=11-8=3$.
+2. $S_{10}=\frac{10}{2}[6+36]=$ **210**.
+## watch
+- Using $n$ instead of $n-1$ in the $n$th term.
+- Using $S_\infty$ without checking $|r|<1$.
+## cards
+nth term of an AP :: a + (n − 1)d
+nth term of a GP :: ar^(n−1)
+When does a GP have a sum to infinity? :: When |r| < 1
+## terms
+arithmetic sequence | 等差数列 | 等差数列
+geometric sequence | 等比数列 | 等比数列
+## quiz
+? An AP starts 5, 8, 11. What is the 20th term?
+~ 62 | | 5+19*3
+! $5+19\times 3=62$.
+? What is $1+2+3+\dots+100$?
+~ 5050 | | 100*101/2
+! $\frac{100}{2}(1+100)=5050$.
+? A GP has first term 12 and common ratio $\frac{1}{3}$. What is its sum to infinity?
+~ 18 | | 12/(1-1/3)
+! $12\div\frac{2}{3}=18$.
+? A GP starts 3, 6, 12. What is the sum of the first 6 terms?
+~ 189 | | 3*(2**6-1)
+! $\frac{3(2^6-1)}{2-1}=3\times 63=189$.
+? $S_n=n^2+2n$. What is $u_5$?
+~ 11 | | 35-24
+! $S_5-S_4=35-24=11$.
+
+# m-trigf | Functions | Trigonometric functions and identities | 三角函数与恒等式 | 三角関数 | o a i g j
+## notes
+- $180^\circ=\pi$ radians. Arc length $s=r\theta$, sector area $\frac{1}{2}r^2\theta$, **with $\theta$ in radians**.
+- $\sin^2\theta+\cos^2\theta=1$ and $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$.
+- $\sin 2\theta=2\sin\theta\cos\theta$, $\cos 2\theta=1-2\sin^2\theta=2\cos^2\theta-1$.
+- $y=a\sin bx+c$ has **amplitude $|a|$**, **period $\frac{2\pi}{b}$** and centre line $y=c$.
+- $a\sin\theta+b\cos\theta$ has maximum $\sqrt{a^2+b^2}$.
+## example
+Solve $2\sin\theta=1$ for $0\le\theta\le 2\pi$.
+1. $\sin\theta=\frac{1}{2}$, so the basic angle is $\frac{\pi}{6}$.
+2. Sine is positive in quadrants 1 and 2.
+3. **$\theta=\frac{\pi}{6}$ or $\frac{5\pi}{6}$**.
+## watch
+- Giving only one angle. Check **every quadrant** in the range.
+- Dividing by $\cos\theta$ and losing solutions where it is zero.
+## cards
+60° in radians :: π/3
+sin 2θ :: 2 sin θ cos θ
+Period of sin 3x :: 2π/3
+## terms
+radian | 弧度 | ラジアン
+amplitude | 振幅 | 振幅
+## quiz
+? Change $\frac{5\pi}{6}$ radians to degrees.
+~ 150 | ° | 5*180/6
+! $\frac{5\times 180}{6}=150$.
+? A sector has radius 6 cm and angle 1.5 radians. What is its area in cm²?
+~ 27 | cm² | 0.5*36*1.5
+! $\frac{1}{2}\times 36\times 1.5=27$.
+? What is the maximum value of $3\sin x+4\cos x$?
+~ 5 | | Math.hypot(3,4)
+! $\sqrt{3^2+4^2}=5$.
+? What is the period of $y=2\cos 4x$?
+= $\frac{\pi}{2}$
+- $2\pi$
+- $\pi$
+- $8\pi$
+! $\frac{2\pi}{4}=\frac{\pi}{2}$. The 2 in front only changes the amplitude.
+? $\sin\theta=\frac{3}{5}$ and $\theta$ is obtuse. What is $\cos\theta$?
+= $-\frac{4}{5}$
+- $\frac{4}{5}$
+- $-\frac{3}{4}$
+- $\frac{2}{5}$
+! $\cos^2\theta=1-\frac{9}{25}=\frac{16}{25}$, and cosine is negative for obtuse angles.
+
+# m-diff | Calculus | Differentiation | 导数 | 微分 | o a i g j
+## notes
+- $\dfrac{dy}{dx}$ is the **gradient of the curve**, or the rate of change.
+- $x^n\to nx^{n-1}$, $e^x\to e^x$, $\ln x\to\frac{1}{x}$, $\sin x\to\cos x$, $\cos x\to-\sin x$.
+- **Chain rule:** $\frac{dy}{dx}=\frac{dy}{du}\times\frac{du}{dx}$. **Product rule:** $(uv)'=u'v+uv'$.
+- **Quotient rule:** $\left(\frac{u}{v}\right)'=\dfrac{u'v-uv'}{v^2}$.
+- Stationary points: set $\frac{dy}{dx}=0$. If $\frac{d^2y}{dx^2}>0$ it is a **minimum**, if $<0$ a **maximum**.
+## example
+Find and classify the stationary points of $y=x^3-3x$.
+1. $\frac{dy}{dx}=3x^2-3=0$, so $x=\pm 1$.
+2. $\frac{d^2y}{dx^2}=6x$.
+3. At $x=1$ it is $6>0$: **minimum $(1,-2)$**. At $x=-1$ it is $-6<0$: **maximum $(-1,2)$**.
+## watch
+- Forgetting the inside derivative: $(2x+1)^5\to 10(2x+1)^4$, not $5(2x+1)^4$.
+- When $\frac{d^2y}{dx^2}=0$, the test **fails**. Check the sign of $\frac{dy}{dx}$ on each side.
+## cards
+Derivative of ln x :: 1/x
+Derivative of e^(3x) :: 3e^(3x)
+Condition for a minimum? :: dy/dx = 0 and d²y/dx² > 0
+## terms
+derivative | 导数 | 導関数
+maximum / minimum | 极大值 / 极小值 | 極大値 / 極小値
+## quiz
+? $y=3x^2-5x+2$. What is the gradient at $x=2$?
+~ 7 | | 6*2-5
+! $\frac{dy}{dx}=6x-5=7$.
+? Differentiate $(3x-1)^4$.
+= $12(3x-1)^3$
+- $4(3x-1)^3$
+- $12x(3x-1)^3$
+- $3(3x-1)^4$
+! Chain rule: $4(3x-1)^3\times 3$.
+? Differentiate $x e^x$.
+= $(1+x)e^x$
+- $e^x$
+- $xe^x$
+- $xe^{x-1}$
+! Product rule: $1\cdot e^x+x\cdot e^x$.
+? $y=x^2-8x+3$ has its minimum at which $x$?
+~ 4 | | 8/2
+! $2x-8=0$.
+? A rectangle has perimeter 40 cm. What is its largest possible area in cm²?
+~ 100 | cm² | 10*10
+! $A=x(20-x)$, so $\frac{dA}{dx}=20-2x=0$ at $x=10$, giving $A=100$.
+
+# m-int | Calculus | Integration | 积分 | 積分 | o a i j
+## notes
+- Integration **undoes differentiation**. $\int x^n\,dx=\dfrac{x^{n+1}}{n+1}+C$ for $n\ne -1$.
+- $\int\frac{1}{x}\,dx=\ln|x|+C$, $\int e^{ax}\,dx=\frac{1}{a}e^{ax}+C$.
+- $\int\cos x\,dx=\sin x+C$, $\int\sin x\,dx=-\cos x+C$.
+- A definite integral gives the **signed area** under a curve.
+- Area between curves: $\int(\text{top}-\text{bottom})\,dx$.
+- By parts: $\int u\,\frac{dv}{dx}\,dx=uv-\int v\,\frac{du}{dx}\,dx$.
+## example
+Find the area enclosed by $y=x^2$ and $y=2x$.
+1. They meet when $x^2=2x$, at $x=0$ and $x=2$.
+2. Between them the line is on top.
+3. $\int_0^2(2x-x^2)\,dx=\left[x^2-\frac{x^3}{3}\right]_0^2=4-\frac{8}{3}=$ **$\frac{4}{3}$**.
+## watch
+- Forgetting **$+C$** on an indefinite integral.
+- Area below the axis comes out negative. Split the integral there.
+## cards
+∫ cos x dx :: sin x + C
+∫ 1/x dx :: ln|x| + C
+Area between two curves :: ∫ (top − bottom) dx
+## terms
+definite integral | 定积分 | 定積分
+## quiz
+? Evaluate $\int_0^3 2x\,dx$.
+~ 9 | | 9
+! $[x^2]_0^3=9$.
+? Evaluate $\int_1^2 3x^2\,dx$.
+~ 7 | | 8-1
+! $[x^3]_1^2=8-1=7$.
+? Which is $\int e^{2x}\,dx$?
+= $\frac{1}{2}e^{2x}+C$
+- $2e^{2x}+C$
+- $e^{2x}+C$
+- $\frac{e^{2x+1}}{2x+1}+C$
+! Differentiate to check: $\frac{1}{2}\times 2e^{2x}=e^{2x}$.
+? A particle has velocity $v=6t-3t^2$. How far does it travel from $t=0$ to $t=2$?
+~ 4 | m | 3*4-8
+! $v\ge 0$ on this interval, so distance is $[3t^2-t^3]_0^2=12-8=4$.
+? The area between $y=x$ and $y=x^2$ is
+= $\frac{1}{6}$
+- $\frac{1}{3}$
+- $\frac{1}{2}$
+- $\frac{5}{6}$
+! $\int_0^1(x-x^2)\,dx=\frac{1}{2}-\frac{1}{3}$.
+
+# m-vec | Geometry | Vectors | 向量 | ベクトル | o a i g j
+## notes
+- Magnitude of $\begin{pmatrix}x\\y\end{pmatrix}$ is $\sqrt{x^2+y^2}$. In 3D add $z^2$.
+- $\overrightarrow{AB}=\mathbf{b}-\mathbf{a}$. **End minus start.**
+- Dot product: $\mathbf{a}\cdot\mathbf{b}=|\mathbf{a}||\mathbf{b}|\cos\theta$. **Zero means perpendicular.**
+- Parallel vectors are **multiples** of each other.
+- Line: $\mathbf{r}=\mathbf{a}+\lambda\mathbf{d}$. Plane: $\mathbf{r}\cdot\mathbf{n}=\mathbf{a}\cdot\mathbf{n}$.
+## example
+Find the angle between $\begin{pmatrix}1\\2\\2\end{pmatrix}$ and $\begin{pmatrix}2\\1\\2\end{pmatrix}$.
+1. Dot product: $2+2+4=8$. Each magnitude is 3.
+2. $\cos\theta=\frac{8}{9}$.
+3. $\theta\approx$ **$27.3^\circ$**.
+## watch
+- Writing $\overrightarrow{AB}=\mathbf{a}-\mathbf{b}$.
+- To show three points lie on a line, show the vectors are parallel **and** share a point.
+## cards
+Vector from A to B :: b − a
+Dot product of perpendicular vectors :: 0
+Magnitude of (3, 4) :: 5
+## terms
+vector | 向量 | ベクトル
+dot product | 数量积 | 内積
+## quiz
+? Find the magnitude of $\begin{pmatrix}2\\3\\6\end{pmatrix}$.
+~ 7 | | Math.hypot(2,3,6)
+! $\sqrt{4+9+36}=7$.
+? Find $\begin{pmatrix}1\\4\end{pmatrix}\cdot\begin{pmatrix}3\\-2\end{pmatrix}$.
+~ -5 | | 3-8
+! $3-8=-5$.
+? $\begin{pmatrix}k\\6\end{pmatrix}$ is perpendicular to $\begin{pmatrix}3\\-2\end{pmatrix}$. What is $k$?
+~ 4 | | 12/3
+! $3k-12=0$.
+? A is $(1,5)$ and B is $(4,1)$. What is $|\overrightarrow{AB}|$?
+~ 5 | | Math.hypot(3,-4)
+! $\overrightarrow{AB}=\begin{pmatrix}3\\-4\end{pmatrix}$, with magnitude 5.
+
+# m-complex | Algebra | Complex numbers | 复数 | 複素数 | a i g j
+## notes
+- **$i^2=-1$.** Write $z=x+iy$.
+- Conjugate $z^*=x-iy$. Then $zz^*=x^2+y^2$ is **real**.
+- To divide, **multiply top and bottom by the conjugate** of the bottom.
+- Modulus $|z|=\sqrt{x^2+y^2}$. Argument is the angle from the positive real axis.
+- With real coefficients, complex roots come in **conjugate pairs**.
+- Polar form: moduli multiply, arguments add.
+## example
+Write $\dfrac{3+i}{1-i}$ as $x+iy$.
+1. Multiply top and bottom by $1+i$.
+2. Top: $(3+i)(1+i)=3+3i+i-1=2+4i$. Bottom: $1+1=2$.
+3. **$1+2i$**.
+## watch
+- Finding the argument with $\tan^{-1}$ without checking the **quadrant**.
+- Using conjugate roots when a coefficient is not real.
+## cards
+i² :: −1
+|3 + 4i| :: 5
+If 2 + i is a root (real coefficients), another root is :: 2 − i
+## terms
+complex number | 复数 | 複素数
+conjugate | 共轭 | 共役
+## quiz
+? What is $|5-12i|$?
+~ 13 | | Math.hypot(5,12)
+! $\sqrt{25+144}=13$.
+? Simplify $(2+3i)(1-i)$.
+= $5+i$
+- $2-3i$
+- $-1+i$
+- $5-i$
+! $2-2i+3i-3i^2=2+i+3$.
+? What is $i^{10}$?
+= $-1$
+- $1$
+- $i$
+- $-i$
+! $i^{10}=(i^2)^5=(-1)^5$.
+? A quadratic with real coefficients has root $3+2i$. What is the constant term if it starts $x^2+\dots$?
+~ 13 | | 9+4
+! The other root is $3-2i$ and the product is $9+4=13$.
+
+# m-pnc | Statistics | Permutations and combinations | 排列与组合 | 順列と組合せ | a i g j
+## notes
+- **Order matters:** permutation, ${}^nP_r=\dfrac{n!}{(n-r)!}$.
+- **Order does not matter:** combination, ${}^nC_r=\dfrac{n!}{r!(n-r)!}$.
+- Items that must be together: **treat them as one block**, then arrange inside the block.
+- Repeated letters: **divide by the factorial of each repeat**.
+- Around a circle: $(n-1)!$
+## example
+How many arrangements of the letters in LEVEL are there?
+1. 5 letters, with L twice and E twice.
+2. $\frac{5!}{2!\,2!}=\frac{120}{4}=$ **30**.
+## watch
+- Using P for choosing a team. A team has no order, so use C.
+- Forgetting to arrange the items inside a block.
+## cards
+Choose a team of 3 from 10: P or C? :: C, because order does not matter
+Ways to seat n people in a circle :: (n − 1)!
+0! :: 1
+## terms
+permutation | 排列 | 順列
+combination | 组合 | 組合せ
+## quiz
+? How many ways can a team of 3 be chosen from 8 people?
+~ 56 | | 8*7*6/6
+! ${}^8C_3=56$.
+? How many ways can 5 people stand in a line?
+~ 120 | | 120
+! $5!=120$.
+? 6 people stand in a line. A and B must be next to each other. How many ways?
+~ 240 | | 120*2
+! Treat AB as a block: $5!\times 2!=240$.
+? How many arrangements are there of the letters in BANANA?
+~ 60 | | 720/(6*2)
+! $\frac{6!}{3!\,2!}=60$.
+
+# m-dist | Statistics | Binomial and normal distributions | 二项分布与正态分布 | 二項分布・正規分布 | a i g j
+## notes
+- Binomial $X\sim B(n,p)$ needs: **fixed number of trials, two outcomes, constant $p$, independent trials**.
+- $P(X=r)={}^nC_r\,p^r(1-p)^{n-r}$. Mean $np$, variance $np(1-p)$.
+- Normal $X\sim N(\mu,\sigma^2)$ is symmetrical about the mean.
+- Standardise with **$z=\dfrac{x-\mu}{\sigma}$**.
+- About **68%** lies within 1 SD, **95%** within 2 SD, and 99.7% within 3 SD.
+## example
+A test is $N(60,10^2)$. Roughly what percentage score above 70?
+1. 70 is 1 SD above the mean.
+2. 68% lie within 1 SD, so 32% lie outside, half on each side.
+3. About **16%**.
+## watch
+- The second number in $N(\mu,\sigma^2)$ is the **variance**, not the SD.
+- "More than 3" means $1-P(X\le 3)$.
+## cards
+Mean of B(n, p) :: np
+Variance of B(n, p) :: np(1 − p)
+Standardising formula :: z = (x − μ) ÷ σ
+## terms
+binomial distribution | 二项分布 | 二項分布
+normal distribution | 正态分布 | 正規分布
+## quiz
+? $X\sim B(20,0.3)$. What is the mean?
+~ 6 | | 20*0.3
+! $np=6$.
+? $X\sim B(20,0.3)$. What is the variance?
+~ 4.2 | | 20*0.3*0.7
+! $np(1-p)=4.2$.
+? A fair coin is tossed 4 times. What is $P(X=2)$ for the number of heads? Give a decimal.
+~ 0.375 | | 6/16
+! ${}^4C_2\left(\frac{1}{2}\right)^4=\frac{6}{16}$.
+? $X\sim N(50,16)$. What is the $z$-value of 58?
+~ 2 | | (58-50)/4
+! $\sigma=\sqrt{16}=4$, so $z=\frac{8}{4}$.

@@ -1,0 +1,1120 @@
+# s-states | Primary science | States of matter and the water cycle | 物质状态与水循环 | 物質の状態と水の循環 | p s
+## notes
+- **Solid:** fixed shape and volume. **Liquid:** fixed volume, takes the shape of its container. **Gas:** no fixed shape or volume.
+- Gaining heat: solid melts to liquid, liquid evaporates or boils to gas. Losing heat: gas **condenses**, liquid **freezes**.
+- **Temperature stays the same** while a substance is melting or boiling.
+- Water cycle: evaporation, then condensation into clouds, then rain.
+- Evaporation is faster with **more heat, more wind and a larger exposed surface**.
+## example
+Why do water droplets form on the outside of a cold can?
+1. Warm **water vapour in the air** touches the cooler surface of the can.
+2. It loses heat to the can.
+3. It **condenses** into tiny droplets on the outside.
+## watch
+- Saying the drops leaked from the can.
+- Calling the visible "steam" a gas. It is tiny **water droplets**. Water vapour is invisible.
+## cards
+Gas to liquid is called :: Condensation
+Three things that speed up evaporation :: Heat, wind, larger exposed surface area
+What happens to temperature during boiling? :: It stays the same
+## terms
+evaporation | 蒸发 | 蒸発
+condensation | 凝结 | 凝結
+## quiz
+? Which change happens when water vapour meets a cold window?
+= Condensation
+- Evaporation
+- Melting
+- Freezing
+! The vapour loses heat to the window and turns into liquid.
+? Wet clothes dry fastest when they are
+= spread out on a windy day
+- folded on a windy day
+- spread out on a still day
+- folded on a still day
+! More exposed surface and more wind both speed up evaporation.
+? Pure ice is melting in a beaker. While some ice remains, its temperature is
+= constant at 0 °C
+- rising steadily
+- falling slowly
+- 100 °C
+! The heat is being used to change state, not to raise the temperature.
+? Which has a fixed volume but no fixed shape?
+= Milk
+- Air
+- A coin
+- Oxygen
+! Milk is a liquid.
+
+# s-ecoP | Primary science | Food chains and living together | 食物链与生物环境 | 食物連鎖 | p s
+## notes
+- A food chain starts with a **producer** (a plant), which makes its own food.
+- Arrows point **from the food to the eater** and show the flow of energy.
+- **Predator** hunts. **Prey** is hunted.
+- A **population** is one kind of organism in a place. A **community** is all the populations there.
+- **Adaptations** help living things survive. They can be a body part or a behaviour.
+## example
+Grass → grasshopper → frog → snake. All the frogs die. What happens at first?
+1. Snakes lose their food, so the **snake population falls**.
+2. Grasshoppers lose their predator, so they **increase**.
+3. More grasshoppers eat more grass, so **grass falls**.
+## watch
+- Drawing arrows from the eater to the food.
+- Stopping your explanation after one step. Follow the chain both ways.
+## cards
+What does the arrow in a food chain show? :: Energy moving from food to eater
+What does a producer do? :: Makes its own food
+Community means :: All the populations living in one place
+## terms
+producer | 生产者 | 生産者
+predator | 捕食者 | 捕食者
+## quiz
+? In the chain leaf → caterpillar → bird, the caterpillar is
+= a prey and a consumer
+- a producer
+- a predator and a producer
+- only a predator
+! It eats leaves, so it is a consumer. It is eaten by the bird, so it is prey.
+? What is the main source of energy for most food chains?
+= The Sun
+- Soil
+- Water
+- Animals
+! Plants use light energy from the Sun to make food.
+? Mice are removed from a field where owls eat mice and mice eat seeds. What is most likely at first?
+= Seeds increase and owls decrease
+- Seeds decrease and owls increase
+- Both increase
+- Both decrease
+! Nothing eats the seeds, and owls lose food.
+? Which is a behavioural adaptation?
+= Birds flying to a warmer place in winter
+- A cactus having spines
+- A fish having gills
+- A polar bear having thick fur
+! It is something the animal does. The others are body features.
+
+# s-circP | Primary science | Electric circuits | 简单电路 | 電気回路の基本 | p s
+## notes
+- Current flows only in a **closed circuit** with no gaps.
+- More batteries in series make bulbs **brighter**. More bulbs in series make them **dimmer**.
+- **Series:** one path. If one bulb fails, **all go out**.
+- **Parallel:** separate paths. If one bulb fails, **the others stay lit**.
+- **Conductors** (metals) let current through. **Insulators** (plastic, wood, rubber) do not.
+## example
+Two identical bulbs are in parallel across one battery. One bulb is removed. What happens to the other?
+1. Each bulb has its own path to the battery.
+2. The second path is still closed.
+3. The other bulb **stays lit**.
+## watch
+- Thinking parallel bulbs share brightness. Each is **as bright as a single bulb**.
+- Confusing a closed switch (on) with an open switch (off).
+## cards
+What does a closed circuit need? :: A complete path with no gaps
+One bulb fails in series. What happens? :: All the bulbs go out
+Is rubber a conductor? :: No, it is an insulator
+## terms
+series circuit | 串联电路 | 直列回路
+parallel circuit | 并联电路 | 並列回路
+## quiz
+? Homes are wired in parallel mainly because
+= each appliance can be used on its own
+- it uses fewer wires
+- the bulbs become dimmer
+- no switch is needed
+! Separate paths mean one switched-off lamp does not affect the rest.
+? Which object would complete a gap in a circuit?
+= A steel paper clip
+- A plastic ruler
+- A rubber band
+- A wooden stick
+! Steel is a metal and conducts.
+? A third identical bulb is added in series. The bulbs will
+= become dimmer
+- become brighter
+- stay the same
+- all go out
+! More bulbs in one path reduce the current.
+
+# s-forceP | Primary science | Forces and energy around us | 力与能量 | 力とエネルギーの基本 | p
+## notes
+- A force is a **push or a pull**. It can start, stop, speed up, slow down, turn or change the shape of an object.
+- **Friction** acts against motion between surfaces that touch. It produces heat.
+- **Gravity** pulls objects towards the Earth. Weight is the pull of gravity on an object.
+- Magnets: **like poles repel, unlike poles attract**. Only magnetic materials such as iron, steel, nickel and cobalt are attracted.
+- An object that is higher up, or a stretched spring, has more **potential energy**. A faster object has more **kinetic energy**.
+- Energy is **changed from one form to another**, not made or lost.
+## example
+A ball rolls down a ramp, then along a carpet, and stops. Describe the energy changes.
+1. At the top it has **potential energy**.
+2. Rolling down, this changes to **kinetic energy** (and a little heat and sound).
+3. On the carpet, friction changes the kinetic energy to **heat and sound**, so it stops.
+## watch
+- Saying a magnet attracts all metals. It does **not** attract copper or aluminium.
+- Writing "the energy is finished". Say what it **changed into**.
+## cards
+Like poles of two magnets :: Repel
+Which force slows a sliding box? :: Friction
+Energy of a moving object :: Kinetic energy
+## terms
+friction | 摩擦力 | 摩擦力
+gravity | 重力 | 重力
+## quiz
+? Which object will a magnet attract?
+= A steel nail
+- A copper coin
+- An aluminium can
+- A gold ring
+! Steel contains iron, which is magnetic.
+? Why are shoe soles made with grooves?
+= To increase friction with the ground
+- To reduce friction with the ground
+- To increase the pull of gravity
+- To make them magnetic
+! More grip means less slipping.
+? Ball A is dropped from 1 m and Ball B, the same kind, from 2 m into sand. Which is true?
+= B makes a deeper hole because it had more potential energy
+- A makes a deeper hole because it fell for less time
+- The holes are the same depth
+- Neither makes a hole
+! More height means more potential energy, which becomes more kinetic energy.
+? What is the main energy change in a battery torch that is switched on?
+= Chemical → electrical → light and heat
+- Light → electrical → chemical
+- Heat → light → electrical
+- Kinetic → electrical → light
+! The battery stores chemical energy.
+
+# s-bodyP | Primary science | Plants and human body systems | 植物与人体 | 植物とヒトの体のつくり | p
+## notes
+- **Roots** take in water and mineral salts. The **stem** carries them. **Leaves** make food.
+- In a stem, **water-carrying tubes** take water up from the roots. **Food-carrying tubes** take food from the leaves to all parts.
+- Plants make food with **light, carbon dioxide and water**. This is photosynthesis, and it gives out **oxygen**.
+- **Digestive system:** mouth → gullet → stomach → small intestine → large intestine. Digested food passes into the blood in the **small intestine**.
+- **Respiratory system:** nose → windpipe → lungs. Oxygen goes into the blood and carbon dioxide comes out.
+- **Circulatory system:** the heart pumps blood that carries oxygen, digested food and waste.
+## example
+A ring of the outer stem, containing only the food-carrying tubes, is cut away. Why does the part above the ring swell?
+1. The food-carrying tubes are gone at the ring.
+2. Food made in the leaves cannot pass down.
+3. It **collects above the ring**, so that part swells.
+## watch
+- Digestion **finishes** in the small intestine. The stomach is not the last step.
+- Exhaled air still contains oxygen. It just has **less** than inhaled air.
+## cards
+Where does digestion finish? :: Small intestine
+Gas plants take in to make food :: Carbon dioxide
+What pumps blood round the body? :: The heart
+## terms
+photosynthesis | 光合作用 | 光合成
+heart | 心脏 | 心臓
+## quiz
+? Which part of a plant takes in most of its water?
+= Roots
+- Leaves
+- Flowers
+- Stem
+! Root hairs give a large surface to take in water.
+? Compared with inhaled air, exhaled air contains
+= more carbon dioxide and more water vapour
+- more oxygen and less carbon dioxide
+- no oxygen
+- less water vapour
+! The body uses oxygen and gives out carbon dioxide and water vapour.
+? In which organ is no food digested?
+= Large intestine
+- Mouth
+- Stomach
+- Small intestine
+! The large intestine takes back water from undigested food.
+? Why does your heart beat faster when you run?
+= To carry oxygen and digested food to the muscles faster
+- To cool the lungs
+- To stop you breathing
+- To digest food faster
+! Working muscles need more oxygen and food to release energy.
+
+# s-kin | Physics | Motion and graphs | 运动学与图像 | 運動とグラフ | s o a i g j
+## notes
+- **Velocity** has direction, speed does not. Acceleration $a=\dfrac{v-u}{t}$.
+- Distance–time graph: **gradient = speed**.
+- Velocity–time graph: **gradient = acceleration, area = displacement**.
+- Constant acceleration: $v=u+at$, $s=ut+\frac{1}{2}at^2$, $v^2=u^2+2as$.
+- A projectile's horizontal and vertical motions are **independent**. Horizontal velocity stays constant without air resistance.
+## example
+A stone is dropped from 20 m. Take $g=10$ m/s². Find its speed at the ground.
+1. $u=0$, $a=10$, $s=20$.
+2. $v^2=0+2(10)(20)=400$.
+3. **$v=20$ m/s**.
+## watch
+- Reading a flat line on a velocity–time graph as "stopped". It means **constant velocity**.
+- Using the constant acceleration formulas when acceleration is changing.
+## cards
+Area under a velocity–time graph :: Displacement
+Gradient of a velocity–time graph :: Acceleration
+Acceleration of a projectile at its highest point :: g downwards (not zero)
+## terms
+acceleration | 加速度 | 加速度
+displacement | 位移 | 変位
+## quiz
+? A car goes from 5 m/s to 25 m/s in 4 s. What is its acceleration in m/s²?
+~ 5 | m/s² | (25-5)/4
+! $\frac{20}{4}=5$.
+? An object starts from rest and accelerates at 2 m/s² for 6 s. How far does it go in metres?
+~ 36 | m | 0.5*2*36
+! $s=\frac{1}{2}\times 2\times 6^2=36$.
+? A velocity–time graph is a horizontal line at 8 m/s for 10 s. The object
+= moves 80 m at a steady speed
+- is at rest
+- accelerates at 0.8 m/s²
+- moves 8 m
+! The gradient is zero, so there is no acceleration. The area is $8\times 10=80$ m.
+? A ball is thrown straight up. At the highest point
+= velocity is zero and acceleration is g downwards
+- velocity and acceleration are both zero
+- velocity is g and acceleration is zero
+- acceleration points upwards
+! Gravity never switches off, so the acceleration is still $g$.
+? A ball rolls off a 5 m high table at 3 m/s horizontally. Take $g=10$ m/s². How far from the base does it land, in metres?
+~ 3 | m | 3*Math.sqrt(2*5/10)
+! $5=\frac{1}{2}(10)t^2$ gives $t=1$ s, so the distance is $3\times 1=3$ m.
+
+# s-force | Physics | Forces and Newton's laws | 力与牛顿定律 | 力と運動の法則 | s o a i g j
+## notes
+- **1st law:** with no resultant force, an object stays at rest or keeps a constant velocity.
+- **2nd law:** $F=ma$, where $F$ is the **resultant** force.
+- **3rd law:** forces come in equal and opposite pairs acting on **different objects**.
+- Weight $W=mg$. Mass is the same everywhere, weight changes with gravity.
+- Momentum $p=mv$ is **conserved** when no external force acts.
+- Moment = force × **perpendicular** distance from the pivot.
+## example
+A 2 kg box is pushed with 15 N against 5 N of friction. Find its acceleration.
+1. Resultant force: $15-5=10$ N.
+2. $a=\frac{F}{m}=\frac{10}{2}=$ **5 m/s²**.
+## watch
+- Using the push instead of the **resultant** force.
+- Calling weight and the normal force a third-law pair. They act on the **same** object.
+## cards
+F in F = ma means :: The resultant force
+Terminal velocity happens when :: Air resistance equals weight
+Momentum formula :: Mass × velocity
+## terms
+resultant force | 合力 | 合力
+momentum | 动量 | 運動量
+friction | 摩擦力 | 摩擦力
+## quiz
+? A 5 kg mass accelerates at 3 m/s². What resultant force acts on it, in newtons?
+~ 15 | N | 5*3
+! $F=ma=15$ N.
+? A skydiver falls at terminal velocity. The resultant force on her is
+= zero
+- equal to her weight
+- upwards
+- increasing
+! Constant velocity means no resultant force.
+? A 2 kg trolley at 6 m/s hits and sticks to a still 4 kg trolley. What is their speed afterwards, in m/s?
+~ 2 | m/s | 12/6
+! Momentum: $2\times 6=(2+4)v$, so $v=2$.
+? A 30 N force acts 0.4 m from a pivot at right angles. What is its moment in N m?
+~ 12 | N m | 30*0.4
+! $30\times 0.4=12$.
+? A book rests on a table. The third-law partner of the book's weight is
+= the pull of the book on the Earth
+- the normal force on the book
+- the push of the book on the table
+- friction on the book
+! Weight is the Earth pulling the book, so its partner is the book pulling the Earth.
+
+# s-energy | Physics | Energy, work and power | 能量、功与功率 | 仕事とエネルギー | s o a i g j
+## notes
+- **Energy cannot be created or destroyed**, only transferred.
+- Kinetic energy $\frac{1}{2}mv^2$. Gravitational potential energy $mgh$.
+- Work done = force × distance moved **in the direction of the force**.
+- Power = work ÷ time $=Fv$. One watt is one joule per second.
+- Efficiency $=\dfrac{\text{useful output}}{\text{total input}}\times 100\%$.
+## example
+A 0.5 kg ball falls 5 m without air resistance. Take $g=10$ m/s². Find its speed.
+1. $mgh=\frac{1}{2}mv^2$, so mass cancels.
+2. $v=\sqrt{2gh}=\sqrt{100}$.
+3. **10 m/s**.
+## watch
+- Forgetting to square $v$. **Doubling speed gives 4 times the kinetic energy.**
+- Saying energy is "used up". It is transferred, often to heat.
+## cards
+Kinetic energy formula :: ½mv²
+Unit of power :: Watt (J/s)
+Speed doubles. Kinetic energy becomes :: 4 times as large
+## terms
+kinetic energy | 动能 | 運動エネルギー
+potential energy | 势能 | 位置エネルギー
+## quiz
+? What is the kinetic energy of a 4 kg object moving at 5 m/s, in joules?
+~ 50 | J | 0.5*4*25
+! $\frac{1}{2}\times 4\times 25=50$.
+? A motor lifts a 200 N load through 6 m in 8 s. What is its useful power in watts?
+~ 150 | W | 200*6/8
+! Work is 1200 J, and $1200\div 8=150$.
+? A machine takes in 500 J and gives out 350 J of useful energy. What is its efficiency in %?
+~ 70 | % | 350/500*100
+! $\frac{350}{500}\times 100=70$.
+? A person holds a heavy box still for a minute. The work done on the box is
+= zero
+- equal to its weight
+- weight × 60 s
+- weight × its height
+! The box does not move, so no work is done on it.
+
+# s-wave | Physics | Waves, sound and light | 波、声与光 | 波・音・光 | s o a i g j
+## notes
+- **$v=f\lambda$**. Frequency is set by the source and does **not** change when a wave enters a new medium.
+- **Transverse:** vibration at right angles to travel (light, water). **Longitudinal:** vibration along the travel direction (sound).
+- Sound needs a medium. Light does not.
+- Refraction: $n=\dfrac{\sin i}{\sin r}$. Light bends **towards the normal** when it slows down.
+- Total internal reflection needs light going from **denser to less dense**, with angle above the critical angle, where $\sin c=\frac{1}{n}$.
+- Double slit: $x=\dfrac{\lambda D}{a}$. Path difference $n\lambda$ gives **bright** fringes.
+## example
+A sound of 680 Hz travels at 340 m/s. Find its wavelength.
+1. $\lambda=\frac{v}{f}=\frac{340}{680}$.
+2. **0.5 m**.
+## watch
+- Saying frequency changes on refraction. **Speed and wavelength** change.
+- Forgetting to halve the time in an echo question.
+## cards
+Wave equation :: v = fλ
+Is sound transverse or longitudinal? :: Longitudinal
+Condition for constructive interference :: Path difference of a whole number of wavelengths
+## terms
+wavelength | 波长 | 波長
+refraction | 折射 | 屈折
+interference | 干涉 | 干渉
+## quiz
+? A wave has frequency 5 Hz and wavelength 3 m. What is its speed in m/s?
+~ 15 | m/s | 5*3
+! $v=f\lambda=15$.
+? An echo returns after 0.6 s. Sound travels at 340 m/s. How far away is the wall in metres?
+~ 102 | m | 340*0.6/2
+! The sound goes there and back, so $340\times 0.6\div 2=102$.
+? Light goes from air into glass. Which stays the same?
+= Frequency
+- Speed
+- Wavelength
+- Speed and wavelength
+! Frequency depends only on the source.
+? Which one cannot travel through a vacuum?
+= Sound
+- Radio waves
+- X-rays
+- Visible light
+! Sound needs particles to vibrate.
+? A material has refractive index 2. What is its critical angle in air, in degrees?
+~ 30 | ° | Math.asin(1/2)*180/Math.PI
+! $\sin c=\frac{1}{2}$, so $c=30^\circ$.
+
+# s-elec | Physics | Current, voltage and resistance | 电流、电压与电阻 | 電流・電圧・抵抗 | s o a i g j
+## notes
+- **Ohm's law: $V=IR$.** Charge $Q=It$.
+- Power $P=VI=I^2R=\dfrac{V^2}{R}$.
+- **Series:** same current, voltages add, $R=R_1+R_2$.
+- **Parallel:** same voltage, currents add, $\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}$.
+- Adding a resistor in parallel **lowers** the total resistance.
+- A real cell loses voltage inside: $V=E-Ir$.
+## example
+6 Ω and 3 Ω are in parallel across 12 V. Find the total current.
+1. $\frac{1}{R}=\frac{1}{6}+\frac{1}{3}=\frac{1}{2}$, so $R=2$ Ω.
+2. $I=\frac{12}{2}=$ **6 A**.
+## watch
+- Forgetting to turn $\frac{1}{R}$ back over at the end.
+- Ammeters go in **series**, voltmeters in **parallel**.
+## cards
+Ohm's law :: V = IR
+Parallel branches share the same :: Voltage
+Where does a voltmeter go? :: In parallel with the component
+## terms
+current | 电流 | 電流
+resistance | 电阻 | 抵抗
+## quiz
+? A 12 V supply drives 0.5 A through a resistor. What is its resistance in ohms?
+~ 24 | Ω | 12/0.5
+! $R=\frac{V}{I}=24$.
+? Two 10 Ω resistors are in parallel. What is the total resistance in ohms?
+~ 5 | Ω | 10/2
+! Two equal resistors in parallel halve the resistance.
+? What is the power of a 230 V heater drawing 4 A, in watts?
+~ 920 | W | 230*4
+! $P=VI=920$.
+? A cell of e.m.f. 1.5 V and internal resistance 0.5 Ω drives 0.4 A. What is its terminal voltage in volts?
+~ 1.3 | V | 1.5-0.4*0.5
+! $1.5-0.4\times 0.5=1.3$.
+? A lamp is added in parallel with another across an ideal battery. The total current from the battery
+= increases
+- decreases
+- stays the same
+- becomes zero
+! There is an extra path, so total resistance falls.
+
+# s-circ | Physics | Circular motion and gravitation | 圆周运动与万有引力 | 円運動と万有引力 | a i g j
+## notes
+- An object in a circle at constant speed **is accelerating**, because its direction changes.
+- $v=r\omega$, and $a=\dfrac{v^2}{r}=r\omega^2$, always **towards the centre**.
+- Centripetal force $F=\dfrac{mv^2}{r}$ is **provided by** a real force: tension, gravity, friction or a normal force.
+- Gravitation: $F=\dfrac{GMm}{r^2}$. Field strength $g=\dfrac{GM}{r^2}$.
+- For an orbit, $v=\sqrt{\dfrac{GM}{r}}$ and **$T^2\propto r^3$**.
+## example
+A satellite moves to an orbit 4 times the radius. How does its period change?
+1. $T^2\propto r^3$, so $T\propto r^{1.5}$.
+2. $4^{1.5}=8$.
+3. The period becomes **8 times** as long.
+## watch
+- Drawing "centripetal force" as an extra force on a diagram.
+- Using height above the surface instead of the distance from the **centre**.
+## cards
+Direction of centripetal acceleration :: Towards the centre
+Kepler's third law :: T² is proportional to r³
+Distance doubles. Gravity becomes :: One quarter
+## terms
+centripetal force | 向心力 | 向心力
+gravitation | 万有引力 | 万有引力
+## quiz
+? A 2 kg mass moves at 3 m/s in a circle of radius 0.5 m. What is the centripetal force in newtons?
+~ 36 | N | 2*9/0.5
+! $\frac{mv^2}{r}=\frac{18}{0.5}=36$.
+? At a height equal to the Earth's radius, gravity is what fraction of its surface value?
+= $\frac{1}{4}$
+- $\frac{1}{2}$
+- $\frac{1}{8}$
+- $\frac{1}{16}$
+! The distance from the centre doubles and $g\propto\frac{1}{r^2}$.
+? What provides the centripetal force on a car turning on a flat road?
+= Friction from the road
+- The engine's thrust
+- The car's weight
+- The normal force
+! Only friction points sideways towards the centre.
+? A satellite in a higher circular orbit has
+= a lower speed and a longer period
+- a higher speed and a longer period
+- a lower speed and a shorter period
+- a higher speed and a shorter period
+! $v=\sqrt{GM/r}$ falls as $r$ rises, and $T^2\propto r^3$.
+
+# s-em | Physics | Electric and magnetic fields | 电场、磁场与电磁感应 | 電磁気 | o a i g j
+## notes
+- Coulomb's law: $F=\dfrac{Q_1Q_2}{4\pi\varepsilon_0r^2}$. Uniform field: $E=\dfrac{V}{d}$.
+- Force on a wire: $F=BIL\sin\theta$. Force on a moving charge: $F=Bqv\sin\theta$.
+- A charge moving at right angles to a magnetic field goes in a **circle**: $r=\dfrac{mv}{Bq}$.
+- **Faraday:** induced e.m.f. = rate of change of flux linkage.
+- **Lenz:** the induced current **opposes the change** that causes it.
+- Ideal transformer: $\dfrac{V_s}{V_p}=\dfrac{N_s}{N_p}$ and $V_pI_p=V_sI_s$.
+## example
+A transformer has 200 primary turns and 50 secondary turns. The input is 240 V. Find the output.
+1. $\frac{V_s}{240}=\frac{50}{200}$.
+2. $V_s=$ **60 V**.
+## watch
+- A magnetic force does **no work**. It changes direction, not speed.
+- Transformers need **alternating** current. Steady direct current gives no changing flux.
+## cards
+Lenz's law :: The induced current opposes the change causing it
+Force on a stationary charge in a magnetic field :: Zero
+Transformer turns rule :: Vs/Vp = Ns/Np
+## terms
+magnetic field | 磁场 | 磁場
+electromagnetic induction | 电磁感应 | 電磁誘導
+## quiz
+? A 0.5 m wire carries 4 A at right angles to a 0.2 T field. What is the force in newtons?
+~ 0.4 | N | 0.2*4*0.5
+! $BIL=0.2\times 4\times 0.5=0.4$.
+? Flux linkage falls from 0.6 Wb to 0 in 0.2 s. What is the average induced e.m.f. in volts?
+~ 3 | V | 0.6/0.2
+! $\frac{0.6}{0.2}=3$.
+? A magnet is pushed into a coil. The induced current makes the near end of the coil
+= repel the magnet
+- attract the magnet
+- have no pole
+- change pole each second
+! By Lenz's law it opposes the approach.
+? What is the field strength between plates 0.02 m apart with 100 V across them, in V/m?
+~ 5000 | V/m | 100/0.02
+! $E=\frac{V}{d}=5000$.
+
+# s-heat | Physics | Heat and gases | 热学与气体 | 熱と気体 | s o a i g j
+## notes
+- Heating: $Q=mc\Delta T$. Changing state: $Q=mL$, with **no temperature change**.
+- **Conduction** in solids, **convection** in fluids, **radiation** needs no medium.
+- Ideal gas: $pV=nRT$, with **temperature in kelvin** ($K={}^\circ C+273$).
+- Fixed amount of gas: $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$.
+- First law: $\Delta U=Q+W$, where $W$ is work done **on** the gas. Some books use $Q=\Delta U+W$ with work done **by** the gas.
+- Average kinetic energy of gas particles is **proportional to kelvin temperature**.
+## example
+How much heat warms 2 kg of water by 10 °C? Take $c=4200$ J/(kg °C).
+1. $Q=mc\Delta T=2\times 4200\times 10$.
+2. **84 000 J**.
+## watch
+- Using °C in a gas law. **Always kelvin.**
+- Mixing the two sign conventions of the first law. Follow your syllabus.
+## cards
+27 °C in kelvin :: 300 K
+Heat formula for a temperature change :: Q = mcΔT
+Which heat transfer works in a vacuum? :: Radiation
+## terms
+specific heat capacity | 比热容 | 比熱
+ideal gas | 理想气体 | 理想気体
+## quiz
+? A gas at constant temperature is squeezed from 6 litres to 2 litres. Its pressure was 100 kPa. What is it now in kPa?
+~ 300 | kPa | 100*6/2
+! $pV$ is constant: $100\times 6=2p$.
+? A sealed rigid can at 27 °C is heated to 327 °C. Its pressure becomes
+= 2 times as large
+- 12 times as large
+- 300 times as large
+- the same
+! In kelvin this is 300 K to 600 K, so the pressure doubles.
+? How much heat in joules melts 0.5 kg of ice? Take $L=334\,000$ J/kg.
+~ 167000 | J | 0.5*334000
+! $Q=mL=0.5\times 334\,000$.
+? Why do metals feel colder than wood at the same temperature?
+= They conduct heat away from your hand faster
+- They are at a lower temperature
+- They give out cold
+- They reflect heat back
+! Your skin senses how fast it loses heat, not the object's temperature.
+
+# s-quant | Physics | Quantum and nuclear physics | 量子与原子核物理 | 原子・量子 | o a i g j
+## notes
+- A photon has energy **$E=hf=\dfrac{hc}{\lambda}$**.
+- Photoelectric effect: $hf=\Phi+KE_{max}$. Below the threshold frequency, **no electrons are emitted, however bright the light**.
+- Brighter light means **more** electrons, not faster ones.
+- de Broglie wavelength: $\lambda=\dfrac{h}{p}$.
+- Alpha: loses 2 protons and 2 neutrons. Beta minus: a neutron becomes a proton. Gamma: energy only.
+- Half-life: after $n$ half-lives, $\left(\frac{1}{2}\right)^n$ remains.
+## example
+Light of photon energy 5.0 eV hits a metal with work function 2.3 eV. Find the maximum kinetic energy.
+1. $KE_{max}=hf-\Phi=5.0-2.3$.
+2. **2.7 eV**.
+## watch
+- Thinking brighter light raises the kinetic energy. Only **higher frequency** does.
+- Counting the starting amount as one half-life.
+## cards
+Photon energy formula :: E = hf
+Alpha particle is made of :: 2 protons and 2 neutrons
+After 3 half-lives, what fraction remains? :: 1/8
+## terms
+photon | 光子 | 光子
+half-life | 半衰期 | 半減期
+## quiz
+? Photons of 4.2 eV hit a metal of work function 3.0 eV. What is the maximum kinetic energy in eV?
+~ 1.2 | eV | 4.2-3.0
+! $4.2-3.0=1.2$.
+? A source has activity 800 Bq and a half-life of 6 hours. What is its activity after 18 hours, in Bq?
+~ 100 | Bq | 800/8
+! That is 3 half-lives: $800\to 400\to 200\to 100$.
+? $^{238}_{92}\text{U}$ emits an alpha particle. The new nucleus has
+= mass number 234, atomic number 90
+- mass number 236, atomic number 90
+- mass number 238, atomic number 93
+- mass number 234, atomic number 92
+! Alpha takes away 4 nucleons, 2 of them protons.
+? Light just below the threshold frequency is made much brighter. What happens?
+= Still no electrons are emitted
+- Electrons are emitted slowly
+- Fast electrons are emitted
+- Electrons are emitted after a delay
+! Each photon still has too little energy to free an electron.
+
+# s-atom | Chemistry | Atoms, the periodic table and bonding | 原子结构、周期表与化学键 | 原子・周期表・化学結合 | s o a i g j
+## notes
+- Atomic number = **protons**. Mass number = protons + neutrons.
+- **Isotopes** have the same protons but different neutrons.
+- Group number tells you **outer electrons**. Period number tells you the number of shells.
+- **Ionic:** metal gives electrons to non-metal, opposite ions attract. High melting point, conducts when **molten or dissolved**.
+- **Covalent:** non-metals **share** electrons. Simple molecules have low melting points.
+- **Metallic:** positive ions in a sea of free electrons, so metals conduct as solids.
+- Down Group 1 reactivity **increases**. Down Group 17 it **decreases**.
+## example
+Why does sodium chloride conduct when molten but not when solid?
+1. It is made of ions held in a lattice.
+2. In the solid the ions **cannot move**.
+3. When molten the ions are **free to move** and carry charge.
+## watch
+- Saying free **electrons** carry current in molten salts. It is **ions**.
+- Saying covalent bonds break when a simple molecule boils. Only the weak forces **between** molecules are overcome.
+## cards
+Isotopes differ in the number of :: Neutrons
+Diamond has a high melting point because :: Many strong covalent bonds must be broken
+Why do metals conduct as solids? :: They have free electrons
+## terms
+ionic bond | 离子键 | イオン結合
+covalent bond | 共价键 | 共有結合
+isotope | 同位素 | 同位体
+## quiz
+? How many neutrons are in $^{23}_{11}\text{Na}$?
+~ 12 | | 23-11
+! $23-11=12$.
+? Which substance conducts electricity as a solid?
+= Copper
+- Sodium chloride
+- Sulfur
+- Sugar
+! Copper has free electrons.
+? Magnesium (Group 2) reacts with chlorine (Group 17). What is the formula?
+= $\text{MgCl}_2$
+- $\text{MgCl}$
+- $\text{Mg}_2\text{Cl}$
+- $\text{Mg}_2\text{Cl}_2$
+! Mg loses 2 electrons and each Cl gains 1.
+? Why does iodine have a low melting point?
+= Weak forces between its molecules
+- Weak covalent bonds inside its molecules
+- It is an ionic compound
+- It has free electrons
+! Only the forces between the $\text{I}_2$ molecules need to be overcome.
+
+# s-mole | Chemistry | The mole and calculations | 物质的量与计算 | 物質量と計算 | o a i g j
+## notes
+- **moles = mass ÷ molar mass.**
+- **moles = concentration × volume**, with volume in **dm³** (cm³ ÷ 1000).
+- Gas at room conditions: moles = volume ÷ 24 dm³ (O-Level and A-Level). Some syllabuses use 22.4 dm³ at 0 °C.
+- One mole has $6.02\times 10^{23}$ particles.
+- Use the **ratio in the balanced equation** to change from one substance to another.
+- The **limiting reactant** runs out first and decides the amount of product.
+## example
+What mass of water forms when 4 g of hydrogen burns fully? $2\text{H}_2+\text{O}_2\to 2\text{H}_2\text{O}$
+1. Moles of $\text{H}_2$: $4\div 2=2$.
+2. Ratio is $2:2$, so 2 moles of water form.
+3. Mass: $2\times 18=$ **36 g**.
+## watch
+- Comparing **masses** instead of **moles** when using the equation.
+- Leaving volume in cm³.
+## cards
+Moles from mass :: Mass ÷ molar mass
+Moles from a solution :: Concentration × volume in dm³
+Molar mass of CO₂ (C = 12, O = 16) :: 44 g/mol
+## terms
+mole | 摩尔 | モル
+limiting reactant | 限量反应物 | 限定反応物
+## quiz
+? How many moles are in 22 g of $\text{CO}_2$? (C = 12, O = 16)
+~ 0.5 | mol | 22/44
+! $22\div 44=0.5$.
+? How many moles of HCl are in 250 cm³ of 0.2 mol/dm³ solution?
+~ 0.05 | mol | 0.25*0.2
+! $0.25\times 0.2=0.05$.
+? 25 cm³ of NaOH needs 20 cm³ of 0.1 mol/dm³ HCl to neutralise it. What is the NaOH concentration in mol/dm³?
+~ 0.08 | mol/dm³ | 0.1*20/25
+! HCl is 0.002 mol, the ratio is $1:1$, and $0.002\div 0.025=0.08$.
+? 3 mol of $\text{H}_2$ is mixed with 1 mol of $\text{O}_2$. $2\text{H}_2+\text{O}_2\to 2\text{H}_2\text{O}$. How many moles of water form?
+~ 2 | mol | 2*1
+! 1 mol of $\text{O}_2$ needs only 2 mol of $\text{H}_2$, so oxygen is limiting and gives 2 mol of water.
+
+# s-acid | Chemistry | Acids, bases and salts | 酸、碱与盐 | 酸・塩基・塩 | s o a i g j
+## notes
+- Acids give **$\text{H}^+$** ions in water. Alkalis give **$\text{OH}^-$** ions.
+- pH below 7 is acidic, 7 is neutral, above 7 is alkaline.
+- Acid + **metal** → salt + hydrogen.
+- Acid + **base** → salt + water.
+- Acid + **carbonate** → salt + water + carbon dioxide.
+- **Strong** acids ionise fully, **weak** acids partly. This is different from concentrated and dilute.
+- $\text{pH}=-\log_{10}[\text{H}^+]$.
+## example
+Name the products of calcium carbonate and hydrochloric acid.
+1. Acid + carbonate gives a salt, water and carbon dioxide.
+2. Hydrochloric acid makes **chlorides**.
+3. **Calcium chloride, water and carbon dioxide**.
+## watch
+- Using "strong" to mean "concentrated".
+- Mixing up gas tests. Hydrogen **pops** with a lit splint. Carbon dioxide turns **limewater milky**.
+## cards
+Test for carbon dioxide :: Turns limewater milky
+Salts made from sulfuric acid :: Sulfates
+Weak acid means :: Only partly ionised in water
+## terms
+neutralisation | 中和反应 | 中和反応
+salt | 盐 | 塩
+## quiz
+? Which gas forms when zinc reacts with dilute sulfuric acid?
+= Hydrogen
+- Oxygen
+- Carbon dioxide
+- Sulfur dioxide
+! Acid + metal gives a salt and hydrogen.
+? What is the pH of 0.01 mol/dm³ HCl?
+~ 2 | | -Math.log10(0.01)
+! HCl is strong, so $[\text{H}^+]=10^{-2}$ and pH is 2.
+? Which best describes 0.1 mol/dm³ ethanoic acid beside 0.1 mol/dm³ hydrochloric acid?
+= It has a higher pH
+- It has a lower pH
+- It has the same pH
+- It has no $\text{H}^+$ ions
+! It is weak, so fewer $\text{H}^+$ ions form.
+? Which pair makes copper(II) sulfate?
+= Copper(II) oxide and sulfuric acid
+- Copper and dilute sulfuric acid
+- Copper(II) oxide and nitric acid
+- Copper(II) chloride and water
+! Copper metal does not react with dilute sulfuric acid, but its oxide is a base and does.
+
+# s-redox | Chemistry | Redox and electrolysis | 氧化还原与电解 | 酸化還元と電気分解 | o a i g j
+## notes
+- **OIL RIG:** oxidation is loss of electrons, reduction is gain.
+- Oxidation number **goes up** in oxidation and **down** in reduction.
+- The **oxidising agent is itself reduced**.
+- Electrolysis: positive ions go to the **cathode** (negative) and are reduced. Negative ions go to the **anode** (positive) and are oxidised.
+- A more reactive metal **displaces** a less reactive one from its salt.
+- Moles of electrons $=\dfrac{It}{F}$, with $F=96\,500$ C/mol.
+## example
+In $\text{Zn}+\text{Cu}^{2+}\to\text{Zn}^{2+}+\text{Cu}$, what is oxidised?
+1. Zinc goes from 0 to +2, so it **loses 2 electrons**.
+2. **Zinc is oxidised**, and $\text{Cu}^{2+}$ is the oxidising agent.
+## watch
+- Mixing up the electrodes in electrolysis. **PANIC: positive anode, negative is cathode.**
+- In dilute solutions, $\text{H}^+$ or $\text{OH}^-$ may be discharged instead of the salt's ions.
+## cards
+OIL RIG :: Oxidation Is Loss, Reduction Is Gain (of electrons)
+Oxidation number of Mn in KMnO₄ :: +7
+Reduction happens at which electrode? :: Cathode
+## terms
+oxidation | 氧化 | 酸化
+reduction | 还原 | 還元
+electrolysis | 电解 | 電気分解
+## quiz
+? What is the oxidation number of S in $\text{H}_2\text{SO}_4$?
+~ 6 | | 8-2
+! $2(+1)+S+4(-2)=0$, so $S=+6$.
+? In the electrolysis of molten lead(II) bromide, the cathode produces
+= lead
+- bromine
+- hydrogen
+- oxygen
+! $\text{Pb}^{2+}$ moves to the cathode and gains electrons.
+? $\text{Cl}_2+2\text{Br}^-\to 2\text{Cl}^-+\text{Br}_2$. The oxidising agent is
+= $\text{Cl}_2$
+- $\text{Br}^-$
+- $\text{Cl}^-$
+- $\text{Br}_2$
+! Chlorine gains electrons, so it is reduced and is the oxidising agent.
+? Which metal displaces copper from copper(II) sulfate solution?
+= Iron
+- Silver
+- Gold
+- Platinum
+! Iron is more reactive than copper.
+
+# s-equil | Chemistry | Rates and equilibrium | 反应速率与化学平衡 | 反応速度と化学平衡 | o a i g j
+## notes
+- Reactions happen when particles **collide with at least the activation energy**.
+- Faster with higher **temperature, concentration, surface area**, or a **catalyst**.
+- A catalyst gives a path with **lower activation energy** and is not used up.
+- At equilibrium the forward and backward **rates are equal**, and concentrations stay constant.
+- **Le Chatelier:** the position shifts to **oppose** the change.
+- Only **temperature** changes the value of $K_c$. A catalyst does not shift equilibrium.
+- Rate $=k[\text{A}]^m[\text{B}]^n$, with orders found **by experiment**.
+## example
+$\text{N}_2+3\text{H}_2\rightleftharpoons 2\text{NH}_3$ is exothermic. What gives the best yield?
+1. Fewer gas moles on the right (4 to 2), so **high pressure** helps.
+2. The forward reaction gives out heat, so **low temperature** helps.
+3. Industry uses a moderate temperature so that the **rate** is not too slow.
+## watch
+- Saying a catalyst increases yield. It only gets there **faster**.
+- Saying the reaction stops at equilibrium. Both directions continue.
+## cards
+What changes the value of Kc? :: Temperature only
+Effect of a catalyst on equilibrium position :: None
+Why does heating speed up a reaction? :: More particles have at least the activation energy
+## terms
+activation energy | 活化能 | 活性化エネルギー
+equilibrium | 平衡 | 平衡
+## quiz
+? Doubling [A] makes the rate 4 times as fast. What is the order with respect to A?
+~ 2 | | Math.log2(4)
+! $2^n=4$, so $n=2$.
+? $\text{N}_2\text{O}_4\text{(g)}\rightleftharpoons 2\text{NO}_2\text{(g)}$. Increasing the pressure shifts the position
+= left, to fewer gas moles
+- right, to more gas moles
+- nowhere
+- right, because pressure adds heat
+! The system opposes the rise by making fewer gas particles.
+? Powdered marble reacts faster than lumps because of its
+= larger surface area
+- higher temperature
+- lower activation energy
+- greater mass
+! More particles are exposed to collisions.
+? An exothermic equilibrium is heated. $K_c$
+= decreases
+- increases
+- stays the same
+- becomes zero
+! It shifts in the endothermic direction, back towards the reactants.
+
+# s-org | Chemistry | Organic chemistry | 有机化学 | 有機化学 | o a i g j
+## notes
+- **Alkanes** $\text{C}_n\text{H}_{2n+2}$: single bonds only. **Alkenes** $\text{C}_n\text{H}_{2n}$: one C=C double bond.
+- Test for C=C: **bromine water turns from orange-brown to colourless**.
+- Alcohols have –OH, carboxylic acids –COOH, esters –COO–.
+- Primary alcohol → aldehyde → **carboxylic acid** when oxidised. A secondary alcohol gives a **ketone**.
+- Acid + alcohol ⇌ **ester + water**, with concentrated sulfuric acid as catalyst.
+- **Isomers** have the same molecular formula but different structures.
+- **Addition** polymers come from alkenes. **Condensation** polymers also lose a small molecule.
+## example
+Name the ester made from ethanol and ethanoic acid.
+1. The alcohol gives the first part: **ethyl**.
+2. The acid gives the second part: **ethanoate**.
+3. **Ethyl ethanoate**.
+## watch
+- Naming the ester the wrong way round. **Alcohol first, acid second.**
+- Tertiary alcohols are **not** oxidised by acidified potassium dichromate(VI).
+## cards
+General formula of an alkene :: CₙH₂ₙ
+Test for an alkene :: Bromine water is decolourised
+Secondary alcohol oxidises to :: A ketone
+## terms
+alkene | 烯烃 | アルケン
+ester | 酯 | エステル
+isomer | 同分异构体 | 異性体
+## quiz
+? How many hydrogen atoms are in the alkane with 5 carbon atoms?
+~ 12 | | 2*5+2
+! $2n+2=12$.
+? Which decolourises bromine water?
+= Propene
+- Propane
+- Ethanol
+- Methane
+! Propene has a C=C bond.
+? Propan-1-ol is heated under reflux with excess acidified potassium dichromate(VI). The product is
+= propanoic acid
+- propanone
+- propene
+- propyl propanoate
+! A primary alcohol is oxidised all the way to the carboxylic acid.
+? How many structural isomers does $\text{C}_4\text{H}_{10}$ have?
+~ 2 | | 2
+! Butane and 2-methylpropane.
+
+# s-cell | Biology | Cells, transport and enzymes | 细胞、物质运输与酶 | 細胞・物質輸送・酵素 | s o a i g j
+## notes
+- **Nucleus** holds DNA. **Mitochondria** release energy by aerobic respiration. **Ribosomes** make proteins. **Chloroplasts** carry out photosynthesis.
+- Plant cells also have a **cell wall, chloroplasts and a large vacuole**.
+- **Diffusion:** high to low concentration. **Osmosis:** water moves from higher to lower **water potential** through a partially permeable membrane.
+- **Active transport:** against the gradient, **needs energy**.
+- Enzymes are biological catalysts with an **active site** that fits the substrate.
+- High temperature or the wrong pH **denatures** an enzyme by changing the shape of its active site.
+## example
+A potato strip in strong salt solution gets shorter. Explain.
+1. The solution has a **lower water potential** than the cells.
+2. Water leaves the cells by **osmosis** through partially permeable membranes.
+3. The cells become flaccid, so the strip shrinks.
+## watch
+- Saying enzymes are "killed". They are **denatured**. They were never alive.
+- Low temperature does **not** denature enzymes. It only slows them.
+## cards
+Where does aerobic respiration mainly happen? :: Mitochondria
+Osmosis moves what? :: Water
+What does denatured mean? :: The active site has changed shape
+## terms
+osmosis | 渗透 | 浸透
+enzyme | 酶 | 酵素
+## quiz
+? Which is found in plant cells but not animal cells?
+= Cell wall
+- Nucleus
+- Mitochondrion
+- Ribosome
+! Animal cells have only a cell membrane.
+? A red blood cell is put in pure water. It will
+= swell and burst
+- shrink
+- stay the same
+- become firm but not burst
+! Water enters by osmosis, and there is no cell wall to resist.
+? Root hair cells take in mineral ions from very dilute soil water by
+= active transport
+- osmosis
+- diffusion
+- evaporation
+! The ions move against the concentration gradient, which needs energy.
+? An enzyme works best at 37 °C. At 80 °C it stops because
+= its active site has changed shape
+- its substrate has run out
+- it moves too slowly
+- it has been used up
+! Heat breaks the bonds that hold its shape.
+
+# s-body | Biology | Human body systems | 人体系统 | ヒトの体 | s o a i g j
+## notes
+- **Digestion:** starch → glucose (amylase, maltase), protein → amino acids (protease), fat → fatty acids and glycerol (lipase). Absorption is mainly in the **small intestine**, through **villi**.
+- **Blood:** arteries carry blood **away** from the heart, veins carry it **back** and have valves. Capillaries exchange materials.
+- The left side of the heart has a **thicker wall** because it pumps to the whole body.
+- **Alveoli** suit gas exchange: large surface, one-cell-thick walls, many capillaries, moist lining.
+- Homeostasis: **insulin lowers** blood glucose and **glucagon raises** it.
+- A reflex: receptor → sensory neurone → relay neurone → motor neurone → effector.
+## example
+How are villi adapted for absorption?
+1. They are many and folded, giving a **large surface area**.
+2. Their walls are **one cell thick**, so the distance is short.
+3. A **rich blood supply** carries food away and keeps the gradient steep.
+## watch
+- The pulmonary artery carries **deoxygenated** blood. It is still an artery because it leaves the heart.
+- Breathing is moving air. **Respiration** is releasing energy in cells.
+## cards
+Which hormone lowers blood glucose? :: Insulin
+Which blood vessels have valves? :: Veins
+Where is digested food absorbed? :: Small intestine (villi)
+## terms
+artery / vein | 动脉 / 静脉 | 動脈 / 静脈
+insulin | 胰岛素 | インスリン
+## quiz
+? Which part of the heart has the thickest wall?
+= Left ventricle
+- Right ventricle
+- Left atrium
+- Right atrium
+! It pumps blood all around the body at high pressure.
+? Which enzyme digests protein?
+= Protease
+- Amylase
+- Lipase
+- Maltase
+! Proteases break proteins into smaller chains and amino acids.
+? After a sugary meal, the pancreas releases more
+= insulin
+- glucagon
+- adrenaline
+- amylase into the blood
+! Insulin makes the liver and muscles take up glucose and store it as glycogen.
+? Which vessel carries oxygenated blood to the heart?
+= Pulmonary vein
+- Pulmonary artery
+- Vena cava
+- Aorta
+! It brings blood back from the lungs.
+
+# s-photo | Biology | Photosynthesis and respiration | 光合作用与呼吸作用 | 光合成と呼吸 | s o a i g j
+## notes
+- Photosynthesis: **carbon dioxide + water → glucose + oxygen**, using light and chlorophyll.
+- Aerobic respiration: **glucose + oxygen → carbon dioxide + water + energy**.
+- Plants **respire all day and night** but photosynthesise only in light.
+- Limiting factors: **light, carbon dioxide, temperature**. The one in shortest supply controls the rate.
+- **Stomata** let gases in and out. **Guard cells** open and close them.
+- {a i g j} The light-dependent stage makes **ATP and reduced NADP**. The Calvin cycle uses them to fix carbon dioxide.
+## example
+On a graph, the rate rises with light and then levels off. Why?
+1. At first **light** is limiting, so more light means a faster rate.
+2. On the flat part light is no longer limiting.
+3. Another factor, such as **carbon dioxide or temperature**, now limits the rate.
+## watch
+- Saying plants respire only at night.
+- Forgetting to **destarch** a plant before testing which factors it needs.
+## cards
+Word equation for photosynthesis :: Carbon dioxide + water → glucose + oxygen
+Test for starch :: Iodine turns blue-black
+When do plants respire? :: All the time
+## terms
+photosynthesis | 光合作用 | 光合成
+respiration | 呼吸作用 | 呼吸
+## quiz
+? At night a healthy plant gives out
+= carbon dioxide
+- oxygen
+- both in equal amounts
+- neither gas
+! With no light it only respires.
+? Which gas is made in photosynthesis?
+= Oxygen
+- Carbon dioxide
+- Nitrogen
+- Hydrogen
+! Oxygen comes from the splitting of water.
+? On a bright, warm day in a closed greenhouse, which factor most likely limits photosynthesis?
+= Carbon dioxide
+- Light
+- Temperature
+- Oxygen
+! Light and warmth are plentiful, and the plants use up the carbon dioxide.
+? In humans, vigorous exercise without enough oxygen makes
+= lactic acid
+- ethanol
+- glucose
+- starch
+! That is anaerobic respiration. Yeast makes ethanol instead.
+
+# s-gene | Biology | Genetics and DNA | 遗传与DNA | 遺伝とDNA | o a i g j
+## notes
+- DNA pairs: **A–T and C–G**. In RNA, U replaces T.
+- **DNA → mRNA (transcription) → protein (translation).** Three bases (a codon) code for one amino acid.
+- **Genotype** is the alleles, such as Bb. **Phenotype** is what you see.
+- A **recessive** allele shows only when there are two copies.
+- Bb × Bb gives phenotypes in the ratio **3 : 1**. Bb × bb gives **1 : 1**.
+- **Mitosis:** 2 identical cells. **Meiosis:** 4 different cells with **half** the chromosomes.
+- **Natural selection:** variation → better-suited individuals survive and reproduce → their alleles become more common.
+## example
+Two parents who do not have a recessive condition have a child who does. What is the chance for the next child?
+1. The child is aa, so each parent gave an a. Both parents are Aa.
+2. Aa × Aa gives AA, Aa, Aa, aa.
+3. The chance is **$\frac{1}{4}$**, the same for every child.
+## watch
+- Saying organisms change **because they need to**. Variation comes first, by chance.
+- Thinking one child with a condition changes the chance for the next.
+## cards
+DNA base that pairs with adenine :: Thymine
+mRNA to protein is called :: Translation
+Meiosis makes cells with :: Half the number of chromosomes
+## terms
+gene | 基因 | 遺伝子
+natural selection | 自然选择 | 自然選択
+## quiz
+? A double-stranded DNA molecule is 30% adenine. What percentage of it is thymine?
+~ 30 | % | 30
+! In double-stranded DNA, A = T.
+? A human body cell has 46 chromosomes. How many are in a sperm cell?
+~ 23 | | 46/2
+! Meiosis halves the number.
+? Tall (T) is dominant to short (t). Tt × tt gives what fraction of short offspring?
+= $\frac{1}{2}$
+- $\frac{1}{4}$
+- $\frac{3}{4}$
+- none
+! The offspring are Tt and tt in equal numbers.
+? Why do antibiotic-resistant bacteria become common?
+= Resistant ones survive and reproduce
+- Antibiotics make each bacterium learn resistance
+- Bacteria choose to change
+- Patients become resistant
+! Resistance arises by chance mutation, and the antibiotic removes the others.
+
+# s-eco | Biology | Ecology and cycles | 生态系统与物质循环 | 生態系と物質循環 | s o a i g j
+## notes
+- Energy **flows** through an ecosystem and is lost at each level. Nutrients are **recycled**.
+- Only about **10%** of energy passes to the next level, so food chains are short.
+- Carbon cycle: photosynthesis **removes** carbon dioxide. Respiration, decay and burning **return** it.
+- Nitrogen cycle: **nitrogen-fixing** bacteria make nitrogen usable, **nitrifying** bacteria make nitrates, **denitrifying** bacteria return nitrogen gas.
+- **Eutrophication:** fertiliser → algae bloom → plants below die → bacteria decay them and use up oxygen → fish die.
+## example
+Grass holds 20 000 kJ. About how much reaches a second consumer (a fox eating rabbits)?
+1. Rabbits get about 10%: 2000 kJ.
+2. The fox gets about 10% of that: **200 kJ**.
+## watch
+- Saying energy is recycled. Only **materials** are.
+- In eutrophication, fish die from **lack of oxygen**, not from poison.
+## cards
+How much energy passes to the next level? :: About 10%
+What do decomposers do? :: Break down dead matter and return nutrients
+What removes carbon dioxide from the air? :: Photosynthesis
+## terms
+ecosystem | 生态系统 | 生態系
+nitrogen cycle | 氮循环 | 窒素循環
+## quiz
+? Producers hold 50 000 kJ. With 10% passed on each time, how much reaches the third trophic level, in kJ?
+~ 500 | kJ | 50000*0.1*0.1
+! Level 2 gets 5000 and level 3 gets 500.
+? Which process takes carbon dioxide out of the air?
+= Photosynthesis
+- Respiration
+- Decay
+- Burning fuel
+! The other three release it.
+? Fertiliser runs into a lake and fish die. The direct cause is
+= low oxygen from bacterial decay
+- fertiliser poisoning the fish
+- too much oxygen from algae
+- the water getting colder
+! Bacteria decaying the dead plants use up the oxygen.

@@ -1,0 +1,562 @@
+# h-source | Skills | Working with sources | 史料分析 | 資料の読み取り | s o a i g j
+## notes
+- Ask of every source: **who** made it, **when**, **for whom** and **why**.
+- **Inference:** say what the source suggests, then support it with a **detail from the source**.
+- **Comparison:** compare the same thing in both sources. Give a similarity **and** a difference in **message**, not in topic.
+- **Reliability:** cross-check with **other sources** and your own knowledge, and consider the maker's **purpose**.
+- A biased source is still **useful**. It shows what its maker wanted people to think.
+## example
+A 1916 government poster shows a smiling soldier and the words "Join your friends today". What is its purpose?
+1. Made by the government during a war, for young men.
+2. It makes the army look friendly and safe.
+3. **Purpose:** to persuade men to join up. A strong answer names the audience and the action wanted.
+## watch
+- Writing "it is biased so it is useless".
+- Describing the source without answering the question.
+## cards
+Four questions to ask of a source :: Who, when, for whom, why
+How do you test reliability? :: Cross-check with other sources and knowledge
+Is a biased source useless? :: No, it shows its maker's views and aims
+## terms
+primary source | 一手史料 | 一次資料
+bias | 偏见 | 偏り
+## quiz
+? Which is a primary source for life in 1920?
+= A diary written in 1920
+- A 2015 textbook chapter on the 1920s
+- A 1990 film set in 1920
+- A modern website about 1920
+! It was made at the time by someone who was there.
+? The best way to test whether a source is reliable is to
+= check it against other sources
+- see how old it is
+- count how many facts it has
+- see whether you agree with it
+! Agreement between independent sources makes a claim stronger.
+? Two sources both describe a strike. One blames the workers and one blames the owners. They differ in
+= message
+- topic
+- date only
+- language only
+! They share a topic but make opposite points.
+
+# h-indrev | History | The Industrial Revolution | 工业革命 | 産業革命 | s i g j
+## notes
+- Began in **Britain in the later 18th century** and spread to Europe, North America and Japan.
+- Causes in Britain included **coal and iron, capital from trade, new farming methods, markets and inventions**.
+- **Steam power** (improved by James Watt) moved work from homes to **factories**.
+- **Urbanisation:** people moved to fast-growing cities with crowded housing and disease.
+- Long term: higher output and living standards. Short term: **long hours, child labour and pollution**, which led to unions and factory laws.
+## example
+"The Industrial Revolution improved people's lives." How far do you agree?
+1. Agree: cheaper goods, new jobs, better transport, and rising wages over time.
+2. Disagree: dangerous work, child labour and poor housing, above all in the early decades.
+3. Judgement: weigh by **time and group**. Many workers gained later than factory owners did.
+## watch
+- Giving only one cause. Show how causes **worked together**.
+- Treating "people" as one group.
+## cards
+Where did the Industrial Revolution begin? :: Britain
+Whose improvements made the steam engine far more efficient? :: James Watt
+Urbanisation means :: A growing share of people living in towns and cities
+## terms
+industrialisation | 工业化 | 工業化
+factory | 工厂 | 工場
+## quiz
+? Which natural resource powered early British industry?
+= Coal
+- Oil
+- Uranium
+- Natural gas
+! Britain had large, accessible coalfields.
+? Which was the first industry to be widely mechanised in Britain?
+= Textiles
+- Cars
+- Electronics
+- Aircraft
+! Machines for spinning and weaving cotton came first.
+? What was a direct result of factories opening in towns?
+= Rapid growth of cities
+- Fall in coal use
+- End of trade
+- Less pollution
+! Workers moved to where the jobs were.
+
+# h-meiji | History | Meiji Japan and modernisation | 明治维新与日本近代化 | 明治維新と近代化 | s o g j
+## notes
+- For over two centuries the **Tokugawa shogunate** tightly limited foreign contact.
+- In **1853** Commodore Perry's American ships arrived and demanded trade. **Unequal treaties** followed.
+- **1868: Meiji Restoration.** Power was returned to the emperor in name, and new leaders reformed the country.
+- Reforms: **domains replaced by prefectures (1871)**, compulsory education (1872), **conscription and land tax reform (1873)**.
+- The **Meiji Constitution (1889)** set up a parliament, the Imperial Diet.
+- Japan won wars with China (**1894–95**) and Russia (**1904–05**) and became an imperial power.
+## example
+Why did Japan modernise so quickly after 1868?
+1. **Outside threat:** leaders feared being controlled by Western powers.
+2. **Government action:** it built railways, model factories and schools.
+3. **Foundations:** fairly high literacy and developed trade already existed.
+4. Link them: the threat gave the motive, and the foundations made fast change possible.
+## watch
+- Saying Japan was fully closed before 1853. **Limited** trade continued, for example with the Dutch and Chinese at Nagasaki.
+## cards
+Year of the Meiji Restoration :: 1868
+Who arrived with ships in 1853? :: Commodore Matthew Perry
+What replaced the domains in 1871? :: Prefectures
+## terms
+Meiji Restoration | 明治维新 | 明治維新
+constitution | 宪法 | 憲法
+## quiz
+? In which year did the Meiji Restoration begin?
+~ 1868 | | 1868
+! The shogunate ended and imperial rule was declared restored in 1868.
+? Why did Meiji leaders send the Iwakura Mission abroad?
+= To study Western systems and seek treaty revision
+- To colonise Europe
+- To hire a new shogun
+- To close trade again
+! The mission of 1871–73 visited the United States and Europe.
+? Which reform came in 1873?
+= Conscription
+- The Meiji Constitution
+- The arrival of Perry
+- The Russo-Japanese War
+! The Conscription Ordinance of 1873 created a national army.
+
+# h-china | History | China from 1911 to 1949 | 中国：1911年至1949年 | 中国：1911年から1949年 | o i g j
+## notes
+- The **1911 Revolution** ended the Qing dynasty. The **Republic of China** was founded in 1912 with Sun Yat-sen as provisional president.
+- **Warlords** controlled much of China after 1916.
+- **May Fourth Movement (1919):** protests began in Beijing over the decision at Versailles to give German rights in Shandong to Japan.
+- The Chinese Communist Party was founded in **1921**. The **First United Front** with the Kuomintang lasted from 1923–24 until 1927.
+- **Long March: 1934–35.** Full-scale war with Japan: **1937–45**.
+- Civil war resumed after 1945. The **People's Republic of China** was proclaimed on **1 October 1949**, and the Kuomintang government moved to Taiwan.
+## example
+Give two reasons historians offer for the Communist victory in 1949.
+1. **Support in the countryside**, helped by land reform.
+2. **Kuomintang weaknesses:** severe inflation, corruption and military mistakes.
+3. A strong essay **weighs** these and links them, for example how inflation cost the government city support.
+## watch
+- Mixing up the two United Fronts: **1920s** (against warlords) and **1937** (against Japan).
+## cards
+Which dynasty ended after 1911? :: Qing
+Year of the May Fourth Movement :: 1919
+Date the People's Republic was proclaimed :: 1 October 1949
+## terms
+revolution | 革命 | 革命
+civil war | 内战 | 内戦
+## quiz
+? What sparked the May Fourth Movement?
+= The Versailles decision on Shandong
+- The fall of the Qing dynasty
+- The Long March
+- The founding of the Communist Party
+! Students protested that German rights in Shandong went to Japan.
+? In which year was the Chinese Communist Party founded?
+~ 1921 | | 1921
+! It held its first congress in Shanghai in July 1921.
+? Put in order: which came last?
+= Long March
+- 1911 Revolution
+- May Fourth Movement
+- Founding of the Communist Party
+! 1911, 1919, 1921, then 1934–35.
+
+# h-ww1 | History | Causes of the First World War | 第一次世界大战的起因 | 第一次世界大戦の原因 | s o i g j
+## notes
+- Long-term causes, **MAIN**: **M**ilitarism, **A**lliances, **I**mperialism, **N**ationalism.
+- **Triple Alliance:** Germany, Austria-Hungary, Italy. **Triple Entente:** France, Russia, Britain.
+- Trigger: the **assassination of Archduke Franz Ferdinand** in Sarajevo on **28 June 1914**.
+- **July Crisis:** Austria-Hungary, backed by Germany, declared war on Serbia. Russia mobilised, and the alliances pulled others in.
+- The **Treaty of Versailles (1919)** made Germany accept responsibility, pay reparations, lose land and limit its army to 100 000.
+- Historians still **debate** how to share the blame.
+## example
+"The alliance system was the main cause of the war." How would you plan an answer?
+1. For: alliances turned a local conflict into a European one.
+2. Against: alliances did not force every step. Italy stayed out in 1914, and leaders **chose** to escalate.
+3. Compare with another cause, then **judge** which mattered more and why.
+## watch
+- Confusing the **trigger** with the long-term causes.
+- Listing MAIN without explaining how each led to war.
+## cards
+MAIN stands for :: Militarism, Alliances, Imperialism, Nationalism
+Where was Franz Ferdinand killed? :: Sarajevo
+Army limit set by Versailles :: 100 000 men
+## terms
+alliance | 同盟 | 同盟
+treaty | 条约 | 条約
+## quiz
+? Which country was in the Triple Entente?
+= Russia
+- Italy
+- Austria-Hungary
+- Germany
+! The Entente was France, Russia and Britain.
+? In which year did the First World War begin?
+~ 1914 | | 1914
+! Austria-Hungary declared war on Serbia on 28 July 1914.
+? Which was a term of the Treaty of Versailles?
+= Germany's army was limited to 100 000
+- Germany gained Alsace-Lorraine
+- Germany joined with Austria
+- Germany received reparations
+! Alsace-Lorraine returned to France, and union with Austria was forbidden.
+? The assassination at Sarajevo is best described as
+= a short-term trigger
+- a long-term cause
+- a result of the war
+- unconnected to the war
+! It set off a crisis that long-term tensions had made dangerous.
+
+# h-ww2 | History | The Second World War | 第二次世界大战 | 第二次世界大戦 | s o i g j
+## notes
+- The **Great Depression** (from 1929) helped extreme parties gain support. **Hitler became Chancellor in January 1933**.
+- Germany broke the Versailles terms: the Rhineland (1936), Austria and the Sudetenland (1938).
+- **Appeasement:** Britain and France gave way at **Munich (1938)** to avoid war.
+- War in Europe began when Germany invaded **Poland on 1 September 1939**.
+- War in Asia: Japan and China were at full-scale war from 1937. Japan attacked **Pearl Harbor and Malaya in December 1941**.
+- **Singapore fell on 15 February 1942.** Germany surrendered in May 1945. Japan announced its surrender on 15 August and signed on 2 September 1945.
+- The **Holocaust** was the Nazi murder of about six million Jews. Millions of others were also killed.
+## example
+Was appeasement a mistake?
+1. Criticism: it let Germany grow stronger and encouraged further demands.
+2. Defence: Britain was not ready, the public feared another war, and some terms of Versailles seemed unfair.
+3. Judge it on **what leaders knew at the time**, not only on what came later.
+## watch
+- Saying the war started in 1941. That was the wider **Pacific** war.
+- Judging only with hindsight.
+## cards
+What event started the war in Europe? :: Germany's invasion of Poland, 1 September 1939
+Date Singapore fell :: 15 February 1942
+Appeasement means :: Giving in to demands to avoid war
+## terms
+appeasement | 绥靖政策 | 宥和政策
+surrender | 投降 | 降伏
+## quiz
+? At which conference was the Sudetenland given to Germany?
+= Munich, 1938
+- Yalta, 1945
+- Versailles, 1919
+- Potsdam, 1945
+! Britain, France, Italy and Germany agreed it without Czechoslovakia.
+? In which year did Singapore fall to Japanese forces?
+~ 1942 | | 1942
+! British forces surrendered on 15 February 1942.
+? How did the Great Depression help Hitler?
+= Unemployment made voters turn to extreme parties
+- It made Germany rich
+- It ended the Treaty of Versailles
+- It brought Britain into an alliance with him
+! Economic hardship weakened trust in the moderate parties.
+
+# h-cold | History | The Cold War | 冷战 | 冷戦 | o a i g j
+## notes
+- Rivalry between the **USA and the USSR** from about 1945 to 1991, without direct full-scale war between them.
+- Roots: different **ideologies**, mistrust, and disputes over post-war Europe.
+- **Truman Doctrine and Marshall Plan (1947)**, **Berlin Blockade (1948–49)**, **NATO (1949)**, **Warsaw Pact (1955)**.
+- **Korean War 1950–53.** **Cuban Missile Crisis, October 1962.** **Vietnam War**, ending in 1975.
+- **Détente** in the 1970s eased tension. Gorbachev's **glasnost and perestroika** came in the 1980s.
+- The **Berlin Wall fell in November 1989** and the **USSR dissolved in December 1991**.
+## example
+Who was more responsible for the start of the Cold War?
+1. **Traditional** view: Soviet expansion in Eastern Europe.
+2. **Revisionist** view: American economic and political aims.
+3. **Post-revisionist** view: mutual misunderstanding and fear.
+4. Use events as evidence and reach your **own** supported judgement.
+## watch
+- Calling it a war with no fighting. There were many **proxy wars**.
+- Presenting one school of historians as fact.
+## cards
+Year of the Cuban Missile Crisis :: 1962
+What was the Marshall Plan? :: American economic aid to rebuild Western Europe
+Glasnost means :: Openness
+## terms
+Cold War | 冷战 | 冷戦
+containment | 遏制政策 | 封じ込め政策
+## quiz
+? The policy of stopping communism from spreading is called
+= containment
+- appeasement
+- isolationism
+- détente
+! It shaped American policy from 1947.
+? In which year did the Berlin Wall fall?
+~ 1989 | | 1989
+! It was opened on 9 November 1989.
+? Which came first?
+= Berlin Blockade
+- Cuban Missile Crisis
+- Korean War
+- Warsaw Pact
+! 1948, then 1950, 1955 and 1962.
+? NATO was formed as
+= a military alliance
+- a trade bloc
+- a loan scheme
+- a peace treaty with the USSR
+! An attack on one member counts as an attack on all.
+
+# h-sg | History | Singapore: from port to independence | 新加坡：从港口到独立 | シンガポールの独立まで | p s o
+## notes
+- **1819:** Stamford Raffles set up a British trading post. The island already had a long history as a port, known as **Temasek**.
+- It grew because of its **position on sea routes, free port status and immigration**.
+- **1942–45:** Japanese Occupation, a time of hardship. It weakened belief in British protection.
+- **1959:** full internal self-government, with **Lee Kuan Yew** as Prime Minister.
+- **September 1963:** Singapore joined **Malaysia**. **9 August 1965:** it became independent.
+- Early challenges: **jobs, housing (HDB, set up in 1960), defence (National Service from 1967)** and racial harmony.
+## example
+Why did Singapore separate from Malaysia in 1965?
+1. **Political:** the PAP and the Alliance competed and disagreed over how the country should be run.
+2. **Economic:** there were disputes over a common market and taxes.
+3. **Social:** racial tension, including the riots of 1964.
+4. Show how these **added to one another**.
+## watch
+- Saying Singapore was empty before 1819.
+- Mixing up 1959 (self-government) with 1965 (independence).
+## cards
+Date of Singapore's independence :: 9 August 1965
+When did Singapore join Malaysia? :: September 1963
+What was set up in 1960 to build homes? :: Housing & Development Board (HDB)
+## terms
+independence | 独立 | 独立
+self-government | 自治 | 自治
+## quiz
+? In which year did Singapore become independent?
+~ 1965 | | 1965
+! It separated from Malaysia on 9 August 1965.
+? What did Singapore gain in 1959?
+= Full internal self-government
+- Full independence
+- Membership of Malaysia
+- Its own currency
+! Britain still handled defence and foreign affairs.
+? Why did many traders come to early Singapore?
+= It was a free port on key sea routes
+- It had gold mines
+- It had large farms
+- It taxed all goods heavily
+! No customs duties and a good position attracted trade.
+
+# h-plate | Geography | Plate tectonics and earthquakes | 板块构造与地震 | プレートと地震 | s o i g j
+## notes
+- The Earth's **lithosphere** is broken into plates that move a few centimetres each year.
+- **Divergent** (apart): new crust forms, for example the Mid-Atlantic Ridge.
+- **Convergent** (together): an oceanic plate **subducts**, giving trenches, volcanoes and strong earthquakes. Two continental plates make **fold mountains** such as the Himalayas.
+- **Transform** (sliding past): earthquakes but few volcanoes, for example the San Andreas Fault.
+- **Focus** is where an earthquake starts. **Epicentre** is the point on the surface directly above it.
+- Damage depends on **magnitude, depth, distance, building quality, population and preparation**.
+## example
+Why does Japan have many earthquakes and volcanoes?
+1. It lies where **four plates meet**.
+2. Oceanic plates subduct beneath the plates that carry Japan.
+3. Stress builds up and is released as **earthquakes**. Melting above the sinking plate feeds **volcanoes**.
+## watch
+- Saying a higher magnitude always means more deaths. **Preparation and buildings** matter greatly.
+- Volcanoes at continental collisions like the Himalayas are rare, because there is little subduction of oceanic plate.
+## cards
+Point on the surface above the focus :: Epicentre
+Where does new oceanic crust form? :: Divergent boundaries (mid-ocean ridges)
+Example of a transform boundary :: San Andreas Fault
+## terms
+plate | 板块 | プレート
+earthquake | 地震 | 地震
+subduction | 俯冲 | 沈み込み
+## quiz
+? The Himalayas formed at which kind of boundary?
+= Continental–continental convergent
+- Divergent
+- Transform
+- Oceanic–oceanic convergent
+! The Indian and Eurasian plates are pushing together.
+? Each step up in moment magnitude releases about how many times more energy?
+= 32
+- 2
+- 10
+- 100
+! The shaking recorded on a seismogram grows about 10 times, but energy grows about 32 times.
+? Two earthquakes have the same magnitude. Which does more damage, other things equal?
+= The shallower one
+- The deeper one
+- They are always the same
+- The one farther from cities
+! Less energy is lost before the waves reach the surface.
+
+# h-weather | Geography | Weather, climate and climate change | 天气、气候与气候变化 | 天気・気候・気候変動 | s o i g j
+## notes
+- **Weather** is day to day. **Climate** is the average over about **30 years**.
+- Temperature depends on **latitude, altitude, distance from the sea, ocean currents and winds**.
+- It gets cooler by about **6.5 °C for every 1000 m** you climb.
+- **Relief rain:** moist air rises over mountains, cools and condenses. The far side is a dry **rain shadow**.
+- **Monsoon:** seasonal winds that reverse because land and sea heat at different rates.
+- **Greenhouse gases** trap heat. Burning fossil fuels and clearing forests raise their level, which is the main cause of recent warming.
+- Responses: **mitigation** cuts the cause, **adaptation** reduces the harm.
+## example
+Town A is at 200 m and 28 °C. Estimate the temperature at Town B, at 1200 m.
+1. The height difference is 1000 m.
+2. That is a drop of about 6.5 °C.
+3. **About 21.5 °C**.
+## watch
+- Using one cold day as evidence about climate.
+- Mixing up mitigation (planting trees) and adaptation (building sea walls).
+## cards
+Climate is averaged over about :: 30 years
+Dry side of a mountain :: Rain shadow (leeward side)
+Building a sea wall: mitigation or adaptation? :: Adaptation
+## terms
+climate | 气候 | 気候
+monsoon | 季风 | 季節風（モンスーン）
+greenhouse effect | 温室效应 | 温室効果
+## quiz
+? It is 30 °C at sea level. About what is it at 2000 m, in °C? Use 6.5 °C per 1000 m.
+~ 17 | °C | 30-13
+! $30-2\times 6.5=17$.
+? Why do coastal places have cooler summers than inland places?
+= The sea heats up more slowly than land
+- The sea is always frozen
+- The Sun is farther from the coast
+- Coasts are always higher
+! Water has a high heat capacity, so sea air stays cooler in summer.
+? Which is mitigation?
+= Replacing coal power with solar power
+- Building sea walls
+- Growing drought-resistant crops
+- Raising houses on stilts
+! It cuts emissions, the cause. The others reduce harm.
+? Rain falls mostly on which side of a mountain?
+= Windward
+- Leeward
+- The southern side
+- Neither side
+! Moist air rises there, cools and condenses.
+
+# h-river | Geography | Rivers and coasts | 河流与海岸 | 川と海岸 | s o i g j
+## notes
+- Rivers and waves do three jobs: **erosion, transport and deposition**.
+- Upper course: steep, V-shaped valleys and waterfalls. Lower course: wide **floodplains, meanders and deltas**.
+- On a meander, the **outside bend** is faster and erodes. The **inside bend** is slower and deposits.
+- **Longshore drift** moves sand along a coast when waves arrive at an angle.
+- **Hard engineering:** sea walls, groynes, dams. **Soft engineering:** beach nourishment, mangroves.
+- Flood risk rises with **heavy rain, steep slopes, hard surfaces and cleared forests**.
+## example
+How does an ox-bow lake form?
+1. Erosion on the outside bends makes the neck of a meander narrower.
+2. In a flood, the river **cuts through the neck**.
+3. Deposition seals the old bend, leaving an **ox-bow lake**.
+## watch
+- Swapping the inside and outside bends.
+- Saying groynes solve erosion. They can **starve beaches farther along**.
+## cards
+Where does a meander erode? :: The outside bend
+What moves sand along a beach? :: Longshore drift
+Example of soft engineering :: Beach nourishment or planting mangroves
+## terms
+erosion | 侵蚀 | 侵食
+deposition | 沉积 | 堆積
+delta | 三角洲 | 三角州
+## quiz
+? A delta forms when a river
+= slows down and drops its sediment at the sea
+- speeds up near the sea
+- cuts through hard rock
+- freezes in winter
+! Slower water cannot carry as much material.
+? Which is a hard engineering method?
+= Building a sea wall
+- Planting mangroves
+- Adding sand to a beach
+- Leaving land to flood
+! It uses a solid built structure.
+? Why does building a city raise flood risk?
+= Hard surfaces make water reach rivers faster
+- Buildings attract rain clouds
+- Roads soak up more water
+- Rivers become deeper
+! Less water soaks in, so the river rises quickly.
+
+# h-pop | Geography | Population, cities and development | 人口、城市与发展 | 人口・都市・開発 | s o a i g j
+## notes
+- Natural increase = **birth rate − death rate**. Migration also changes population.
+- **Demographic transition:** death rates fall first, then birth rates, so population grows fast in between.
+- **Ageing populations** raise the **dependency ratio**: more people to support per worker.
+- **Push factors** drive people out (few jobs, conflict). **Pull factors** attract them (work, schools).
+- Development is measured by **GDP per person, life expectancy, schooling** and the **Human Development Index (HDI)**, which combines all three.
+- Population density = people ÷ area.
+## example
+A country has 60 million people on 240 000 km². Find its population density.
+1. $60\,000\,000\div 240\,000$.
+2. **250 people per km²**.
+## watch
+- Using total GDP to compare how well off people are. Use GDP **per person**.
+- Birth and death rates are usually **per 1000 people**, not per cent.
+## cards
+HDI combines which three things? :: Income, life expectancy and education
+Natural increase formula :: Birth rate − death rate
+Pull factor example :: Better jobs in the city
+## terms
+population density | 人口密度 | 人口密度
+urbanisation | 城市化 | 都市化
+ageing society | 老龄化社会 | 高齢化社会
+## quiz
+? Birth rate is 18 and death rate is 8 per 1000. What is the natural increase in %?
+~ 1 | % | (18-8)/10
+! $18-8=10$ per 1000, which is 1%.
+? 6 million people live on 750 km². What is the density in people per km²?
+~ 8000 | per km² | 6000000/750
+! $6\,000\,000\div 750=8000$.
+? In the demographic transition, population grows fastest when
+= death rates have fallen but birth rates are still high
+- both rates are high
+- both rates are low
+- birth rates are below death rates
+! The gap between the two rates is widest then.
+? Which is a push factor?
+= Lack of jobs in a village
+- Good schools in the city
+- Higher city wages
+- Better hospitals in the city
+! It drives people away from where they live.
+
+# h-econ | Economics | Economics basics | 经济学基础 | 経済の基礎 | o a i j
+## notes
+- **Opportunity cost** is the next best choice you give up.
+- **Demand** falls as price rises. **Supply** rises as price rises. They meet at **equilibrium**.
+- A **shift** is caused by something other than the good's own price, such as income or costs. A price change only **moves along** the curve.
+- Price elasticity of demand $=\dfrac{\%\text{ change in quantity}}{\%\text{ change in price}}$. Above 1 (ignoring the sign) is **elastic**.
+- **Inflation** is a rise in the general price level. **GDP** is the value of final goods and services produced in a country in a period.
+- **Fiscal policy:** government spending and taxes. **Monetary policy:** interest rates, or in Singapore the **exchange rate**.
+## example
+The price of coffee beans rises. What happens in the market for coffee drinks?
+1. Beans are a **cost of production**, so supply falls and the curve shifts left.
+2. At the old price there is a shortage.
+3. The **price rises and the quantity falls**.
+## watch
+- Saying "demand rose, so price rose, so demand fell". Separate a **shift** from a **movement along**.
+- Calling a price rise in one good "inflation".
+## cards
+Opportunity cost is :: The next best alternative given up
+Elastic demand means :: Quantity changes by a larger % than price
+Which policy uses taxes and spending? :: Fiscal policy
+## terms
+demand / supply | 需求 / 供给 | 需要 / 供給
+inflation | 通货膨胀 | インフレーション
+## quiz
+? Price rises by 10% and quantity demanded falls by 5%. What is the size of the price elasticity of demand?
+~ 0.5 | | 5/10
+! $\frac{5}{10}=0.5$, so demand is inelastic.
+? Incomes rise. For a normal good,
+= demand shifts right
+- demand shifts left
+- supply shifts right
+- there is only a movement along the demand curve
+! People buy more at every price.
+? You spend Saturday studying instead of working for \$80 or watching a film. If work was your next best choice, the opportunity cost is
+= the \$80 of work
+- the film
+- both the work and the film
+- nothing, because studying is free
+! It is only the single next best choice.
+? A tax on producers of sugary drinks will most likely
+= raise the price and lower the quantity sold
+- lower the price and raise the quantity sold
+- raise both
+- change nothing
+! It raises costs, so supply shifts left.
