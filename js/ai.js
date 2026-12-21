@@ -35,6 +35,7 @@ export async function device() {
   if (d.ok) dev = d; return d;
 }
 
+let kill = null;
 let lib = null, engine = null, worker = null, ticket = 0, busy = false;
 const getLib = () => (lib ||= import('../lib/web-llm/index.js').catch((e) => { lib = null; throw e; }));
 const realId = async (id) => { const d = await device(); return d.f16 || byId(id)?.f16 ? id : f32(id); };
@@ -43,7 +44,7 @@ export async function downloaded(id) { try { const l = await getLib(); return aw
 export async function remove(id) { const l = await getLib(); if (ai.model === id) await unload(); await l.deleteModelAllInfoInCache(await realId(id)); }
 
 export async function unload() {
-  ticket++; busy = false; const w = worker; engine = null; worker = null; w?.terminate();
+  ticket++; busy = false; kill?.(new Error('The AI was turned off.')); kill = null; const w = worker; engine = null; worker = null; w?.terminate();
   tell({ status: 'off', model: null, text: '', pct: 0 });
 }
 const plain = (e) => {
@@ -99,14 +100,17 @@ export async function chat(messages, { temperature = 0.5, max = 900, think = fal
   if (!engine) throw new Error('The AI is not on.');
   if (busy) throw new Error('The AI is still answering.');
   busy = true; const mine = ticket, m = byId(ai.model), always = m.think === 'always';
+  const killed = new Promise((_, no) => { kill = no; }); killed.catch(() => {});
   let raw = '', usage = null, end = '';
   try {
     const req = { messages, stream: true, stream_options: { include_usage: true }, temperature, top_p: 0.9, max_tokens: max };
     if (m.think === true) req.extra_body = { enable_thinking: think && !schema };
     if (schema && !always) req.response_format = { type: 'json_object', schema: JSON.stringify(schema) };
     if (!schema) req.frequency_penalty = 0.2;
-    const s = await engine.chat.completions.create(req);
-    for await (const c of s) {
+    const s = await Promise.race([engine.chat.completions.create(req), killed]);
+    const it = s[Symbol.asyncIterator]();
+    for (;;) {
+      const { value: c, done } = await Promise.race([it.next(), killed]); if (done) break;
       if (mine !== ticket) throw new Error('The AI was turned off.');
       const d = c.choices?.[0]; if (d?.delta?.content) { raw += d.delta.content; onText?.(split(raw, always)); }
       if (d?.finish_reason) end = d.finish_reason; if (c.usage) usage = c.usage;
