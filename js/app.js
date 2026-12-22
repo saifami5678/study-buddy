@@ -132,4 +132,8 @@ const theme = () => { document.documentElement.dataset.theme = state.theme; };
 
 theme();
 try { await load(async (f) => { const r = await fetch(`content/${f}.txt`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.text(); }); await render(); } catch (e) { console.error(e); $('#main').innerHTML = `<h1>The lessons could not be loaded</h1><p>Check your internet connection, then reload the page.</p>${/content\//.test(e.message) ? `<pre>${esc(e.message)}</pre>` : ''}`; }
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+  // When a new version has been stored, show it straight away, unless the learner is already busy
+  const had = !!navigator.serviceWorker.controller; navigator.serviceWorker.addEventListener('controllerchange', () => { if (!had) return; if (performance.now() < 20000 && /^#?\/?(?:today)?$/.test(location.hash)) location.reload(); else toast('Study Buddy has been updated. You will see it when you next open the app.'); });
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
