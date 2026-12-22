@@ -1,6 +1,6 @@
 // Keeps the app working offline. The app's code is stored as one complete version, so old and new files never mix.
 // Lesson files try the internet first, so edits to them arrive by themselves. After changing code or the AI, change this name.
-const CACHE = 'study-buddy-app-5';
+const CACHE = 'study-buddy-app-6';
 // The first version downloaded AI models. This version does not, so it frees that space.
 const OWN = new URL('./', location).pathname.startsWith('/study-buddy/');
 const CORE = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest', ...['start', 'app', 'ui', 'content', 'store', 'session', 'generators', 'solver', 'md', 'db', 'notes', 'reveal', 'tutor', 'modes', 'brain/brain', 'brain/net', 'brain/library', 'brain/skills', 'brain/problems', 'brain/algebra', 'brain/words', 'brain/talk'].map((f) => `js/${f}.js`), ...['math', 'science', 'english', 'humanities', 'glossary', 'simple', 'answers', 'general'].map((f) => `content/${f}.txt`), 'ai/model.json', 'ai/model.bin',
