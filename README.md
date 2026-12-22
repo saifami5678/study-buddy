@@ -11,7 +11,7 @@ A free tuition app with lessons, practice questions, mock tests and an AI tutor 
 3. Choose the **main** branch and the **/ (root)** folder, then **Save**.
 4. Wait a minute or two, then open the address above.
 
-This repository is then the server. When you change a file here, the app updates itself.
+This repository is then the server. When you change a lesson file here, the app updates itself. After changing code, also change the `CACHE` name at the top of `sw.js`.
 
 ## Install it
 
@@ -46,7 +46,7 @@ Study Buddy's AI was built from scratch for this app. It uses no other company's
 | --- | --- |
 | Second exam, when it was fresh | 82%. The word lists were widened after this. |
 | Third exam, when it was fresh, with unusual everyday wording | 69%. The word lists were widened after this. |
-| Fourth exam, fresh, for version 3 | **84%** (70 of 83). In 9 of the 13 misses it said it was unsure. It refused all 8 questions that were not about studying. |
+| Fourth exam, fresh, for version 3 | **84%** (70 of 83). In 6 of the 13 misses it said it was unsure. It refused all 8 questions that were not about studying. |
 
 **What it cannot do:** chat freely, write essays, translate sentences or answer questions outside its 83 topics and a short list of general facts. A model that can do those needs vastly more text and computing power than one project has.
 

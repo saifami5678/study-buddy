@@ -29,7 +29,7 @@ python3 ai/train.py 9           # about 8 minutes on two processor cores
 npm test
 ```
 
-Then change the cache name at the top of `sw.js`, so that installed apps fetch the new files.
+Then change the `CACHE` name at the top of `sw.js`. Installed apps fetch new code and a new AI only when that name changes. Lesson files update by themselves.
 
 ## Measure it honestly
 
