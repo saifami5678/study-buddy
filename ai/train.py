@@ -1,5 +1,6 @@
 """Trains the Study Buddy network from random numbers, using only numpy.
-Run: node ai/make-data.mjs && python3 ai/train.py
+Run: node ai/make-data.mjs && python3 ai/train.py 9
+To learn a little more without forgetting: python3 ai/train.py 3 more
 There is no machine-learning library here: the forward pass, the gradients and the Adam steps are all written out."""
 import json, sys, time
 import numpy as np, scipy.sparse as sp
@@ -11,7 +12,14 @@ Q, QP, TI, TP, INT, PI, PP, L, LP, LT = [load(n) for n in ['q_ids', 'q_ptr', 't_
 N, EPOCHS, B = len(INT), int(sys.argv[1]) if len(sys.argv) > 1 else 10, 256
 
 P = {'E': rng.normal(0, .12, (V, D)), 'A': np.zeros(V), 'W': rng.normal(0, 1 / D ** .5, (D, H)) * 2, 'b': np.zeros(H), 'T': rng.normal(0, .05, (H, nT)), 'tb': np.zeros(nT), 'I': rng.normal(0, .05, (H, nI)), 'ib': np.zeros(nI), 'Z': np.eye(D) + rng.normal(0, .02, (D, D))}
-P = {k: v.astype(f32) for k, v in P.items()}; M = {k: np.zeros_like(v) for k, v in P.items()}; S = {k: np.zeros_like(v) for k, v in P.items()}
+P = {k: v.astype(f32) for k, v in P.items()}; TOP = .004
+if 'more' in sys.argv:  # carry on from the AI we have, with smaller steps
+    old = json.load(open('ai/model.json')); raw = np.fromfile('ai/model.bin', dtype=np.int8); at = 0
+    if old['topics'] == meta['topics'] and old['intents'] == meta['intents'] and (old['d'], old['h']) == (D, H):
+        for k, shape, scale in old['tensors']: n = int(np.prod(shape)); v = raw[at:at + n].reshape(shape).astype(f32); at += n; P[k] = v * (np.array(scale, f32)[:, None] if isinstance(scale, list) else f32(scale))
+        TOP = .0004; print('carrying on from the last AI')
+    else: EPOCHS = 9; print('the lessons have changed, so it starts from zero')
+M = {k: np.zeros_like(v) for k, v in P.items()}; S = {k: np.zeros_like(v) for k, v in P.items()}
 print('parameters:', sum(v.size for v in P.values()))
 
 def batch(ids, ptr, rows, drop):
@@ -62,7 +70,7 @@ def score(rows):
 for ep in range(EPOCHS):
     rng.shuffle(train); run = []
     for i in range(0, len(train) - B + 1, B):
-        t += 1; lr = .004 * min(1, t / 300) * (.5 + .5 * np.cos(np.pi * t / total)) + 1e-5; run.append((step(train[i:i + B], lr, t) + [0])[:3])
+        t += 1; lr = TOP * min(1, t / 300) * (.5 + .5 * np.cos(np.pi * t / total)) + 1e-5; run.append((step(train[i:i + B], lr, t) + [0])[:3])
     a, b = score(val); print(f'epoch {ep + 1}: loss {np.mean(run, 0).round(3)}, held-back topic {a:.1%}, intent {b:.1%}, {time.time() - t0:.0f}s', flush=True)
 
 tensors, blob = [], b''

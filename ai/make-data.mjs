@@ -7,7 +7,7 @@ import { library, INTENTS } from '../js/brain/library.js';
 const at = (p) => new URL(p, import.meta.url), txt = (p) => fs.readFileSync(at(p), 'utf8');
 await load(async (f) => txt(`../content/${f}.txt`));
 const lib = library(TOPICS, txt('../content/glossary.txt'), txt('../content/simple.txt'), txt('../content/answers.txt'));
-let seed = 12345; const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296), pick = (a) => a[Math.floor(rnd() * a.length)], maybe = (p) => rnd() < p;
+let seed = Number(process.env.SEED) || 12345; const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296), pick = (a) => a[Math.floor(rnd() * a.length)], maybe = (p) => rnd() < p;
 const T = Object.fromEntries(TOPICS.map((t, i) => [t.id, i])), NONE = TOPICS.length, I = Object.fromEntries(INTENTS.map((x, i) => [x, i]));
 
 const PRE = ['', '', '', '', 'hi, ', 'hey ', 'please ', 'pls ', 'can you ', 'could you ', 'ok so ', 'um ', 'i need help, ', 'teacher, ', 'quick question: '], POST = ['', '', '', '', '?', '?', '??', ' please', ' pls', ' thanks', ' for my exam', ' for my test tomorrow', ' for o level', ' for a level', ' for psle', ' for ib', '.', '!'];

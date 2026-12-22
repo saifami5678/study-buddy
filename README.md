@@ -47,7 +47,7 @@ Study Buddy's AI was built from scratch for this app. It uses no other company's
 | --- | --- |
 | Second exam, when it was fresh | 82%. The word lists were widened after this. |
 | Third exam, when it was fresh, with unusual everyday wording | 69%. The word lists were widened after this. |
-| Fourth exam, fresh, for version 3 | **84%** (70 of 83). In 6 of the 13 misses it said it was unsure. It refused all 8 questions that were not about studying. |
+| Fourth exam, fresh, for version 3 | **84%** (70 of 83). Training again from zero gave 76% to 84%, so read it as about 80%. In 6 of the 13 misses it said it was unsure. It refused all 8 questions that were not about studying. |
 
 **What it cannot do:** chat freely, write essays, translate sentences or answer questions outside its 83 topics and a short list of general facts. A model that can do those needs vastly more text and computing power than one project has.
 

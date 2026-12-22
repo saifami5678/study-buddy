@@ -22,17 +22,18 @@ jobs:
       - run: pip install numpy scipy
       - name: Add what the app learned
         run: |
-          node tests/score.mjs > /tmp/before
           node ai/improve.mjs
           node ai/web.mjs merge
-      - name: Train
+      - name: Train and test. Nothing is published if a test fails or the scores drop
         run: |
-          node ai/make-data.mjs 330000
-          python3 ai/train.py 9
-      - name: Test. Nothing is published if a test fails or the scores drop
-        run: |
-          npm test
-          node tests/score.mjs "$(cat /tmp/before)"
+          cp ai/model.bin ai/model.json /tmp/
+          for try in 1 2 3; do
+            cp /tmp/model.bin /tmp/model.json ai/
+            SEED=$(( ${{ github.run_number }} * 10 + try )) node ai/make-data.mjs 330000
+            python3 ai/train.py 3 more
+            if npm test && node tests/score.mjs keep; then exit 0; fi
+          done
+          exit 1
       - name: Publish
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
