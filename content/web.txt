@@ -1,0 +1,2 @@
+// Facts from Wikipedia, shortened, checked before use. Licence of this file: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+// Authors: the contributors listed in the history of each page. Format: topic | names | text | page title | site | version

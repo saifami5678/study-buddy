@@ -1,9 +1,9 @@
 // Keeps the app working offline. The app's code is stored as one complete version, so old and new files never mix.
 // Lesson files try the internet first, so edits to them arrive by themselves. After changing code or the AI, change this name.
-const CACHE = 'study-buddy-app-6';
+const CACHE = 'study-buddy-app-7';
 // The first version downloaded AI models. This version does not, so it frees that space.
 const OWN = new URL('./', location).pathname.startsWith('/study-buddy/');
-const CORE = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest', ...['start', 'app', 'ui', 'content', 'store', 'session', 'generators', 'solver', 'md', 'db', 'notes', 'reveal', 'tutor', 'modes', 'brain/brain', 'brain/net', 'brain/library', 'brain/skills', 'brain/problems', 'brain/algebra', 'brain/words', 'brain/talk'].map((f) => `js/${f}.js`), ...['math', 'science', 'english', 'humanities', 'glossary', 'simple', 'answers', 'general'].map((f) => `content/${f}.txt`), 'ai/model.json', 'ai/model.bin',
+const CORE = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest', ...['start', 'app', 'ui', 'content', 'store', 'session', 'generators', 'solver', 'md', 'db', 'notes', 'reveal', 'tutor', 'modes', 'brain/brain', 'brain/net', 'brain/library', 'brain/skills', 'brain/problems', 'brain/algebra', 'brain/words', 'brain/talk'].map((f) => `js/${f}.js`), ...['math', 'science', 'english', 'humanities', 'glossary', 'simple', 'answers', 'general', 'web'].map((f) => `content/${f}.txt`), 'ai/model.json', 'ai/model.bin',
   'lib/katex/katex.mjs', 'lib/katex/katex.min.css', ...['Main-Regular', 'Main-Bold', 'Main-Italic', 'Main-BoldItalic', 'Math-Italic', 'Math-BoldItalic', 'AMS-Regular', 'Size1-Regular', 'Size2-Regular', 'Size3-Regular', 'Size4-Regular'].map((f) => `lib/katex/fonts/KaTeX_${f}.woff2`),
   'fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2', 'fonts/klee-one-latin-600-normal.woff2', 'icons/icon.svg', 'icons/icon-192.png'];
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: 'reload' }))))); });

@@ -1,0 +1,25 @@
+name: Look for new facts
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 17 * * 0'   # Mondays, 02:23 in Japan
+permissions:
+  contents: write
+concurrency: collect
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node ai/web.mjs collect
+      - name: Save the suggestions. They are not used until they have been checked
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai/web
+          git commit -m "New suggestions to check" || exit 0
+          git pull --rebase origin main
+          git push

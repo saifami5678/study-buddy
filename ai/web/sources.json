@@ -1,0 +1,4 @@
+[
+ { "site": "simple.wikipedia.org", "name": "Simple English Wikipedia", "licence": "CC BY-SA 4.0" },
+ { "site": "en.wikipedia.org", "name": "Wikipedia", "licence": "CC BY-SA 4.0" }
+]

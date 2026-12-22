@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['ai/inbox/*.json']
+    paths: ['ai/inbox/*.json', 'ai/web/approved.txt']
 permissions:
   contents: write
   pages: write
@@ -20,13 +20,18 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install numpy scipy
       - name: Add what the app learned
-        run: node ai/improve.mjs
+        run: |
+          node tests/score.mjs > /tmp/before
+          node ai/improve.mjs
+          node ai/web.mjs merge
       - name: Train
         run: |
           node ai/make-data.mjs 330000
           python3 ai/train.py 9
-      - name: Test. Nothing is published if a test fails
-        run: npm test
+      - name: Test. Nothing is published if a test fails or the scores drop
+        run: |
+          npm test
+          node tests/score.mjs "$(cat /tmp/before)"
       - name: Publish
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |

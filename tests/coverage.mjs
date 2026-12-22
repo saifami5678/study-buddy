@@ -7,4 +7,5 @@ for (const [f, parts, need] of [['content/simple.txt', 2, 1], ['content/glossary
   const n = {}; txt(f).split('\n').forEach((l, i) => { if (!l.trim() || l.startsWith('//')) return; const p = l.split('|').map((x) => x.trim()); if (p.length < parts || p.slice(0, parts - 1).some((x) => !x)) no(`${f} line ${i + 1}: needs ${parts} parts`); if (!ids.has(p[0])) no(`${f} line ${i + 1}: there is no topic "${p[0]}"`); n[p[0]] = (n[p[0]] || 0) + 1; });
   if (need) for (const id of ids) if (!n[id]) no(`${f}: nothing for ${id}`);
 }
+txt('content/web.txt').split('\n').forEach((l, i) => { if (!l.trim() || l.startsWith('//')) return; const p = l.split('|').map((x) => x.trim()); if (p.length !== 6 || p.some((x) => !x)) no(`content/web.txt line ${i + 1}: needs 6 parts`); if (!ids.has(p[0]) && p[0] !== 'general') no(`content/web.txt line ${i + 1}: there is no topic "${p[0]}"`); if (!/^(?:simple|en)\.wikipedia\.org$/.test(p[4])) no(`content/web.txt line ${i + 1}: ${p[4]} is not an approved site`); });
 console.log(bad ? `${bad} problems` : `${ids.size} topics are complete.`); process.exit(bad ? 1 : 0);

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/coverage.mjs && node tests/check.mjs && node tests/skills.mjs && node tests/ai-exam-2.mjs",
+    "test": "node tests/coverage.mjs && node tests/web.mjs && node tests/check.mjs && node tests/skills.mjs && node tests/ai-exam-2.mjs",
     "start": "python3 -m http.server 8080"
   }
 }

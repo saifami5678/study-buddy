@@ -16,11 +16,13 @@ const ASKING = new Set(W.terms('give example show another explain more please te
 const content = (s) => W.terms(s).filter((w) => !ASKING.has(w));
 
 export class Brain {
-  constructor(buffer, meta, glossary, simple, answers, general = '') {
+  constructor(buffer, meta, glossary, simple, answers, general = '', web = '') {
     this.net = new Net(buffer, meta); this.meta = meta; this.lib = library(TOPICS, glossary, simple, answers); this.names = [...meta.topics, 'none'];
     const df = {}; for (const p of this.lib) { p.z = this.net.read(p.text).z; p.w = new Set(W.terms(p.text)); p.w.forEach((w) => (df[w] = (df[w] || 0) + 1)); } this.idf = (w) => Math.log(1 + this.lib.length / (df[w] || 0.4)) ** 1.3; this.known = (w) => !!df[w];
     this.dict = []; for (const p of this.lib) if (p.kind === 'def') p.names.forEach((n) => this.dict.push({ n: n.toLowerCase(), p, re: new RegExp(`(?<![a-z])${n.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[’']/g, "['’]?").replace(/ /g, '[ -]')}(?:s|es)?(?![a-z])`) })); this.dict.sort((a, b) => b.n.length - a.n.length);
     this.ctx = {}; this.memo = new Map(); this.general = rows(general).map(([q, ...a]) => ({ q, a: a.join('|') }));
+    // Checked facts from open sites. The lessons always come first
+    const own = new Set(this.dict.map((d) => d.n)); this.web = rows(web).map(([topic, names, text, title, site]) => ({ topic, names: names.split(' / '), text, title, site })); this.webDict = this.web.flatMap((p) => p.names.filter((n) => !own.has(n.toLowerCase())).map((n) => ({ n: n.toLowerCase(), p, re: new RegExp(`(?<![a-z])${n.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '[ -]')}(?:s|es)?(?![a-z])`) }))).sort((a, b) => b.n.length - a.n.length);
   }
   vec(text) { if (!this.memo.has(text)) this.memo.set(text, this.net.read(text).z); return this.memo.get(text); }
   reset(ctx = {}) { this.ctx = ctx || {}; }
@@ -51,7 +53,7 @@ export class Brain {
     const c = this.ctx, mode = me.mode || 'ask', r = this.read(text, me), out = (o) => { if (o.topic) { if (c.topic !== o.topic) c.seen = []; c.topic = o.topic; o.used ||= [o.topic]; } o.how = { intent: r.intent, topics: r.topics.slice(0, 3), taught: r.taught }; return o; };
     if (me.source) return out(this.fromSource(text, me, mode));
     if (c.pending && mode !== 'essay') { const a = this.answerPending(text, me, r); if (a) return out(a); }
-    const own = content(text), alone = !!c.topic && !r.found.length && own.length < (text.length < 45 ? 1 : 0) + (r.topic.id === 'none' ? 1 : 0), hits = this.find(text, r.z, me, (p) => p.kind !== 'simple'); this.vote(r, hits, alone);
+    const own = content(text), alone = !!c.topic && !r.found.length && own.length < (text.length < 45 ? 1 : 0) + (r.topic.id === 'none' && !(/^\s*(?:what|who|when|where|which|explain|define)\b/i.test(text) && own.some((w) => !this.known(w))) ? 1 : 0), hits = this.find(text, r.z, me, (p) => p.kind !== 'simple'); this.vote(r, hits, alone);
     const topic = r.topic.id !== 'none' ? r.topic.id : null, proof = topic ? hits.find((h) => h.p.topic === topic) : null, strong = topic && (r.taught || r.found.some((f) => f.topic === topic) || (r.topic.p > 0.55 && (proof?.s > 0.4 || own.length < 3)));
     const T = alone ? c.topic : topic || r.found[0]?.topic || null, best = hits[0], F = { hint: 'hint', socratic: 'socratic', teach: 'teach', check: 'check', essay: 'essay', summary: 'summary', quiz: 'quiz', cards: 'cards', map: 'map', simple: 'simple', steps: 'steps', compare: 'compare', words: 'translate', coach: 'study', example: 'example' }[mode];
     const chat = ['greet', 'thanks', 'bye', 'about', 'study', 'feeling'].includes(r.intent.id) && r.intent.p > 0.55 && !r.found.length && !(topic && r.topic.p > 0.6); if (chat && !(F && (text.length > 60 || ['about', 'study'].includes(r.intent.id)))) return out(this.chat(r.intent.id, me, text));
@@ -61,9 +63,10 @@ export class Brain {
         if (!F || F === 'steps' || F === 'example') { const w = solve(text); if (w && (F === 'steps' || w.num !== undefined || w.nums || w.expr || w.steps.length > 1 || /\*\*/.test(w.steps[0]))) { c.sol = w; return out(this.worked(w, me)); } }
     let k = F || r.intent.id; if (k === 'steps') k = 'example'; const few = text.trim().split(/\s+/).length <= 3; if (!F && few && r.intent.p < 0.75 && !alone) k = r.found.length ? 'define' : 'explain'; if (/\b(?:vs\.?|versus|difference between)\b/i.test(text) && !F) k = 'compare';
     const facts = this.recall(text, r.z, me); if (facts) return out(facts);
+    if (!F && !r.found.length && (/^(?:define|explain|question|simple|other|confused)$/.test(k) || alone) && own.length) { const w = this.fromWeb(text, r, me, 0.99); if (w) return out(w); }
     // Notes the learner added can answer things the lessons do not cover
     const note = me.notes?.length ? this.inNotes(text, me) : null;
-    const lost = !alone && !r.taught && !r.found.length && (!T || (r.topics.find((t) => t.id === 'none').p > 0.35 && (best?.s || 0) < 0.6) || ((proof?.s || 0) < 0.45 && own.length > 1 && r.topic.p < 0.33)); if (lost || !BY_ID[T]) return out(note || this.unknown(text, r, me));
+    const lost = !alone && !r.taught && !r.found.length && (!T || (r.topics.find((t) => t.id === 'none').p > 0.35 && (best?.s || 0) < 0.6) || ((proof?.s || 0) < 0.45 && own.length > 1 && r.topic.p < 0.33)); if (lost || !BY_ID[T]) return out(note || (!F && this.fromWeb(text, r, me, 0.5)) || this.unknown(text, r, me));
     if (note && note.score > 0.62 && !r.found.length && r.topic.p < 0.75) return out(note);
     const a = this.compose(k, T, text, r, me, alone); const sure = strong || alone; if (!sure) a.guess = true, a.text = `I am not certain, but this looks like **${BY_ID[T].title}**.\n\n${a.text}`; if (!sure || (r.topic.p < 0.5 && !r.taught && !alone && !r.found.length)) a.alts = r.topics.filter((t) => t.id !== 'none' && t.id !== T).slice(0, 3).map((t) => t.id);
     if (note && !a.made) { a.text += `\n\n**From your notes, ${note.title}:** ${note.quote}`; a.notes = [note.title]; } a.topic = T; return out(a);
@@ -172,6 +175,11 @@ export class Brain {
     const q = [...new Set(W.terms(text))].filter((w) => !/^(?:explain|tell|give|note|teach|say|mean|happen|work|find|show|help)$/.test(w)); if (!q.length) return null; const z = this.net.read(text).z, all = q.reduce((s, w) => s + this.idf(w), 0); let best = [];
     for (const n of me.notes) { const S = W.sentences(n.text); S.forEach((s, i) => { const w = new Set(W.terms(`${s} ${n.title}`)); const c = q.filter((x) => w.has(x)).reduce((t, x) => t + this.idf(x), 0) / all; if (c > 0.34) best.push({ n, i, S, c, s: 0.75 * c + 0.25 * dot(this.net.read(s).z, z) }); }); } best.sort((a, b) => b.s - a.s); const b = best[0]; if (!b || b.s < 0.42 || (q.length > 1 && b.c < 0.45)) return null; const extra = b.S[b.i + 1] && b.S[b.i].length < 160 ? ` ${b.S[b.i + 1]}` : ''; const quote = `${b.S[b.i]}${extra}`; return { text: `From your notes, **${b.n.title}**:\n\n${quote}`, quote, title: b.n.title, notes: [b.n.title], score: b.s };
   }
+  fromWeb(text, r, me, need) {
+    if (!this.webDict.length) return null; const low = text.toLowerCase(), hit = this.webDict.find((d) => d.re.test(low) && !(me.noweb || []).includes(d.p.title)); if (!hit) return null;
+    const mine = new Set(W.terms(hit.n)), ask = content(text); if (ask.length && ask.filter((w) => mine.has(w)).length / ask.length < need) return null;
+    const p = hit.p; return { text: p.text, web: [{ title: p.title, site: p.site }], topic: BY_ID[p.topic] ? p.topic : undefined, used: [], taught: true };
+  }
   recall(text, z, me) {
     const q = [...new Set(W.terms(text))]; if (!q.length) return null; let best = null;
     for (const [list, mine] of [[me.facts || [], true], [this.general, false]]) for (const f of list) { const k = new Set(W.terms(f.q)), hit = q.filter((w) => k.has(w)).length; if (!hit) continue; const s = 0.4 * dot(this.vec(f.q), z) + 0.6 * (hit / Math.max(k.size, q.length)) + (mine ? 0.04 : 0); if (!best || s > best.s) best = { f, s, mine }; }
@@ -193,5 +201,5 @@ export class Brain {
 }
 let ready = null;
 export function wake() {
-  return (ready ||= Promise.all(['ai/model.json', 'ai/model.bin', 'content/glossary.txt', 'content/simple.txt', 'content/answers.txt', 'content/general.txt'].map(async (u, i) => { const r = await fetch(u); if (!r.ok) throw new Error(`${u}: ${r.status}`); return i === 0 ? r.json() : i === 1 ? r.arrayBuffer() : r.text(); })).then(([meta, buf, g, s, a, x]) => new Brain(buf, meta, g, s, a, x)).catch((e) => { ready = null; throw e; }));
+  return (ready ||= Promise.all(['ai/model.json', 'ai/model.bin', 'content/glossary.txt', 'content/simple.txt', 'content/answers.txt', 'content/general.txt', 'content/web.txt'].map(async (u, i) => { const r = await fetch(u); if (!r.ok) throw new Error(`${u}: ${r.status}`); return i === 0 ? r.json() : i === 1 ? r.arrayBuffer() : r.text(); })).then(([meta, buf, g, s, a, x, w]) => new Brain(buf, meta, g, s, a, x, w)).catch((e) => { ready = null; throw e; }));
 }
