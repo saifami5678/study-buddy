@@ -62,11 +62,11 @@ export class Brain {
     if (F === 'hint') return out(this.hint(text, T, me, r)); if (F === 'socratic') return out(this.question(T || pick(this.mine(me)).id, me, `Let's talk about **${BY_ID[T]?.title || 'one of your topics'}**. I ask, you answer.`));
         if (!F || F === 'steps' || F === 'example') { const w = solve(text); if (w && (F === 'steps' || w.num !== undefined || w.nums || w.expr || w.steps.length > 1 || /\*\*/.test(w.steps[0]))) { c.sol = w; return out(this.worked(w, me)); } }
     let k = F || r.intent.id; if (k === 'steps') k = 'example'; const few = text.trim().split(/\s+/).length <= 3; if (!F && few && r.intent.p < 0.75 && !alone) k = r.found.length ? 'define' : 'explain'; if (/\b(?:vs\.?|versus|difference between)\b/i.test(text) && !F) k = 'compare';
-    const facts = this.recall(text, r.z, me); if (facts) return out(facts);
-    if (!F && !r.found.length && (/^(?:define|explain|question|simple|other|confused)$/.test(k) || alone) && own.length) { const w = this.fromWeb(text, r, me, 0.99); if (w) return out(w); }
+    const facts = this.recall(text, r.z, me); if (facts) { c.topic = undefined; return out(facts); }
+    if (!F && !r.found.length && (/^(?:define|explain|question|simple|other|confused)$/.test(k) || alone) && own.length) { const w = this.fromWeb(text, r, me, 0.99); if (w) { if (!w.topic) c.topic = undefined; return out(w); } }
     // Notes the learner added can answer things the lessons do not cover
     const note = me.notes?.length ? this.inNotes(text, me) : null;
-    const lost = !alone && !r.taught && !r.found.length && (!T || (r.topics.find((t) => t.id === 'none').p > 0.35 && (best?.s || 0) < 0.6) || ((proof?.s || 0) < 0.45 && own.length > 1 && r.topic.p < 0.33)); if (lost || !BY_ID[T]) return out(note || (!F && this.fromWeb(text, r, me, 0.5)) || this.unknown(text, r, me));
+    const lost = !alone && !r.taught && !r.found.length && (!T || (own.length && own.every((w) => !this.known(w)) && r.topic.p < 0.6) || (r.topics.find((t) => t.id === 'none').p > 0.35 && (best?.s || 0) < 0.6) || ((proof?.s || 0) < 0.45 && own.length > 1 && r.topic.p < 0.33)); if (lost || !BY_ID[T]) return out(note || (!F && this.fromWeb(text, r, me, 0.5)) || this.unknown(text, r, me));
     if (note && note.score > 0.62 && !r.found.length && r.topic.p < 0.75) return out(note);
     const a = this.compose(k, T, text, r, me, alone); const sure = strong || alone; if (!sure) a.guess = true, a.text = `I am not certain, but this looks like **${BY_ID[T].title}**.\n\n${a.text}`; if (!sure || (r.topic.p < 0.5 && !r.taught && !alone && !r.found.length)) a.alts = r.topics.filter((t) => t.id !== 'none' && t.id !== T).slice(0, 3).map((t) => t.id);
     if (note && !a.made) { a.text += `\n\n**From your notes, ${note.title}:** ${note.quote}`; a.notes = [note.title]; } a.topic = T; return out(a);
