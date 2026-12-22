@@ -1,5 +1,5 @@
 // Keeps the app working offline. Pages and lessons try the internet first, so edits on GitHub arrive by themselves.
-const CACHE = 'study-buddy-app-3';
+const CACHE = 'study-buddy-app-t1';
 // The first version downloaded AI models. This version does not, so it frees that space.
 const OWN = new URL('./', location).pathname.startsWith('/study-buddy/');
 const CORE = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest', ...['app', 'ui', 'content', 'store', 'session', 'generators', 'solver', 'md', 'db', 'notes', 'reveal', 'tutor', 'modes', 'brain/brain', 'brain/net', 'brain/library', 'brain/skills', 'brain/problems', 'brain/algebra', 'brain/words', 'brain/talk'].map((f) => `js/${f}.js`), ...['math', 'science', 'english', 'humanities', 'glossary', 'simple', 'answers', 'general'].map((f) => `content/${f}.txt`), 'ai/model.json', 'ai/model.bin',
