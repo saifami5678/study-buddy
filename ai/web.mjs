@@ -47,7 +47,7 @@ async function pages(site, titles) {
 async function collect() {
   const S = json('web/state.json'), P = json('web/pending.json'), waiting = P.filter((x) => x.ok === null).length; if (waiting > 150) { console.log(`${waiting} suggestions are still waiting to be checked, so nothing new was collected.`); return; }
   const m = fs.readFileSync(at('model.bin')), meta = json('model.json'), net = new Net(m.buffer.slice(m.byteOffset, m.byteOffset + m.length), meta), ids = [...meta.topics, 'none'], guess = (t) => { const r = net.read(t).topic; return ids.map((id, i) => ({ id, p: r[i] })).sort((a, b) => b.p - a.p); };
-  const blocked = new Set(lines('web/blocked.txt').map((l) => key(cells(l)[0]))), taken = new Set([...lines('../content/web.txt'), ...lines('web/approved.txt')].map((l) => key(cells(l)[3])).concat(P.map((x) => key(x.title)))), skip = (t) => { const k = key(t); return !k || blocked.has(k) || taken.has(k) || S.done[k] || has(t) || BAD.test(t) || /^(?:List of|\d)|[:#/]|\(identifier\)/.test(t); };
+  const blocked = new Set(lines('web/blocked.txt').map((l) => key(cells(l)[0]))), taken = new Set([...lines('../content/web.txt'), ...lines('web/approved.txt'), ...lines('web/hold.txt')].map((l) => key(cells(l)[3])).concat(P.map((x) => key(x.title)))), skip = (t) => { const k = key(t); return !k || blocked.has(k) || taken.has(k) || S.done[k] || has(t) || BAD.test(t) || /^(?:List of|\d)|[:#/]|\(identifier\)/.test(t); };
   const [main] = SITES, want = [];
   // Questions nobody could answer
   for (const q of lines('unanswered.txt').filter((q) => !S.asked.includes(key(q))).slice(0, 10)) { S.asked.push(key(q)); used++; const j = await api(main.site, { action: 'query', list: 'search', srsearch: q.slice(0, 200), srlimit: '3', srnamespace: '0' }), w = new Set(terms(q)); const hit = (j.query?.search || []).find((s) => terms(s.title).some((x) => w.has(x)) && !skip(s.title)); if (hit) want.push({ title: hit.title, topic: null, q }); }
@@ -59,9 +59,9 @@ async function collect() {
     const part = want.slice(i, i + 20); for (const p of await pages(main.site, part.map((x) => x.title))) {
       const w = part.find((x) => key(x.title) === key(p.asked)) || part.find((x) => key(x.title) === key(p.title)); if (!w) continue; let r = reason(p); const text = r ? '' : tidy(p.extract); let topic = null;
       if (!r && (skip(p.title) || got.some((x) => x.title === p.title))) r = 'already known';
-      if (!r) { const g = guess(`${p.title}. ${text}`); const mine = g.find((x) => x.id === w.topic); topic = mine && (g.indexOf(mine) < 4 || mine.p > 0.06) ? w.topic : g[0].id !== 'none' && g[0].p > 0.6 ? g[0].id : w.q ? 'general' : null; if (!topic) r = 'not close to a lesson'; }
+      let doubt = false; if (!r) { const g = guess(`${p.title}. ${text}`), mine = g.find((x) => x.id === w.topic); if (!mine) topic = g[0].id !== 'none' && g[0].p > 0.6 ? g[0].id : 'general'; else if (g[0].id !== 'none' && g[0].p > 0.7) topic = g[0].id; else { topic = w.topic; doubt = g.indexOf(mine) > 5; } }
       if (r !== 'recent') { S.done[key(w.title)] = r || 'suggested'; S.queue = S.queue.filter((x) => x !== w); } if (r) { why[r.split(':')[0]] = (why[r.split(':')[0]] || 0) + 1; continue; }
-      got.push({ ok: null, topic, lesson: BY_ID[topic]?.title || 'General', title: p.title, names: names(p), text, site: main.site, version: p.revisions[0].revid, edited: p.revisions[0].timestamp.slice(0, 10), ...(w.q ? { question: w.q } : { from: w.from }) });
+      got.push({ ok: null, topic, lesson: BY_ID[topic]?.title || 'General', title: p.title, names: names(p), text, site: main.site, ...(doubt ? { doubt } : {}), version: p.revisions[0].revid, edited: p.revisions[0].timestamp.slice(0, 10), ...(w.q ? { question: w.q } : { from: w.from }) });
     }
   }
   S.queue = S.queue.slice(-3000); put('web/state.json', S); put('web/pending.json', [...P, ...got]); console.log(`${used} pages asked, ${got.length} new suggestions, ${S.queue.length} pages waiting for another week. Not used: ${Object.entries(why).map(([k, n]) => `${n} ${k}`).join(', ') || 'none'}.`);
