@@ -1,11 +1,12 @@
 // Keeps the app working offline. Pages and lessons try the internet first, so edits on GitHub arrive by themselves.
-const CACHE = 'study-buddy-app-1';
-const CORE = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest', ...['app', 'ui', 'content', 'store', 'session', 'generators', 'solver', 'md', 'db', 'notes', 'tutor', 'prompts', 'ai', 'ai-worker'].map((f) => `js/${f}.js`), ...['math', 'science', 'english', 'humanities'].map((f) => `content/${f}.txt`),
+const CACHE = 'study-buddy-app-2';
+// The first version downloaded AI models. This version does not, so it frees that space.
+const OWN = new URL('./', location).pathname.startsWith('/study-buddy/');
+const CORE = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest', ...['app', 'ui', 'content', 'store', 'session', 'generators', 'solver', 'md', 'db', 'notes', 'tutor', 'modes', 'brain/brain', 'brain/net', 'brain/library', 'brain/skills', 'brain/problems', 'brain/algebra', 'brain/words'].map((f) => `js/${f}.js`), ...['math', 'science', 'english', 'humanities', 'glossary', 'simple', 'answers'].map((f) => `content/${f}.txt`), 'ai/model.json', 'ai/model.bin',
   'lib/katex/katex.mjs', 'lib/katex/katex.min.css', ...['Main-Regular', 'Main-Bold', 'Main-Italic', 'Main-BoldItalic', 'Math-Italic', 'Math-BoldItalic', 'AMS-Regular', 'Size1-Regular', 'Size2-Regular', 'Size3-Regular', 'Size4-Regular'].map((f) => `lib/katex/fonts/KaTeX_${f}.woff2`),
   'fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2', 'fonts/klee-one-latin-600-normal.woff2', 'icons/icon.svg', 'icons/icon-192.png'];
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: 'reload' }))))); });
-// Only this app's own old caches are removed. The downloaded AI has separate ones.
-self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('study-buddy-app-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => (k.startsWith('study-buddy-app-') && k !== CACHE) || (OWN && k.startsWith('webllm/'))).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin || !u.pathname.startsWith(new URL('./', location).pathname)) return;
   const fixed = /\/(lib|fonts|icons)\//.test(u.pathname);

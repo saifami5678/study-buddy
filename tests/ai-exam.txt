@@ -1,0 +1,116 @@
+// Questions written by hand to examine the AI. They are never used in training.
+// question | right topics | right intents
+why does ice float but still melt in a warm drink | s-states | why,question
+my drink bottle gets wet on the outside when its cold, why | s-states | why,question
+what happens to the snake if all the frogs die | s-ecoP | question,why,explain
+which one goes brighter if I add another battery | s-circP | question
+how come the other lamp stays on when one is removed | s-circP | why,how,question
+how do I find the average speed of a whole trip | m-speed | how
+I always forget whether to flip the fraction | m-frac | confused,question,how
+the shirt was 30% off and cost $42, how do I get the first price | m-ratio | how,question,example
+when do I use nCr and when nPr | m-pnc | question,compare,how
+whats the point of completing the square | m-quad | why,define,question
+how do I know if a quadratic has no real solutions | m-quad | how
+why is the derivative of a constant zero | m-diff | why
+where does the plus c come from | m-int | why,question,how
+can you show me one where I find the area between a curve and a line | m-int | example,quiz
+how can you tell two vectors are at right angles | m-vec | how
+what does i equal | m-complex | question,define
+how do you find the angle if I know all three sides | m-trig | how
+is opposite over hypotenuse sin or cos | m-trig | question,compare
+why do opposite angles add to 180 in a quadrilateral inside a circle | m-circle | why
+chance of getting at least one six | m-prob | question,how,explain
+which is better to use when there is an outlier, mean or median | m-stats | question,compare
+how do I get rid of a log in an equation | m-log | how
+adding up infinitely many numbers and getting an answer | m-seq | explain,question,why
+how do I change degrees into radians | m-trigf | how
+what does 68 95 99.7 mean | m-dist | define,question
+what does the area under a velocity graph tell you | s-kin | question,define
+if I throw a ball straight up what is its acceleration at the top | s-kin | question
+why do I fly forward when the bus brakes | s-force | why
+do heavy things fall faster | s-force,s-kin | question,why
+why does a skydiver stop speeding up | s-force | why
+where does the energy go when a ball stops bouncing | s-energy | question,why
+why does a straw look bent in water | s-wave | why
+can sound travel in space | s-wave | question
+why do lights get dimmer in series | s-circP,s-elec | why
+what keeps the moon from falling to earth | s-circ | question,why
+how does a transformer change the voltage | s-em | how
+why does metal feel colder than wood | s-heat | why
+why don't brighter lights knock out faster electrons | s-quant | why
+how long until only an eighth of the radioactive sample is left | s-quant | question,how
+why does salt conduct when melted but not as a solid | s-atom | why
+why is diamond so hard | s-atom | why
+how many particles are in one mole | s-mole | question,how
+what gas do you get when acid reacts with chalk | s-acid | question
+is lemon juice acidic | s-acid | question
+which electrode does the copper form on | s-redox | question
+does a catalyst give you more product | s-equil | question
+what happens to the equilibrium if I heat it | s-equil | question,explain
+how do I test for a double bond | s-org | how,question
+how do plastics get made from small molecules | s-org | how
+why did my potato strip go floppy in salty water | s-cell | why
+do enzymes die at high temperature | s-cell | question
+why is the left side of the heart thicker | s-body | why
+what lowers blood sugar after eating | s-body | question
+do plants breathe at night | s-photo | question
+why did my child get blue eyes when I have brown | s-gene | why
+how do germs become resistant to antibiotics | s-gene | how,why
+why are there fewer lions than zebras | s-eco,s-ecoP | why
+how does fertiliser kill fish | s-eco | how,why
+should I write have gone or went yesterday | e-tense | question,compare
+is it everyone is or everyone are | e-sva | question,compare
+how do I join two sentences using despite | e-join | how
+when should I use affect and when effect | e-vocab | question,compare,how
+how do I answer in your own words questions | e-comp | how
+my summary is too long how do I cut words | e-summ | how
+how do I start an argumentative essay | e-essay | how
+how can I make my story more exciting | e-narr | how
+what does it mean when a poet says time is a thief | e-lit | define,question,explain
+can I trust a poster made by the government | h-source | question,how
+why did factories start in Britain first | h-indrev | why
+who arrived in Japan with black ships | h-meiji | question
+why did the communists beat the nationalists | h-china | why
+who was shot in Sarajevo | h-ww1 | question
+why did Britain give in to Hitler at Munich | h-ww2 | why
+when did Singapore surrender to the Japanese | h-ww2,h-sg | question
+why did America and Russia hate each other | h-cold | why
+how did Singapore end up leaving Malaysia | h-sg | how,why
+why does Japan shake so often | h-plate | why
+how was Mount Everest formed | h-plate | how
+is one hot day proof of global warming | h-weather | question
+how does a river make a horseshoe shaped lake | h-river | how
+why are so many people moving to cities | h-pop | why
+what happens to price when fewer people want something | h-econ | question
+why do things get more expensive every year | h-econ | why
+test me on moles | s-mole | quiz
+can u give me some questions about the cold war | h-cold | quiz
+flash cards for cell biology pls | s-cell | cards
+mind map for climate change | h-weather | map
+give me the key points of the meiji era | h-meiji | summary,explain
+what formula do i need for kinetic energy | s-energy | formula,define,question
+osmosis vs diffusion | s-cell | compare
+whats the diff between mitosis and meiosis | s-gene | compare
+what mistakes should i avoid in circle theorems | m-circle | mistakes
+explain electrolysis like im 5 | s-redox | simple
+differenciation help | m-diff | explain,confused,how
+i dont get trigonomtry at all | m-trig,m-trigf | confused
+photosinthesis | s-photo | explain,define
+pythagorus | m-trig | explain,define
+光合作用是什么 | s-photo,s-bodyP | define
+微分のやり方を教えて | m-diff | how,explain
+明治維新はなぜ起きたの | h-meiji | why
+how do u say enzyme in chinese | s-cell | translate
+i'm really worried about my o levels | none | feeling,study
+what should i revise tonight | none | study
+who built you | none | about
+thank u so much | none | thanks
+hello there | none | greet
+who won the football yesterday | none | other,question
+what is the best phone to buy | none | other,question,define
+how do i cook rice | none | how,other
+tell me about black holes | none | explain,other
+who is the king of england | none | other,question
+can you write a love song | none | other,explain,question
+how do vaccines work | none | how,other
+who invented the telephone | none | other,question

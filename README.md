@@ -1,6 +1,6 @@
 # Study Buddy
 
-A free tuition app with lessons, practice questions, mock tests and an AI tutor that runs on your own device.
+A free tuition app with lessons, practice questions, mock tests and an AI tutor built from scratch.
 
 **Open the app:** https://saifami5678.github.io/study-buddy/ (after GitHub Pages is turned on, see below)
 
@@ -27,21 +27,44 @@ This repository is then the server. When you change a file here, the app updates
 - **289 written questions** with explanations, and makers that write new number questions for 35 topics
 - Mistakes come back after 1, 3, 7, 16 and 35 days
 - Timed mock tests, flashcards, a study plan, school marks and progress by topic
-- **AI tutor with 16 modes**: explain, hints only, question me, check my answer, mark my essay, make a quiz, flashcards, mind maps, conversation practice and more
+- **Home-made AI tutor with 16 modes**: ask anything, work it out, compare, hints only, question me, teach it back, check my answer, essay feedback, quizzes, flashcards, mind maps and more
 - Reads your own notes from PDFs, text files and photos of printed text
 - Works offline after the first visit
 
 ## The AI
 
-GitHub stores and serves files, but it does not run AI models. So the AI runs in the browser on the learner's own device, using [WebLLM](https://github.com/mlc-ai/web-llm). It needs no account or key. The learner chooses one of eight models and downloads it once, from Hugging Face.
+Study Buddy's AI was built from scratch for this app. It uses no other company's model, needs no account or key, and there is nothing extra to download.
 
-It needs a browser with WebGPU: an up-to-date Chrome or Edge, or Safari on iOS 26 or later. On other devices the lessons, practice and lesson answers still work.
+1. **A neural network** (1.9 million numbers, 1.9 MB) reads the question and works out the topic and the kind of request. It started from random numbers and was trained on 300,000 practice questions made from the lessons and phrase lists in this repository. The training code uses only numpy, with the gradients written out by hand: [`ai/train.py`](ai/train.py).
+2. **It finds the answer** in the lessons, the glossary, a bank of common questions or the learner's notes. It does not generate sentences, so it does not invent facts.
+3. **It works problems out exactly** with its own algebra system and formula solver: equations, calculus, statistics, chemistry equations, physics formulas and more.
+4. **It learns on the device** when the learner corrects a topic or teaches it an answer.
 
-An AI this size makes mistakes. The app reduces them by giving it the matching lesson, and by working out sums and simple equations exactly instead of asking the AI.
+**How good is it?** These are the scores on questions that were written by hand and never used in training.
+
+| Exam | Right topic |
+| --- | --- |
+| Second exam, when it was fresh | 82%. The word lists were widened after this. |
+| Third exam, fresh, with unusual everyday wording | 69%. In 19 of the 21 misses it said it was unsure, and in 14 of them it offered the right topic as a button. |
+
+**What it cannot do:** chat freely, write essays, translate sentences or answer questions about things outside its 70 topics. A model that can do those needs vastly more text and computing power than one project has.
+
+### Train it again
+
+After you add lessons or phrases:
+
+```
+pip install numpy scipy
+node ai/make-data.mjs 300000    # makes the practice questions
+python3 ai/train.py 9           # about 8 minutes on two processor cores
+node tests/ai-exam-2.mjs v ai-exam-3.txt
+```
+
+The phrases students use are in `ai/asking.txt`, `ai/more-words.txt` and `ai/everyday.txt`. If you add a new topic, add a line for it to `ai/asking.txt` and `content/simple.txt`.
 
 ## Privacy
 
-There is no account, tracking or server. Progress, notes and chats stay on the device. Use **Settings → Download backup** to move them. Two features can involve other companies: downloading an AI model (Hugging Face and GitHub), and speaking a question, where some browsers turn speech into text on their own servers.
+There is no account, tracking or server. Progress, notes and chats stay on the device. Use **Settings → Download backup** to move them. The only feature that can involve another company is speaking a question, because some browsers turn speech into text on their own servers.
 
 ## Change the lessons
 
@@ -58,12 +81,9 @@ node tests/check.mjs            # checks every lesson and answer key
 
 | Part | Licence |
 | --- | --- |
-| WebLLM (`lib/web-llm`) | Apache 2.0 |
 | KaTeX (`lib/katex`) | MIT |
-| Tesseract.js and language data (`lib/ocr`) | Apache 2.0 |
+| Tesseract.js and language data, only for reading photos (`lib/ocr`) | Apache 2.0 |
 | PDF.js (`lib/pdf`) | Apache 2.0 |
 | Atkinson Hyperlegible Next, Klee One (`fonts`) | SIL Open Font License |
-
-The AI models are not in this repository. Each has its own licence, including the [Gemma terms](https://ai.google.dev/gemma/terms) for Pocket.
 
 Study Buddy is not connected with SEAB, MOE, Cambridge, the IB or any other exam board. Its questions are original, not past papers, and its grades are only a guide.

@@ -1,1 +1,10 @@
-{"name":"study-buddy","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node tests/check.mjs","start":"python3 -m http.server 8080"}}
+{
+  "name": "study-buddy",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/check.mjs && node tests/skills.mjs && node tests/ai-exam-2.mjs",
+    "start": "python3 -m http.server 8080"
+  }
+}

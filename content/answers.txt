@@ -1,0 +1,160 @@
+m-frac | Why do you need the same denominator to add fractions? | You can only count pieces together when they are the same size. A common denominator cuts both wholes into equal-sized pieces.
+m-frac | Why do you flip the second fraction when dividing? | Dividing by a number asks how many of it fit. Two halves fit in each whole, so dividing by ½ is the same as multiplying by 2. Flipping does this for any fraction.
+m-frac | How do you compare two fractions? | Give them the same denominator, then compare the tops. You can also turn both into decimals.
+m-ratio | Why can't you add 20% back to undo a 20% discount? | The discount was 20% of the original price, but adding 20% back uses the smaller sale price. Divide by 0.8 instead.
+m-ratio | Is 20% off then 10% off the same as 30% off? | No. The multipliers are 0.8 × 0.9 = 0.72, which is 28% off. The second discount is taken from a smaller price.
+m-speed | Why can't you just average the two speeds? | You usually spend more time at the slower speed, so it counts for more. Divide the total distance by the total time.
+m-speed | When do two people moving towards each other meet? | Add their speeds to find how fast the gap closes, then divide the distance between them by that total.
+m-area | Why is the area of a circle πr²? | Cut a circle into many thin slices and lay them head to tail. They make a shape close to a rectangle with height r and width πr, so the area is πr × r.
+m-area | What happens to the area and volume when every length doubles? | The area becomes 2² = 4 times as big and the volume becomes 2³ = 8 times as big.
+m-linear | Why does the inequality sign flip when you divide by a negative? | Multiplying by a negative number reverses the order on the number line. For example, 2 < 3 but −2 > −3.
+m-linear | How do you make a letter the subject of a formula? | Undo whatever is done to that letter, one step at a time, doing the same to both sides until it is alone.
+m-index | Why is anything to the power of 0 equal to 1? | Dividing a power by itself gives 1, and subtracting the indices gives 0. So a³ ÷ a³ = a⁰ = 1, as long as a is not 0.
+m-index | What does a negative power mean? | It means one divided by the positive power. For example, 2⁻³ = 1/2³ = 1/8.
+m-index | What does a fractional power mean? | The bottom number is the root and the top number is the power. So 8 to the power ⅔ is the cube root of 8, squared, which is 4.
+m-quad | How do you know if a quadratic has no real solutions? | Work out b² − 4ac. If it is negative, the graph never meets the x-axis, so there are no real roots.
+m-quad | Why do we complete the square? | It shows the turning point at once, and it lets you solve any quadratic, even one that does not factorise.
+m-quad | Why can't you divide both sides by x? | x might be 0, and you cannot divide by 0. You would lose the solution x = 0. Move everything to one side and factorise.
+m-coord | How do you show that two lines are perpendicular? | Multiply their gradients. If the answer is −1, they meet at 90°.
+m-trig | How do you choose between the sine rule and the cosine rule? | Use the sine rule when you know a side and its opposite angle. Use the cosine rule when you know two sides and the angle between them, or all three sides.
+m-trig | How do you find an angle when you know all three sides? | Use the cosine rule rearranged: cos A = (b² + c² − a²) ÷ 2bc. Then use the inverse cosine.
+m-trig | How do you find a missing side in a right-angled triangle? | If you know two sides, use a² + b² = c². If you know one side and an angle, label the sides and choose from SOH CAH TOA.
+m-circle | Why is the angle in a semicircle 90°? | The diameter makes an angle of 180° at the centre. The angle at the edge is half of that, which is 90°.
+m-prob | When do you add and when do you multiply probabilities? | Multiply for one event AND another when they are independent. Add for one event OR another when they cannot happen together.
+m-prob | Is a coin due to land on tails after five heads? | No. The coin has no memory. Each toss of a fair coin still has a probability of ½.
+m-prob | How do you find the probability of at least one? | Find the probability of none and subtract it from 1.
+m-stats | Which average is best when there is an outlier? | The median, because one extreme value hardly moves the middle. The mean is pulled towards the outlier.
+m-stats | Does correlation mean that one thing causes the other? | No. A third thing may cause both, or it may be chance. Ice cream sales and drowning both rise in hot weather.
+m-log | Why can't you take the log of a negative number? | A positive base raised to any real power is always positive, so no real power gives a negative number.
+m-log | How do you solve an equation with the unknown in the power? | Take logs of both sides, bring the power down in front, then divide.
+m-log | How do you remove a log from an equation? | Rewrite it as a power. If log base a of x is y, then x = a to the power y.
+m-seq | How can an endless sum have a finite answer? | If each term is a fixed fraction of the one before, the terms shrink so fast that the total closes in on one number. ½ + ¼ + ⅛ + … gets closer and closer to 1.
+m-trigf | Why do we use radians? | One radian is the angle whose arc equals the radius. This makes the formulas simple, such as s = rθ, and makes the derivative of sin x exactly cos x.
+m-diff | Why is the derivative of a constant zero? | The graph of a constant is a flat line. Its height never changes, so its gradient is 0.
+m-diff | How do you tell a maximum from a minimum? | Find the second derivative. If it is negative there, the point is a maximum. If it is positive, it is a minimum.
+m-int | Why do you add + C when you integrate? | Constants disappear when you differentiate, so many functions share the same derivative. The C stands for the constant you cannot know.
+m-int | Why is an area under the x-axis negative? | The heights there are negative, so the integral adds negative amounts. Take the positive size if you want the area.
+m-vec | How do you show that two vectors are perpendicular? | Work out their dot product. If it is 0 and neither vector is zero, they are perpendicular.
+m-vec | How do you show that three points lie on a straight line? | Show that the vector AB is a multiple of the vector AC. They share the point A, so all three points are on one line.
+m-complex | What is i? | i is the number whose square is −1. It lets us solve equations such as x² = −1, which have no real solutions.
+m-complex | Why do complex roots come in pairs? | If every coefficient is real, the imaginary parts must cancel. That only happens when x + iy and x − iy are both roots.
+m-pnc | How do you know whether to use nCr or nPr? | Ask whether swapping two of the chosen items gives a different result. If it does, order matters, so use nPr. If not, use nCr.
+m-dist | What does the 68–95–99.7 rule mean? | In a normal distribution about 68% of values lie within 1 standard deviation of the mean, 95% within 2 and 99.7% within 3.
+s-states | Why do water droplets form on the outside of a cold bottle? | Water vapour in the warm air touches the cold surface, loses heat and condenses into droplets. The water does not come from inside the bottle.
+s-states | Why does the temperature stay the same while ice melts? | The heat is being used to separate the particles from their fixed places, not to make them move faster.
+s-states | Why do puddles disappear on a sunny day? | Particles at the surface gain enough energy to escape into the air as water vapour. This is evaporation.
+s-states | Why does ice float on water? | Water expands when it freezes, so ice is less dense than liquid water, and less dense things float.
+s-states | Why does the bathroom mirror fog up? | Warm water vapour from the shower touches the cooler mirror and condenses into tiny droplets.
+s-ecoP | What happens to a food chain when one animal disappears? | The animals that eat it lose food and may fall in number. The living things it ate may increase, because fewer of them are eaten.
+s-ecoP | How does a cactus survive in the desert? | It stores water in its stem, its leaves are spines that lose little water, and its roots collect water quickly after rain.
+s-circP | Why do bulbs get dimmer when you add more in series? | Each bulb adds resistance to the single path, so less current flows through all of them.
+s-circP | Why does one bulb stay lit when another in parallel is removed? | Each bulb has its own complete path to the battery, so breaking one path does not break the other.
+s-forceP | Why does a rolling ball stop? | Friction with the ground, and air resistance, act against its motion. They change its kinetic energy into heat and a little sound.
+s-bodyP | Why does your heart beat faster when you exercise? | Your muscles need more oxygen and glucose, and they make more carbon dioxide. A faster heart moves the blood round more quickly.
+s-kin | What is the acceleration at the top of a throw? | It is still g, about 9.8 m/s² downwards. The velocity is zero for an instant, but gravity never stops acting.
+s-kin | Do heavier objects fall faster? | Not without air resistance. A heavier object has more weight but also more mass to accelerate, and the two cancel. In air, shape and weight can make a difference.
+s-kin | What does the area under a velocity–time graph show? | It shows the displacement, which is how far the object has moved from its start in that time.
+s-force | Why does a skydiver reach a steady speed? | Air resistance grows as she speeds up. When it equals her weight, the resultant force is zero, so she stops accelerating. That speed is her terminal velocity.
+s-force | Why do you move forward when a bus brakes? | Your body keeps moving at its old speed until a force slows it down. This is Newton's first law, also called inertia.
+s-force | Why do airbags and seat belts protect you? | They make you stop over a longer time. The change in momentum is the same, so the force on you is smaller.
+s-force | Why is it easier to undo a nut with a long spanner? | Moment = force × distance from the pivot. A longer spanner gives the same turning effect with less force.
+s-force | What is the difference between mass and weight? | Mass is how much matter you have, in kilograms, and it is the same everywhere. Weight is the pull of gravity on you, in newtons, and it is smaller on the Moon.
+s-energy | Where does the energy go when a ball stops bouncing? | Each bounce changes some kinetic energy into heat and sound in the ball, the floor and the air, until none is left for bouncing.
+s-energy | Why does doubling the speed need four times the braking distance? | Kinetic energy depends on speed squared, so doubling the speed gives four times the energy. The brakes then need four times the distance to remove it.
+s-wave | Why does a straw look bent in water? | Light from the straw changes speed and bends away from the normal as it leaves the water. Your eyes assume it travelled straight, so the straw seems to be in a different place.
+s-wave | Can sound travel through space? | No. Sound needs particles to pass the vibration along, and space is almost empty. Light can cross it because it does not need a medium.
+s-wave | Why do you see lightning before you hear thunder? | Light travels at about 300 000 000 m/s and sound at only about 340 m/s, so the light arrives first.
+s-wave | Why is the sky blue? | Air molecules scatter blue light more than red light because blue has a shorter wavelength. The scattered blue reaches your eyes from every direction.
+s-wave | How does an optical fibre carry light? | Light hits the inside of the glass at more than the critical angle, so it is totally internally reflected again and again along the fibre.
+s-elec | Why does a wire get hot when a current flows? | Moving electrons hit the metal ions and pass energy to them. The ions vibrate more, which means the wire is hotter.
+s-elec | Why does the total resistance fall when you add a resistor in parallel? | The current gets an extra path. More current flows for the same voltage, so the total resistance is lower.
+s-elec | What is the difference between current and voltage? | Current is how much charge flows each second. Voltage is how much energy each unit of charge transfers between two points.
+s-circ | Why doesn't the Moon fall to Earth? | It is falling, but it also moves sideways fast enough to keep missing. Gravity bends its path into an orbit instead of pulling it straight down.
+s-circ | Why do astronauts float in the space station? | They and the station are falling round the Earth together at the same rate, so nothing presses on them. Gravity there is still about 90% as strong as on the ground.
+s-em | How does a transformer change voltage? | An alternating current in the first coil makes a changing magnetic field in the iron core. That field induces a voltage in the second coil. The ratio of turns sets the size of the voltage.
+s-em | Why is electricity sent at high voltage? | High voltage means a smaller current for the same power. Heating in the cables is I²R, so far less energy is wasted.
+s-em | How does an electric motor work? | A current in a coil inside a magnetic field feels a force on each side in opposite directions, which turns it. In a simple d.c. motor a commutator swaps the current each half-turn to keep it spinning.
+s-heat | Why does metal feel colder than wood? | Both are at room temperature, but metal conducts heat away from your hand much faster, so your skin cools more quickly.
+s-heat | Why does hot air rise? | Heating makes air expand, so it becomes less dense than the cooler air around it. The cooler air sinks and pushes it up.
+s-heat | How does a vacuum flask keep drinks hot? | The vacuum stops conduction and convection, the shiny walls reflect radiation, and the lid stops hot air and steam from escaping.
+s-heat | Why does gas pressure rise when you heat a sealed container? | The particles move faster, so they hit the walls harder and more often.
+s-quant | Why doesn't brighter light give faster photoelectrons? | Each electron absorbs one photon. Brighter light has more photons, but each has the same energy, so you get more electrons and not faster ones.
+s-quant | How does carbon dating work? | Living things keep taking in carbon-14. When they die it decays with a half-life of about 5700 years, so the amount left shows how long ago they died.
+s-atom | Why does salt conduct electricity when molten but not when solid? | In the solid the ions are fixed in a lattice and cannot move. When it melts or dissolves, the ions are free to move and carry charge.
+s-atom | Why is diamond so hard? | Every carbon atom is joined to four others by strong covalent bonds in a giant structure, so it is very difficult to break.
+s-atom | Why does graphite conduct electricity? | Each carbon atom uses only three of its four outer electrons for bonding. The fourth is free to move between the layers.
+s-atom | Why are noble gases unreactive? | Their outer electron shells are full, so they have little tendency to lose, gain or share electrons.
+s-atom | Why does reactivity increase down Group 1? | The outer electron is further from the nucleus and more shielded, so it is lost more easily.
+s-mole | Why do we use moles? | Atoms are too small to count one by one. The mole links a mass you can weigh to a number of particles, so you can compare amounts in a reaction.
+s-mole | How do you find the limiting reactant? | Work out the moles of each reactant, then divide by its number in the balanced equation. The smallest result is the limiting reactant.
+s-acid | What is the difference between a strong acid and a concentrated acid? | Strong means it ionises fully in water. Concentrated means there is a lot of it in each unit of volume. A weak acid can be concentrated.
+s-acid | Why does vinegar fizz with baking soda? | The acid reacts with the hydrogencarbonate and makes carbon dioxide gas, together with a salt and water.
+s-acid | What gas forms when an acid reacts with chalk? | Carbon dioxide. Chalk is calcium carbonate, and acid + carbonate gives a salt, water and carbon dioxide.
+s-redox | Why does iron rust? | Iron is oxidised by oxygen when water is present. Salt makes it faster, and paint, oil or zinc protects it.
+s-redox | How does zinc protect a ship from rusting? | Zinc is more reactive than iron, so it loses electrons first and corrodes instead. This is sacrificial protection.
+s-equil | Does a catalyst give you more product at equilibrium? | No. It speeds up the forward and backward reactions equally, so you reach the same equilibrium sooner.
+s-equil | Why does a higher temperature speed up a reaction? | More particles have at least the activation energy, and they also collide more often. The first reason matters most.
+s-equil | Why does food last longer in a fridge? | A lower temperature slows the reactions and the growth of microbes that make food go bad.
+s-org | How do you test for an alkene? | Shake it with bromine water. An alkene turns it from orange-brown to colourless. An alkane does not in the dark.
+s-org | How is crude oil separated? | By fractional distillation. The oil is heated, and its parts condense at different heights in a column because they have different boiling points.
+s-org | How are plastics made? | Many small molecules called monomers join into very long chains called polymers. Alkenes do this by addition polymerisation.
+s-cell | Why does a potato strip shrink in salty water? | The salty water has a lower water potential than the cells, so water leaves the cells by osmosis and they go soft.
+s-cell | Do enzymes die at high temperatures? | No, because they were never alive. Heat changes the shape of the active site, so the substrate no longer fits. We say the enzyme is denatured.
+s-cell | Why do red blood cells burst in pure water when plant cells do not? | Water enters both by osmosis. Plant cells have a strong cell wall that stops them from bursting, but animal cells do not.
+s-body | Why is the left side of the heart thicker? | The left ventricle pumps blood all round the body, which needs a higher pressure. The right side pumps only to the lungs.
+s-body | How does the body control blood glucose? | When it is too high, the pancreas releases insulin, and cells take up glucose and store it as glycogen. When it is too low, glucagon makes the liver release glucose.
+s-body | Why do we have reflexes? | They are fast and automatic, so they protect us from harm before the brain has time to decide.
+s-photo | Do plants respire at night? | Yes. Plants respire all day and all night. At night there is no light for photosynthesis, so they take in oxygen and give out carbon dioxide.
+s-photo | Why are leaves green? | Chlorophyll absorbs mostly red and blue light and reflects green light, which is what we see.
+s-photo | Why do muscles ache in a sprint? | They respire partly without enough oxygen and make lactic acid, which builds up and is linked to fatigue. Soreness a day or two later comes mainly from tiny muscle damage.
+s-gene | How can two brown-eyed parents have a blue-eyed child? | In the simple model, both parents carry a hidden recessive allele. A child who gets it from both has blue eyes. Real eye colour depends on several genes.
+s-gene | How do bacteria become resistant to antibiotics? | A few have a mutation that lets them survive. The antibiotic kills the rest, so the survivors multiply and pass the resistance on.
+s-gene | What decides whether a baby is a boy or a girl? | The father's sperm. The egg always carries an X chromosome. A sperm with a Y usually gives a boy (XY) and one with an X usually gives a girl (XX).
+s-gene | Did humans evolve from chimpanzees? | No. Humans and chimpanzees share a common ancestor that lived millions of years ago.
+s-eco | Why are there fewer top predators than prey? | Only about 10% of the energy passes to each next level. Little is left at the top, so it can support only a few large animals.
+s-eco | How does fertiliser in a river kill fish? | It makes algae grow and block the light, so plants below die. Bacteria decay them and use up the oxygen, and the fish suffocate.
+s-eco | Why do farmers plant beans between other crops? | Bacteria in the root nodules of beans fix nitrogen from the air, which makes the soil more fertile.
+e-tense | Do you say "I have gone" or "I went" with yesterday? | Say "I went yesterday". Finished time words need the simple past. Use the present perfect without a finished time.
+e-tense | When do you use since and for? | Use since with a starting point, such as since 2020. Use for with a length of time, such as for three years.
+e-sva | Is it "everyone is" or "everyone are"? | "Everyone is." Everyone, somebody, nobody and each take a singular verb.
+e-sva | Is it "there is" or "there are"? | Match the noun that comes after: "There is a book" but "There are two books".
+e-join | How do you use despite? | Put a noun or an -ing form after it: "Despite the rain, we played." Use although before a full clause: "Although it rained, we played."
+e-vocab | When do you use affect and effect? | Affect is usually a verb: "Rain affects traffic." Effect is usually a noun: "Rain has an effect on traffic."
+e-vocab | How do you work out the meaning of a new word? | Read the whole sentence, look for clues such as but, because or an example, break the word into parts, then test your guess in the sentence.
+e-comp | How do you answer "in your own words" questions? | Find the key words in the passage, replace them with words that mean the same, and keep the facts and names unchanged.
+e-comp | How do you answer an inference question? | Say what you can work out, then give the clue from the passage that proves it.
+e-summ | How do you shorten a summary? | Cut examples and repetition, join related points into one sentence and replace long phrases with single words.
+e-essay | How do you start an essay? | Give brief context, explain any key term and state your answer to the question. Keep it to three or four sentences.
+e-essay | How do you write a counter-argument? | State the strongest point against you fairly, then show its limit or why your point matters more.
+e-narr | How do you make a story more exciting? | Start close to the problem, make something important at risk, use strong verbs and short sentences at tense moments, and let the reader see feelings through actions.
+e-narr | How do you end a story well? | Show how the main character has changed or what they decided, or return to an image from the start. Avoid "it was all a dream".
+e-lit | How do you analyse a metaphor? | Name it, quote the key word, then explain what the two things share and how that makes the reader feel.
+h-source | Can you trust a government poster as a source? | Not as proof of what really happened, because its purpose is to persuade. It is still useful for showing what the government wanted people to believe.
+h-source | How do you compare two sources? | Say what both suggest about the same point, with a detail from each, then explain a difference in their message or purpose.
+h-indrev | Why did the Industrial Revolution start in Britain? | Britain had coal and iron, money from trade, growing markets, new farming methods that freed workers, and inventors who were able to profit from their ideas.
+h-meiji | Why did Japan modernise after 1868? | Its leaders saw Western powers force unequal treaties on Asia. They wanted Japan strong enough to stay independent and to end those treaties.
+h-meiji | What happened to the samurai? | The new government ended their special rights and payments in the 1870s and built an army of conscripts. Some rebelled in 1877 under Saigo Takamori and lost.
+h-china | Why did the Communists win the Chinese Civil War? | They won support in the countryside with land reform and had a disciplined army. The Kuomintang was weakened by inflation, corruption, military mistakes and the long war with Japan.
+h-ww1 | Why did one murder in Sarajevo lead to a world war? | Austria-Hungary blamed Serbia and declared war. Alliances and war plans then drew in Russia, Germany, France and Britain within days. Long-term rivalry had made leaders ready to take the risk.
+h-ww1 | Was the Treaty of Versailles fair? | Historians disagree. Some say it was too harsh and fed anger in Germany. Others say it was milder than it could have been, and that how it was enforced mattered more.
+h-ww2 | Why did Britain follow appeasement? | Many people feared another terrible war, Britain was not ready to fight, and some thought Germany had been treated unfairly at Versailles.
+h-ww2 | How did Hitler come to power? | The Depression brought mass unemployment, voters turned to extreme parties, and Nazi propaganda promised recovery. Conservative politicians helped make him Chancellor in January 1933, thinking that they could control him.
+h-ww2 | Why did Singapore fall to the Japanese? | Japanese troops moved fast down Malaya with better air support and experience. The British had too few modern aircraft and tanks, poor coordination, and lost control of the water supply.
+h-cold | Why did the USA and the USSR become enemies after 1945? | They had opposite systems, capitalism and communism, and little trust. They disagreed about Eastern Europe and Germany, and each saw the other's moves as a threat.
+h-cold | Why was the Berlin Wall built? | East Germany built it in 1961 to stop its people from leaving for the West through Berlin.
+h-cold | Why did the Soviet Union collapse? | Its economy was weak, the arms race and the war in Afghanistan were costly, and Gorbachev's reforms loosened control. National movements in the republics then pushed for independence.
+h-sg | Why did Singapore leave Malaysia? | The leaders disagreed about politics, the economy and the rights of different races, and there had been racial riots in 1964. Separation came on 9 August 1965.
+h-plate | Why does Japan have so many earthquakes? | It sits where four tectonic plates meet. Plates sinking beneath it build up stress, which is released as earthquakes.
+h-plate | How did Mount Everest form? | The Indian Plate pushed into the Eurasian Plate. Neither sank easily, so the rock crumpled upwards into the Himalayas, which are still rising.
+h-plate | What causes a tsunami? | Usually an undersea earthquake that suddenly lifts or drops the sea floor. This pushes a huge amount of water, which spreads out as waves that grow taller near the coast.
+h-weather | Is one hot day proof of global warming? | No. One day is weather. Climate change is shown by averages over decades, and those show clear warming.
+h-weather | Why is it colder on a mountain? | Air pressure falls as you climb, so the air expands and cools. The temperature drops by about 6.5 °C for each 1000 m.
+h-weather | Why does Singapore have no winter? | It is close to the equator, so the midday Sun is high all year and day length hardly changes.
+h-weather | How do greenhouse gases warm the Earth? | Sunlight warms the ground, which gives out infrared heat. Greenhouse gases absorb some of it and send part of it back down.
+h-river | How does an oxbow lake form? | Erosion on the outside of a meander narrows its neck. In a flood the river cuts straight through, and deposits seal off the old bend as a lake.
+h-river | How does a waterfall move upstream? | Soft rock under a layer of hard rock wears away faster. The hard rock is left hanging, collapses, and the waterfall moves back.
+h-pop | Why do people move to cities? | They are pushed by few jobs and services in the countryside and pulled by better work, schools and hospitals.
+h-pop | Why do rich countries have low birth rates? | Children cost more to raise, more women study and work, people marry later, and family planning is easy to get.
+h-econ | Why do prices rise every year? | Inflation can come from demand growing faster than supply, from higher costs such as oil and wages, or from too much money in the economy. Many central banks aim for about 2% a year.
+h-econ | What happens to price when demand falls? | The demand curve shifts left, so both the price and the quantity sold fall, if supply stays the same.
+h-econ | Why can't a government just print more money? | More money chasing the same goods pushes prices up. Each note then buys less, so people are not richer.

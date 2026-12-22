@@ -39,3 +39,13 @@ A number question gives the answer, the unit and a sum that the checker uses to 
 ```
 
 Put maths between `$` signs in LaTeX. Write a dollar sign as `\$`. Start a line with letters in curly brackets, such as `{s o}`, to show it only for those exams.
+
+## The files the AI reads
+
+| File | One line is |
+| --- | --- |
+| `glossary.txt` | topic \| term \| definition. Use ` / ` between names for the same thing. |
+| `simple.txt` | topic \| an explanation in plain words, with a comparison |
+| `answers.txt` | topic \| a common question \| its answer |
+
+The AI can use a new line at once. Train it again if students would ask about it in new words.

@@ -1,0 +1,81 @@
+// A second exam, written after the training set was finished. Never used in training.
+how do i work out the tax added to a price | m-ratio
+i spent a quarter of my pocket money then a third of what was left | m-frac
+if five apples cost 3 dollars how much do 8 cost | m-ratio,m-word
+how long does a journey take if i know the distance and the speed | m-speed
+what is the difference between perimeter and area | m-area
+how do i find the volume of a cone | m-area
+the mean of three numbers is known and i need the last one | m-stats,m-word
+how do i solve something like 5 minus 2x equals 11 | m-linear
+two unknowns and two equations what do i do | m-simul
+how do i write 0.0003 in standard form | m-index
+what is the vertex of a parabola | m-quad
+how do i factor x squared plus bx plus c | m-quad
+how do i find the equation of a line from two points | m-coord
+when do i use tan instead of sin | m-trig
+angle made by a tangent and a chord | m-circle
+probability without replacement | m-prob
+what does variance tell me | m-stats
+how do i simplify log a plus log b | m-log
+how do i find the common ratio | m-seq
+how do i solve sin x = 0.5 between 0 and 2 pi | m-trigf
+how do i use the quotient rule | m-diff
+what is a definite integral used for | m-int
+how do i get a unit vector | m-vec
+how do i write a complex number in polar form | m-complex
+how many ways to choose 4 from 9 when order doesn't matter | m-pnc
+what conditions do i need for a binomial distribution | m-dist
+why does sweat cool you down | s-states
+what is the job of a decomposer | s-ecoP,s-eco
+how do i work out how far something travels while accelerating | s-kin
+what is newton's third law with an example | s-force
+why do i need more force to stop a lorry than a bike | s-force
+how efficient is a light bulb | s-energy
+what happens to light at the boundary between air and glass | s-wave
+how do i combine resistors | s-elec
+what force keeps a satellite in orbit | s-circ
+why does moving a magnet near a coil make electricity | s-em
+how do i work out the energy to boil a kettle | s-heat
+what is the difference between fission and fusion | s-quant
+why do atoms form ions | s-atom
+how do i calculate the concentration of a solution | s-mole
+what is made when an acid neutralises an alkali | s-acid
+what is happening at the anode | s-redox
+how does surface area change how fast a reaction goes | s-equil
+what is an isomer | s-org
+what does the mitochondria do | s-cell
+how is oxygen carried around the body | s-body
+what do plants need to make glucose | s-photo
+what is the difference between a gene and a chromosome | s-gene
+how does carbon get back into the atmosphere | s-eco
+is it he has went or he has gone | e-tense
+is it the list of names is or are | e-sva
+how do i change direct speech to indirect speech | e-join
+what is another word for happy | e-vocab
+how do i find the main idea of a paragraph | e-comp
+how do i paraphrase a sentence | e-summ
+how many paragraphs should an argumentative essay have | e-essay
+how do i describe a character without saying he is kind | e-narr
+how do i write about the tone of a passage | e-lit
+how do i know if a source is biased | h-source
+what were working conditions like in victorian factories | h-indrev
+how did the emperor get power back in japan | h-meiji
+what was the may fourth movement about | h-china
+which countries were in the triple alliance | h-ww1
+what started the second world war in europe | h-ww2
+what was the truman doctrine | h-cold
+what challenges did singapore have after independence | h-sg
+what happens when two plates move apart | h-plate
+what is the difference between mitigation and adaptation | h-weather
+how is a delta made | h-river
+what is an ageing population a problem for | h-pop
+what is opportunity cost with an example | h-econ
+how does a rise in interest rates affect spending | h-econ
+how do i fix a leaking tap | none
+who is the best footballer ever | none
+what should i wear to a wedding | none
+how do i install windows | none
+what is the plot of romeo and juliet | none
+how do i draw a horse | none
+when does the next train leave | none
+what is the population of mars | none,h-pop

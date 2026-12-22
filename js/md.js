@@ -16,7 +16,7 @@ export function inline(src) {
 }
 export function block(src) {
   const out = []; let list = null, para = [];
-  const end = () => { if (para.length) { out.push(`<p>${inline(para.join('\n')).replace(/\n/g, '<br>')}</p>`); para = []; } };
+  const end = () => { if (para.length) { out.push(`<p>${para.map(inline).join('<br>')}</p>`); para = []; } };
   const close = () => { if (list) { out.push(`</${list}>`); list = null; } };
   const text = String(src).replace(/\r/g, '').replace(/\$\$([\s\S]+?)\$\$/g, (m) => m.replace(/\n/g, ' ')).replace(/\\\[([\s\S]+?)\\\]/g, (m) => m.replace(/\n/g, ' '));
   let code = null;

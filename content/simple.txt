@@ -1,0 +1,70 @@
+m-frac | Think of a pizza. The bottom number says how many equal slices it was cut into. The top number says how many slices you have. You can only add slices that are the same size, so you cut both pizzas into matching slices first.
+m-ratio | A ratio is a recipe. If a drink needs 1 cup of syrup for every 4 cups of water, you can make a huge jug or a tiny glass, and it tastes the same as long as you keep 1 to 4. A percentage is the same idea with the whole cut into 100 parts.
+m-speed | Speed is how much ground you cover in each hour or second. If you go 60 km in one hour, two hours takes you 120 km. For an average, only the total distance and the total time matter, like judging a whole trip instead of one road.
+m-area | Area is how much paint you need to cover a flat shape. Volume is how much water you need to fill a solid one. Double every length and you need 4 times the paint and 8 times the water.
+m-word | An average is what everyone gets if you share equally. Put all the sweets in one pile, then deal them out evenly. That pile is the total, and it is the key to nearly every average question.
+m-linear | An equation is a balanced seesaw. If you take 3 kg off one side, you must take 3 kg off the other, or it tips. You keep removing things from both sides until the letter sits alone.
+m-simul | You have two clues about the same two mystery numbers. One clue is not enough. When you combine the clues so that one mystery disappears, the other is easy to find.
+m-index | A power is a short way to write repeated multiplying, as in 2 × 2 × 2 = 2³. When you multiply two of them you are just joining two rows of 2s, so you add how many there are.
+m-quad | Throw a ball and its path makes a curve called a parabola. A quadratic describes that curve. Solving it means asking where the curve meets the ground, which can happen twice, once or never.
+m-coord | A coordinate is like a map reference: how far across, then how far up. The gradient tells you how steep the road is, as steps up for each step across.
+m-trig | In a right-angled triangle, the angles lock the shape. Every triangle with the same angles is a bigger or smaller copy, so the sides always keep the same ratios. Sin, cos and tan are names for those ratios.
+m-circle | Stand at the edge of a round field and look at two trees on the edge. Walk along the edge and the angle between them stays the same. Stand in the middle and the angle is exactly twice as big.
+m-prob | Probability is a score from 0 to 1 for how likely something is. 0 means never and 1 means certain. Count the ways you win, then divide by all the ways it could turn out.
+m-stats | The mean is the equal share, the median is the person in the middle of the line, and the mode is the most common. The spread tells you whether everyone is close together or scattered.
+m-log | A logarithm asks a question: how many times do I multiply? log₂ 8 asks how many 2s you multiply to get 8. The answer is 3.
+m-seq | An arithmetic sequence is a staircase, where every step is the same height. A geometric sequence is a bouncing ball, where each bounce is the same fraction of the one before.
+m-trigf | Imagine sitting on a Ferris wheel. Your height goes up and down in a smooth wave, again and again. Sine is a graph of that height, and a radian is just another unit for how far the wheel has turned.
+m-diff | Zoom in on a curve until it looks like a straight line. Differentiation finds the slope of that tiny line. It tells you how fast something is changing at one instant, like a car's speedometer.
+m-int | Integration adds up a huge number of very thin slices to find a total, such as the area under a curve. It is differentiation run backwards.
+m-vec | A vector is an instruction such as "walk 3 steps east and 4 steps north". It has a size and a direction. Adding vectors means following one instruction and then the next.
+m-complex | On a number line you can only move left and right. The number i lets you move up and down too, so complex numbers fill a whole page. Multiplying by i turns you by a quarter turn.
+m-pnc | Picking three friends for a team is a combination, because order does not matter. Giving out gold, silver and bronze is a permutation, because it matters who gets which.
+m-dist | Toss a coin 20 times and count the heads. You usually get about 10, and hardly ever 20. Draw how often each result happens and you get a hill shape. That hill is what these distributions describe.
+s-states | Particles are like students. In a solid they sit in their seats and fidget. In a liquid they walk around the room but stay close. In a gas they run all over the playground. Heating gives them more energy to move.
+s-ecoP | A food chain is a line of who eats whom. The plant is the kitchen, because it makes food from sunlight. Every animal gets its energy from the one before it.
+s-circP | A circuit is a running track. Runners can only keep moving if the track is a complete loop. In series there is one track for everyone. In parallel each bulb has its own track.
+s-forceP | A force is a push or a pull. Friction is the force that makes it hard to slide a heavy box, and gravity is the one that brings a ball back down.
+s-bodyP | A plant is like a building: roots bring in water, the stem is the lift, and leaves are the kitchen. Your body has teams too. The lungs collect oxygen, the stomach and intestines unpack food, and the heart delivers both.
+s-kin | A speedometer shows speed. Acceleration is how quickly the needle moves. On a velocity–time graph, a steep line means the needle is moving fast, and the area underneath tells you how far you have gone.
+s-force | Things keep doing what they are doing until a force changes it. That is why you lurch forward when a bus stops. A bigger push gives more acceleration, and a heavier object gives less.
+s-energy | Energy is like money. You can move it between accounts, but the total stays the same. A ball at the top of a hill has savings, and as it rolls down it turns them into movement.
+s-wave | In a stadium wave the people stay in their seats, but the wave travels right round. Waves carry energy without carrying the stuff. Light bends in water for the same reason a trolley turns when one wheel hits grass: one side slows first.
+s-elec | Think of water in pipes. Voltage is the pump's push, current is how much water flows, and resistance is a narrow pipe. Push harder and more flows. Make the pipe narrower and less flows.
+s-circ | Swing a ball on a string. You must keep pulling inwards or it flies off straight. Gravity does the same job for the Moon: it pulls inwards and keeps turning the Moon's path into a circle.
+s-em | Moving electricity makes magnetism, and moving magnetism makes electricity. Push a magnet into a coil of wire and a current flows, but only while the magnet is moving.
+s-heat | Temperature is how energetic the particles are. Heat is the energy that moves from hot to cold. Squash a gas into half the space and its particles hit the walls twice as often, so the pressure doubles.
+s-quant | Light arrives in tiny packets called photons. To knock an electron out of a metal, one packet must have enough energy. A million weak packets do not help, just as a million ping-pong balls do not open a locked door.
+s-atom | Atoms are happiest with a full outer shell. In ionic bonding one atom gives electrons away and another takes them. In covalent bonding they share, like two friends sharing one umbrella.
+s-mole | A dozen means 12. A mole is the chemist's dozen, but a gigantic one. It lets you count particles by weighing them, the way a bank counts coins by weight.
+s-acid | Acids and alkalis are opposites that cancel out. Mix the right amounts and you get salt and water. Your stomach has acid, and an antacid tablet works by cancelling some of it.
+s-redox | Electrons are passed like a ball. The one that throws the ball is oxidised. The one that catches it is reduced. There is never a throw without a catch.
+s-equil | Picture people walking up and down an escalator at the same rate. The number on each floor stays the same, though everyone is moving. If you crowd one floor, more people leave it until it balances again.
+s-org | Carbon atoms join like building blocks into chains. The special group on the end decides how the molecule behaves, the way a tool's head decides whether it is a hammer or a spanner.
+s-cell | A cell is a tiny factory. The nucleus is the office with the instructions, mitochondria are the power station and the membrane is the gate. Osmosis is water moving through the gate to where the solution is stronger.
+s-body | Your body is a city. Blood vessels are the roads, the heart is the pump, and the lungs are the port where oxygen comes in. Hormones such as insulin are messages that keep everything steady.
+s-photo | Photosynthesis is a plant cooking its own food, with sunlight as the stove, carbon dioxide and water as ingredients, and oxygen as the steam it lets out. Respiration is every living thing burning that food for energy.
+s-gene | DNA is a cookbook. A gene is one recipe, and a protein is the dish. You get one copy of the book from each parent, which is why you share features with both.
+s-eco | In nature, materials go round and round like bottles being recycled. Energy does not. It comes in from the Sun and leaks away as heat at every step, so there is less for each animal further up the chain.
+e-tense | Tenses are like dates on photos. They tell the reader when something happened, and which thing came first.
+e-sva | The subject and the verb are dance partners. One person needs a singular verb, and a group needs a plural one. Words standing between them do not change who is dancing.
+e-join | Joining words are bridges between ideas. Although shows a surprise, because shows a reason, and unless shows a condition. Pick the bridge that matches how the ideas connect.
+e-vocab | Be a detective. The words around a gap are clues. If the sentence says "but", look for an opposite. If it says "because", look for a reason.
+e-comp | Some answers are printed in the passage. Others are hidden, and you work them out from clues, just as wet shoes tell you it has been raining. Always point to the clue.
+e-summ | Imagine telling a friend about a film in one minute. You keep the main events and leave out the small jokes. A summary does that for a passage.
+e-essay | An essay is a court case. You say what you believe, bring evidence, explain why it proves your point, and answer the other side before you finish.
+e-narr | Good stories let the reader watch. Do not tell them that Sam was nervous. Show Sam checking the door for the third time.
+e-lit | Writers choose words like a painter chooses colours. Your job is to name the choice, point to it, and say what it makes the reader feel or think.
+h-source | Treat a source like a witness. Ask who they are, what they saw and why they might bend the truth. Then check their story against another witness.
+h-indrev | People used to make things by hand at home. Then steam engines and machines did the work far faster in factories, and people moved to the towns where the machines were.
+h-meiji | Japan had kept most foreigners out for a long time. When powerful ships arrived, its new leaders decided to learn the West's methods quickly, so that Japan would not be controlled by others.
+h-china | China's last dynasty fell in 1911, and then several groups struggled over who should lead. After war with Japan and a long civil war, the Communists won the mainland in 1949.
+h-ww1 | Europe was like a room full of dry wood, with rival countries, big armies and promises to defend each other. A murder in Sarajevo was the match.
+h-ww2 | Germany was angry and poor after the First World War, and Hitler promised to make it strong. Other countries gave way at first to avoid fighting, until he invaded Poland.
+h-cold | Two giants, the USA and the USSR, each thought its own system was best and feared the other. They never fought each other directly in a full-scale war. They raced for weapons and backed opposite sides in other countries' wars.
+h-sg | Singapore sits where many sea routes meet, so traders came. It was a British port, then occupied by Japan, then part of Malaysia for two years, and in 1965 it had to stand by itself.
+h-plate | The Earth's surface is like a cracked eggshell. The pieces move very slowly. Where they push, pull or slide past each other, you get mountains, volcanoes and earthquakes.
+h-weather | Weather is your mood today. Climate is your personality. Greenhouse gases act like a blanket round the Earth, and we are making the blanket thicker.
+h-river | Moving water is a worker that picks up, carries and drops. Fast water picks up and carves the land. Slow water drops its load and builds new land.
+h-pop | A population is like a bath. Births and people arriving are the taps. Deaths and people leaving are the drain. Compare the two and you know whether the level goes up or down.
+h-econ | You cannot have everything, so you choose. If many people want something and there is little of it, the price goes up. If there is plenty and few want it, the price goes down.

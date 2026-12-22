@@ -1,0 +1,76 @@
+// A third exam, written after the final training set was fixed. Never used in training.
+how do i know which fraction is larger | m-frac
+a jacket is reduced by a quarter and now costs 60 what was it before | m-ratio,m-frac
+how do i find out how fast someone was cycling | m-speed
+how much soil fills a round flower pot | m-area
+the ages of a father and son add to 50 | m-word,m-simul,m-linear
+how do i solve an equation that has x on both sides | m-linear
+how do i check my answers for x and y | m-simul
+why is a number to the power half the same as its root | m-index
+how do i sketch the graph of a quadratic | m-quad
+how do i test if two lines are parallel | m-coord
+how do i find the height of a flagpole using an angle | m-trig
+what is special about a quadrilateral drawn in a circle | m-circle
+what is the chance of rolling two sixes in a row | m-prob
+why use standard deviation instead of range | m-stats
+how do i solve 3 to the power x equals 20 | m-log
+how do i add the first fifty terms | m-seq
+what is the graph of cos x like | m-trigf
+how do i find the maximum profit using calculus | m-diff
+how do i work out the area trapped between two curves | m-int
+how do i find the angle between two lines in 3d | m-vec
+what is the conjugate for | m-complex
+in how many ways can six people sit in a row | m-pnc
+how do i use the bell curve to find a percentage | m-dist
+why does water disappear from a wet towel | s-states
+what would happen to the hawks if the mice vanished | s-ecoP,s-eco
+how do i find the height of a cliff by dropping a stone | s-kin
+why do cars have crumple zones | s-force
+what energy change happens in a falling apple | s-energy,s-forceP
+why does your voice sound different when you breathe helium or change pitch | s-wave
+what does a voltmeter measure and where does it go | s-elec
+why do you feel thrown to the side on a roundabout | s-circ
+how do generators work | s-em
+why does a metal spoon in soup get hot | s-heat
+how is carbon 14 used to find the age of things | s-quant
+why does chlorine react with sodium | s-atom
+how many grams of sodium chloride do i need | s-mole
+how can i tell if a liquid is an acid | s-acid
+why is aluminium extracted using electricity | s-redox
+why does crushing a tablet make it dissolve and react quicker | s-equil
+how do you turn ethanol into ethanoic acid | s-org
+why does a raw egg swell in water after its shell is dissolved | s-cell
+how does food get from the gut into the blood | s-body
+why do plants grow slowly in the dark | s-photo
+why do some children look more like one parent | s-gene
+what do nitrogen fixing bacteria do | s-eco
+should i say i have finished or i finished last night | e-tense
+do i write the group of students was or were | e-sva
+how do i use whose in a sentence | e-join
+which preposition goes after good | e-vocab
+how do i prove my answer using the text | e-comp
+how do i cut a passage down to the word limit | e-summ
+how do i make my argument more convincing | e-essay
+how do i create tension in a story | e-narr
+why does the author use a simile here | e-lit
+how useful is this source for finding out about the war | h-source
+how did steam engines change factories | h-indrev
+why did the shogun lose power | h-meiji
+how did mao win support from peasants | h-china
+how did alliances make the first world war bigger | h-ww1
+what did the munich agreement do | h-ww2
+how did the cuban missile crisis end | h-cold
+why was 1965 important for singapore | h-sg
+why do volcanoes form where plates sink | h-plate
+how do cows contribute to climate change | h-weather
+why is erosion faster on the outside of a bend | h-river
+what are the effects of too few babies being born | h-pop
+why does a shortage make things dearer | h-econ
+how do i change a car tyre | none
+what is the best way to propose | none
+how much does an elephant weigh | none
+who sang the song on the radio | none
+how do i get rid of ants | none
+which country has the best food | none
+how do i make a paper plane | none
+what is a good name for a kitten | none

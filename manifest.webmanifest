@@ -1,6 +1,6 @@
 {
   "name": "Study Buddy", "short_name": "Study Buddy", "id": "./", "start_url": "./#/today", "scope": "./", "display": "standalone",
-  "description": "Lessons, practice and an AI tutor that runs on your own device.", "lang": "en", "categories": ["education"],
+  "description": "Lessons, practice and an AI tutor built from scratch.", "lang": "en", "categories": ["education"],
   "background_color": "#e6eef5", "theme_color": "#e6eef5",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },

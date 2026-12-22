@@ -1,0 +1,349 @@
+m-frac | numerator | the top number of a fraction, which counts how many parts you have
+m-frac | denominator | the bottom number of a fraction, which says how many equal parts make a whole
+m-frac | mixed number | a whole number and a fraction together, such as 2½
+m-frac | improper fraction | a fraction whose top is as big as or bigger than its bottom, such as 7/4
+m-frac | common denominator | a bottom number that two or more fractions can share
+m-frac | reciprocal | what you get when you turn a fraction upside down; a number times its reciprocal is 1
+m-ratio | ratio | a comparison of the sizes of two or more parts, written like 3:5
+m-ratio | percentage | a number of parts out of every 100
+m-ratio | percentage change | the change divided by the original amount, times 100%
+m-ratio | discount | an amount taken off the original price
+m-ratio | direct proportion | when two amounts grow by the same factor, so their ratio stays constant
+m-ratio | inverse proportion | when one amount doubles as the other halves, so their product stays constant
+m-speed | speed | the distance travelled in each unit of time
+m-speed | average speed | total distance divided by total time
+m-area | radius | the distance from the centre of a circle to its edge
+m-area | diameter | the distance across a circle through its centre, twice the radius
+m-area | circumference | the distance around a circle, 2πr
+m-area | perimeter | the total distance around the outside of a shape
+m-area | area | the amount of flat surface a shape covers
+m-area | volume | the amount of space a solid takes up
+m-area | prism | a solid with the same cross-section all the way along
+m-area | similar shapes | shapes with equal angles and sides in the same ratio
+m-word | average | the total divided by how many values there are
+m-index | HCF / highest common factor | the largest number that divides exactly into two or more numbers
+m-index | LCM / lowest common multiple | the smallest number that two or more numbers divide into exactly
+m-index | prime number | a whole number above 1 whose only factors are 1 and itself
+m-linear | equation | a statement that two expressions are equal
+m-linear | expression | numbers, letters and operations with no equals sign
+m-linear | coefficient | the number multiplying a letter, such as the 5 in 5x
+m-linear | variable | a letter that stands for a number that can change or is unknown
+m-linear | inequality | a statement that one side is greater or less than the other
+m-simul | simultaneous equations | two or more equations that must be true at the same time
+m-simul | elimination | adding or subtracting equations so that one letter disappears
+m-simul | substitution | replacing a letter with an equal expression
+m-index | index / exponent / power | the small raised number that says how many times to multiply the base by itself
+m-index | square root | the number that gives you the original when multiplied by itself
+m-index | surd | a root that cannot be written as an exact fraction, such as √2
+m-index | standard form / scientific notation | a number written as A × 10ⁿ, where A is at least 1 and less than 10
+m-quad | quadratic equation | an equation whose highest power of x is x²
+m-quad | discriminant | b² − 4ac, which tells you how many real roots a quadratic has
+m-quad | parabola | the U-shaped or upside-down U-shaped graph of a quadratic
+m-quad | root | a value of x that makes the equation equal zero
+m-quad | completing the square | rewriting a quadratic as a(x − h)² + k to show its turning point
+m-quad | factorising | writing an expression as things multiplied together
+m-coord | gradient / slope | how steep a line is: the change in y divided by the change in x
+m-coord | y-intercept | the point where a graph crosses the y-axis
+m-coord | midpoint | the point exactly halfway between two points
+m-trig | hypotenuse | the longest side of a right-angled triangle, opposite the right angle
+m-trig | Pythagoras' theorem | in a right-angled triangle, a² + b² = c², where c is the longest side
+m-trig | sine rule | a/sin A = b/sin B in any triangle; use it when you know a side and its opposite angle
+m-trig | cosine rule | a² = b² + c² − 2bc cos A in any triangle
+m-circle | tangent | a line that touches a curve at one point; at a circle it meets the radius at 90°
+m-circle | chord | a straight line joining two points on a circle
+m-circle | arc | part of the edge of a circle
+m-circle | sector | a slice of a circle between two radii
+m-circle | cyclic quadrilateral | a four-sided shape with all its corners on a circle; opposite angles add to 180°
+m-prob | probability | a number from 0 to 1 that says how likely an event is
+m-prob | independent events | events where one happening does not change the chance of the other
+m-prob | mutually exclusive events | events that cannot happen at the same time
+m-prob | conditional probability | the chance of one event given that another has happened
+m-stats | mean | the total of the values divided by how many there are
+m-stats | median | the middle value when the data are in order
+m-stats | mode | the value that appears most often
+m-stats | range | the highest value minus the lowest
+m-stats | standard deviation | a measure of how far values are spread from the mean
+m-stats | interquartile range | the upper quartile minus the lower quartile, the spread of the middle half of the data
+m-stats | outlier | a value far away from the rest of the data
+m-stats | correlation | how closely two sets of data change together
+m-log | logarithm | the power you raise a base to in order to get a number
+m-log | natural logarithm / ln | a logarithm with base e, where e is about 2.718
+m-seq | arithmetic sequence / arithmetic progression | a list of numbers where you add the same amount each time
+m-seq | geometric sequence / geometric progression | a list of numbers where you multiply by the same amount each time
+m-seq | common ratio | the number you multiply by to get the next term of a geometric sequence
+m-trigf | radian | a unit of angle; π radians is 180°
+m-trigf | amplitude | the greatest distance of a wave from its centre line
+m-trigf | period | the length of one full cycle of a repeating graph
+m-diff | derivative | the gradient of a curve at a point, or the rate of change
+m-diff | stationary point | a point where the gradient of a curve is zero
+m-diff | point of inflexion | a point where a curve changes the way it bends
+m-diff | chain rule | the rule for differentiating a function inside another: dy/dx = dy/du × du/dx
+m-diff | product rule | the rule for differentiating two things multiplied: (uv)′ = u′v + uv′
+m-int | definite integral | an integral between two limits, which gives a number such as an area
+m-int | integration by parts | a rule for integrating a product: ∫u dv = uv − ∫v du
+m-vec | vector | a quantity with both size and direction
+m-vec | scalar | a quantity with size only, such as mass or time
+m-vec | dot product / scalar product | a·b = |a||b|cos θ, a number that is zero when the vectors are perpendicular
+m-complex | complex number | a number of the form x + iy, where i² = −1
+m-complex | conjugate | the partner of x + iy with the sign of the imaginary part changed, x − iy
+m-complex | modulus | the distance of a complex number from zero
+m-pnc | permutation | an arrangement where order matters
+m-pnc | combination | a selection where order does not matter
+m-pnc | factorial | a whole number multiplied by every whole number below it, such as 4! = 24
+m-dist | binomial distribution | the pattern for the number of successes in a fixed number of independent trials
+m-dist | normal distribution | a symmetrical, bell-shaped pattern described by its mean and standard deviation
+s-states | evaporation | a liquid turning into a gas at its surface, at any temperature below boiling
+s-states | boiling | a liquid turning into a gas all through it, at one fixed temperature
+s-states | condensation | a gas losing heat and turning into a liquid
+s-states | melting | a solid gaining heat and turning into a liquid
+s-states | freezing | a liquid losing heat and turning into a solid
+s-states | sublimation | a solid turning straight into a gas without becoming a liquid
+s-ecoP | producer | a living thing, usually a plant, that makes its own food
+s-ecoP | consumer | a living thing that eats other living things
+s-ecoP | predator | an animal that hunts and eats other animals
+s-ecoP | prey | an animal that is hunted and eaten
+s-ecoP | habitat | the place where a living thing makes its home
+s-ecoP | adaptation | a body part or behaviour that helps a living thing survive
+s-circP | series circuit | a circuit with only one path for the current
+s-circP | parallel circuit | a circuit with more than one path for the current
+s-circP | conductor | a material that lets electricity or heat pass through easily
+s-circP | insulator | a material that does not let electricity or heat pass through easily
+s-forceP | friction | a force that acts against motion between surfaces that touch
+s-forceP | gravity | the force that pulls objects towards each other, such as towards the Earth
+s-forceP | magnetism | the force with which magnets attract magnetic materials and attract or repel other magnets
+s-kin | velocity | speed in a particular direction
+s-kin | acceleration | how quickly velocity changes, in m/s²
+s-kin | displacement | distance from the start in a straight line, with its direction
+s-force | resultant force / net force | the single force that has the same effect as all the forces acting together
+s-force | momentum | mass times velocity; the total is conserved when no external force acts
+s-force | inertia | the tendency of an object to resist a change in its motion
+s-force | weight | the force of gravity on an object, mass times g
+s-force | mass | the amount of matter in an object, in kilograms
+s-force | terminal velocity | the steady speed of a falling object when air resistance equals its weight
+s-force | moment | the turning effect of a force: force times perpendicular distance from the pivot
+s-force | impulse | force times the time it acts, equal to the change in momentum
+s-energy | kinetic energy | the energy an object has because it is moving, ½mv²
+s-energy | potential energy | stored energy, for example because of height, mgh
+s-energy | work done | force times the distance moved in the direction of the force
+s-energy | power | the rate of doing work or transferring energy, in watts
+s-energy | efficiency | useful energy out divided by total energy in
+s-wave | wavelength | the distance from one point on a wave to the same point on the next wave
+s-wave | frequency | how many waves pass each second, in hertz
+s-wave | transverse wave | a wave whose vibrations are at right angles to its direction, such as light
+s-wave | longitudinal wave | a wave whose vibrations are along its direction, such as sound
+s-wave | reflection | a wave bouncing off a surface; the angle in equals the angle out
+s-wave | refraction | the bending of a wave when it changes speed in a new material
+s-wave | diffraction | the spreading of a wave as it passes through a gap or round an edge
+s-wave | interference | what happens when waves meet and add together or cancel out
+s-wave | total internal reflection | light reflecting completely inside a denser material when the angle is above the critical angle
+s-elec | current | the rate of flow of electric charge, in amperes
+s-elec | voltage / potential difference | the energy transferred per unit of charge between two points, in volts
+s-elec | resistance | how hard it is for current to flow, voltage divided by current, in ohms
+s-elec | Ohm's law | the current through a conductor is proportional to the voltage across it at constant temperature, V = IR
+s-circ | centripetal force | the resultant force towards the centre that keeps an object moving in a circle
+s-circ | gravitational field strength | the gravitational force on each kilogram at a point
+s-em | magnetic field | a region where a magnet or a moving charge feels a force
+s-em | electromagnetic induction | making a voltage by changing the magnetic flux through a circuit
+s-em | Lenz's law | an induced current flows in the direction that opposes the change causing it
+s-em | transformer | a device that changes the size of an alternating voltage using two coils
+s-heat | specific heat capacity | the energy needed to warm 1 kg of a substance by 1 °C
+s-heat | latent heat | the energy needed to change the state of a substance without changing its temperature
+s-heat | conduction | heat passing from particle to particle through a material
+s-heat | convection | heat carried by the movement of a liquid or gas as warm fluid rises
+s-heat | radiation | heat travelling as infrared waves, which can cross empty space
+s-heat | ideal gas | a model gas whose particles have no size and no forces between them, so pV = nRT
+s-quant | photon | a packet of light energy, E = hf
+s-quant | photoelectric effect | electrons being knocked out of a metal by light of high enough frequency
+s-quant | half-life | the time for half the radioactive nuclei in a sample to decay
+s-quant | radioactive decay | an unstable nucleus giving out radiation at random
+s-quant | nuclear fission | a large nucleus splitting into smaller ones and releasing energy
+s-quant | nuclear fusion | small nuclei joining into a larger one and releasing energy
+s-atom | atom | the smallest particle of an element, with a nucleus of protons and neutrons and electrons around it
+s-atom | element | a substance made of only one kind of atom
+s-atom | compound | a substance made of two or more elements chemically joined
+s-atom | mixture | substances together but not chemically joined, so they can be separated physically
+s-atom | ion | an atom or group of atoms with a charge because it has lost or gained electrons
+s-atom | isotope | atoms of the same element with different numbers of neutrons
+s-atom | ionic bond | the attraction between positive and negative ions
+s-atom | covalent bond | a shared pair of electrons between two atoms
+s-atom | metallic bond | the attraction between positive metal ions and free electrons
+s-atom | periodic table | the list of elements in order of proton number, arranged so that similar elements line up in groups
+s-atom | electronegativity | how strongly an atom attracts the electrons in a bond
+s-mole | mole | the amount of substance with 6.02 × 10²³ particles
+s-mole | molar mass | the mass of one mole of a substance, in g/mol
+s-mole | concentration | the amount of a substance dissolved in each unit of volume
+s-mole | limiting reactant | the reactant that runs out first and decides how much product forms
+s-mole | percentage yield | the actual amount of product divided by the most possible, times 100%
+s-acid | acid | a substance that gives H⁺ ions in water
+s-acid | base | a substance that neutralises an acid
+s-acid | alkali | a base that dissolves in water and gives OH⁻ ions
+s-acid | neutralisation | an acid reacting with a base to make a salt and water
+s-acid | salt | a compound made when the hydrogen of an acid is replaced by a metal or ammonium
+s-acid | pH | a scale that shows how acidic or alkaline a solution is; below 7 is acidic
+s-redox | oxidation | the loss of electrons, or a gain of oxygen
+s-redox | reduction | the gain of electrons, or a loss of oxygen
+s-redox | electrolysis | using electricity to break down a molten or dissolved ionic compound
+s-redox | cathode | the electrode where reduction happens; in electrolysis it is the negative one
+s-redox | anode | the electrode where oxidation happens; in electrolysis it is the positive one
+s-equil | activation energy | the smallest energy that colliding particles need in order to react
+s-equil | catalyst | a substance that speeds up a reaction without being used up
+s-equil | equilibrium | when the forward and backward reactions happen at the same rate, so concentrations stay constant
+s-equil | Le Chatelier's principle | a system at equilibrium shifts to oppose a change made to it
+s-equil | exothermic reaction | a reaction that gives out heat
+s-equil | endothermic reaction | a reaction that takes in heat
+s-org | hydrocarbon | a compound made of only hydrogen and carbon
+s-org | alkane | a hydrocarbon with only single bonds between its carbon atoms
+s-org | alkene | a hydrocarbon with a carbon–carbon double bond
+s-org | alcohol | an organic compound with an –OH group
+s-org | carboxylic acid | an organic acid with a –COOH group
+s-org | ester | a compound made from an alcohol and a carboxylic acid, often with a fruity smell
+s-org | isomer | molecules with the same formula but a different structure
+s-org | polymer | a very long molecule made of many small units joined together
+s-cell | cell | the smallest unit of a living thing
+s-cell | nucleus | the part of a cell that holds DNA and controls the cell
+s-cell | mitochondria / mitochondrion | the parts of a cell where aerobic respiration releases energy
+s-cell | chloroplast | the part of a plant cell that carries out photosynthesis
+s-cell | ribosome | the part of a cell that makes proteins
+s-cell | cell membrane | the thin layer that controls what enters and leaves a cell
+s-cell | diffusion | particles spreading from a higher to a lower concentration
+s-cell | osmosis | water moving through a partially permeable membrane from a higher to a lower water potential
+s-cell | active transport | moving particles against the concentration gradient using energy
+s-cell | enzyme | a protein that speeds up a reaction in living things without being used up
+s-cell | denatured | when an enzyme has lost the shape of its active site, so it no longer works
+s-body | artery | a blood vessel that carries blood away from the heart
+s-body | vein | a blood vessel that carries blood back to the heart, with valves
+s-body | capillary | a tiny blood vessel, one cell thick, where materials are exchanged
+s-body | insulin | a hormone that lowers the level of glucose in the blood
+s-body | hormone | a chemical messenger carried in the blood
+s-body | homeostasis | keeping conditions inside the body steady
+s-body | alveoli / alveolus | tiny air sacs in the lungs where gases are exchanged
+s-body | villi / villus | tiny finger-shaped folds in the small intestine that absorb food
+s-body | digestion | breaking large food molecules into small ones that can be absorbed
+s-body | reflex action | a fast automatic response that protects the body
+s-photo | photosynthesis | plants using light to make glucose and oxygen from carbon dioxide and water
+s-photo | respiration | releasing energy from glucose in cells
+s-photo | anaerobic respiration | releasing energy from glucose without oxygen
+s-photo | chlorophyll | the green substance in plants that absorbs light
+s-photo | stomata / stoma | tiny openings in a leaf that let gases in and out
+s-photo | transpiration | the loss of water vapour from a plant, mostly through its leaves
+s-photo | limiting factor | the thing in shortest supply that controls how fast a process goes
+s-gene | DNA | the molecule that carries genetic instructions, with base pairs A–T and C–G
+s-gene | gene | a length of DNA that codes for a protein
+s-gene | chromosome | a long coiled molecule of DNA that carries many genes
+s-gene | allele | a different version of the same gene
+s-gene | dominant allele | an allele that shows even when there is only one copy
+s-gene | recessive allele | an allele that shows only when there are two copies
+s-gene | genotype | the alleles an organism has, such as Bb
+s-gene | phenotype | the features you can see or measure
+s-gene | mutation | a random change in DNA
+s-gene | mitosis | cell division that makes two genetically identical cells, for growth and repair
+s-gene | meiosis | cell division that makes four different cells with half the chromosomes, for reproduction
+s-gene | natural selection | better-suited individuals surviving and passing on their alleles
+s-gene | evolution | the change in the inherited features of a population over many generations
+s-eco | ecosystem | all the living things in a place together with their non-living surroundings
+s-eco | decomposer | an organism such as a fungus that breaks down dead matter
+s-eco | food web | several food chains linked together
+s-eco | trophic level | a feeding position in a food chain
+s-eco | carbon cycle | the movement of carbon between the air, living things, the sea and rocks
+s-eco | nitrogen cycle | the movement of nitrogen between the air, soil and living things
+s-eco | eutrophication | too many nutrients in water causing an algae bloom and then a loss of oxygen
+s-eco | biodiversity | the variety of living things in a place
+e-tense | present perfect | have or has plus a past participle, linking the past to now, as in "I have eaten"
+e-tense | past perfect | had plus a past participle, for the earlier of two past events
+e-tense | past participle | the verb form used after have or be, such as eaten or written
+e-tense | gerund | a verb with -ing used as a noun, as in "Swimming is fun"
+e-tense | infinitive | the basic form of a verb, often with to, such as to go
+e-sva | subject | the person or thing that does the verb
+e-sva | uncountable noun | a noun with no plural, such as advice or furniture
+e-join | conjunction | a word that joins parts of a sentence, such as because or although
+e-join | relative pronoun | a word such as who, which or whose that links a description to a noun
+e-join | reported speech / indirect speech | telling what someone said without using their exact words
+e-join | passive voice | a sentence where the subject receives the action, as in "The cake was eaten"
+e-join | active voice | a sentence where the subject does the action, as in "Tim ate the cake"
+e-join | clause | a group of words with a subject and a verb
+e-vocab | collocation | words that naturally go together, such as heavy rain
+e-vocab | synonym | a word with nearly the same meaning as another
+e-vocab | antonym | a word with the opposite meaning
+e-vocab | connotation | the feeling or idea that a word carries besides its plain meaning
+e-vocab | adjective | a word that describes a noun
+e-vocab | adverb | a word that describes a verb, an adjective or another adverb
+e-comp | inference | a conclusion you work out from clues instead of reading it directly
+e-comp | main idea | the most important point that the whole text supports
+e-summ | summary | a short version that keeps only the main points
+e-summ | paraphrase | saying the same thing in your own words
+e-essay | thesis statement | the sentence that gives your main argument
+e-essay | topic sentence | the sentence that gives the point of a paragraph
+e-essay | counter-argument | a point against your view that you mention and answer
+e-essay | PEEL | Point, Evidence, Explanation, Link: a plan for an essay paragraph
+e-narr | climax | the most exciting or tense moment in a story
+e-narr | setting | the time and place of a story
+e-lit | metaphor | saying one thing is another to compare them, as in "time is a thief"
+e-lit | simile | comparing two things with like or as
+e-lit | personification | giving human qualities to something that is not human
+e-lit | alliteration | repeating the same first sound in nearby words
+e-lit | hyperbole | exaggerating on purpose for effect
+e-lit | onomatopoeia | a word that sounds like what it means, such as buzz
+e-lit | irony | a gap between what is said or expected and what is true
+e-lit | imagery | language that makes the reader see, hear, smell, taste or feel something
+e-lit | tone | the writer's attitude, shown through word choice
+h-source | primary source | something made at the time by someone involved
+h-source | secondary source | something made later by someone who studied the event
+h-source | bias | leaning towards one side in a way that affects the message
+h-source | reliability | how far you can trust a source
+h-source | propaganda | material made to push people towards a political view
+h-indrev | Industrial Revolution | the change from making goods by hand to making them with machines in factories
+h-indrev | industrialisation | the growth of factories and machine production in a country
+h-indrev | trade union | a group of workers who act together for better pay and conditions
+h-meiji | Meiji Restoration | the return of power to Japan's emperor in 1868, followed by rapid modernisation
+h-meiji | shogun | the military ruler of Japan before 1868
+h-meiji | constitution | the basic laws that set out how a country is governed
+h-china | Long March | the retreat of the Chinese Communists in 1934–35 to escape Kuomintang forces
+h-china | May Fourth Movement | the 1919 protests in China over the Versailles decision on Shandong
+h-china | civil war | a war between groups in the same country
+h-ww1 | alliance | an agreement between countries to help each other
+h-ww1 | militarism | the belief that a country should build up its armed forces and be ready to use them
+h-ww1 | nationalism | strong loyalty to your nation, sometimes above others
+h-ww1 | imperialism | extending a country's power by taking control of other lands
+h-ww1 | Treaty of Versailles | the 1919 peace treaty that punished Germany after the First World War
+h-ww2 | appeasement | giving in to demands in the hope of avoiding war
+h-ww2 | Great Depression | the world economic collapse that began in 1929
+h-ww2 | Holocaust | the murder of about six million Jews by Nazi Germany and its helpers
+h-cold | Cold War | the rivalry between the USA and the USSR from about 1945 to 1991
+h-cold | containment | the American policy of stopping communism from spreading
+h-cold | Marshall Plan | American money given to help Western Europe rebuild after 1947
+h-cold | communism | a system based on common ownership, which in practice meant state control of the economy
+h-cold | capitalism | a system where businesses are mostly privately owned and aim for profit
+h-sg | self-government | when a territory runs its own internal affairs
+h-sg | independence | when a country governs itself completely
+h-plate | tectonic plate | a large moving piece of the Earth's outer layer
+h-plate | subduction | one plate sinking beneath another
+h-plate | epicentre | the point on the surface directly above where an earthquake starts
+h-plate | tsunami | a series of huge sea waves, usually caused by an undersea earthquake
+h-plate | volcano | an opening where molten rock, ash and gas reach the surface
+h-weather | climate | the average weather of a place over about 30 years
+h-weather | weather | the state of the air on a particular day
+h-weather | monsoon | a wind that changes direction with the seasons and often brings heavy rain
+h-weather | greenhouse effect | gases in the air trapping heat and keeping the Earth warm
+h-weather | global warming | the rise in the Earth's average temperature, mainly from human greenhouse gases
+h-weather | relief rain | rain that forms when moist air is forced to rise over high land
+h-river | erosion | the wearing away and removal of rock and soil
+h-river | weathering | the breaking down of rock where it is, without moving it
+h-river | deposition | water, wind or ice dropping the material it was carrying
+h-river | meander | a bend in a river
+h-river | delta | land built up where a river drops sediment at its mouth
+h-river | longshore drift | waves moving sand along a coast
+h-pop | population density | the number of people per square kilometre
+h-pop | urbanisation | a growing share of people living in towns and cities
+h-pop | migration | people moving from one place to live in another
+h-pop | ageing population | a population with a growing share of older people
+h-pop | dependency ratio | the number of young and old people compared with those of working age
+h-pop | HDI / Human Development Index | a measure of development that combines income, life expectancy and education
+h-econ | demand | how much of something people are willing and able to buy at each price
+h-econ | supply | how much of something producers are willing to sell at each price
+h-econ | opportunity cost | the next best alternative you give up when you choose
+h-econ | inflation | a general rise in prices over time
+h-econ | GDP / gross domestic product | the value of the final goods and services a country produces in a period
+h-econ | price elasticity of demand | how strongly the amount people buy responds to a change in price
+h-econ | fiscal policy | a government using taxes and spending to influence the economy
+h-econ | monetary policy | a central bank using interest rates, money or the exchange rate to influence the economy
+h-econ | unemployment | when people who want to work cannot find a job

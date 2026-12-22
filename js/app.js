@@ -3,7 +3,7 @@ import { state, save, reset, replace, level, streak, dayKey, addDays } from './s
 import { mine, dueQs, dueCards } from './session.js';
 import './notes.js';
 import './tutor.js';
-import { MODES } from './prompts.js';
+import { MODES } from './modes.js';
 import { GENERATORS } from './generators.js';
 import { esc, inline } from './md.js';
 import * as db from './db.js';
@@ -106,7 +106,7 @@ function take(f) {
   const d = new FormData(f), tr = d.getAll('track'), su = d.getAll('subject'); if (!tr.length || !su.length) { toast(tr.length ? 'Choose at least one subject.' : 'Choose at least one exam.'); return false; }
   Object.assign(state, { name: d.get('name').trim(), tracks: tr, subjects: su, goal: Number(d.get('goal')), exam: d.get('exam') || null, lang: d.get('lang') }); save(); return true;
 }
-routes.welcome = { title: 'Welcome', bare: true, view: () => `<div class="welcome"><h1 tabindex="-1">Study Buddy</h1><p class="lead">Lessons, practice and an AI tutor that runs on your own device. Free, with no account.</p><form data-submit="begin">${form()}<button class="b main large">Start studying</button></form></div>` };
+routes.welcome = { title: 'Welcome', bare: true, view: () => `<div class="welcome"><h1 tabindex="-1">Study Buddy</h1><p class="lead">Lessons, practice and a home-made AI tutor. Free, with no account.</p><form data-submit="begin">${form()}<button class="b main large">Start studying</button></form></div>` };
 actions.begin = (f) => { if (take(f)) { navigator.storage?.persist?.().catch(() => {}); go('#/today'); } };
 
 let install = null;
@@ -116,7 +116,7 @@ routes.settings = { title: 'Settings', view() {
   const notes = state.tracks.map((k) => TRACKS[k].note).filter(Boolean);
   return `<h1 tabindex="-1">Settings</h1>${notes.map((n) => `<div class="notice">${n}</div>`).join('')}<form data-submit="save-set">${form()}<fieldset><legend>Colours</legend><div class="fields">${pick('theme', { auto: 'Same as my device', light: 'Light', dark: 'Blackboard (dark)' }, state.theme)}</div></fieldset><button class="b main">Save settings</button></form>
   <h2>Install the app</h2>${standalone() ? '<p>Study Buddy is installed on this device.</p>' : `${install ? `<p>${btn('Install Study Buddy', 'install', { k: 'main' })}</p>` : ''}<ul class="keys"><li><strong>iPhone and iPad:</strong> open this page in Safari, tap Share, then Add to Home Screen.</li><li><strong>Android:</strong> open it in Chrome, tap the ⋮ menu, then Add to Home screen or Install app.</li><li><strong>Windows and Linux:</strong> open it in Chrome or Edge and choose the install icon in the address bar.</li></ul>`}
-  <h2>AI tutor</h2><p><a class="b" href="#/ai">${icon('chip')}<span>Choose your AI</span></a></p>
+  <h2>AI tutor</h2><p><a class="b" href="#/ai">${icon('chip')}<span>About the AI and what you taught it</span></a></p>
   <h2>Backup</h2><p>Everything is saved only on this device. Download a backup before you change phones or clear your browser.</p><div class="row">${btn('Download backup', 'backup')}<label class="b file"><span>Restore a backup</span><input type="file" accept=".json,application/json" data-change="restore"></label>${btn('Delete all my data', 'wipe', { k: 'quiet-danger' })}</div>`;
 } };
 actions['save-set'] = (f) => { if (take(f)) { state.theme = f.theme.value; save(); theme(); render(true); toast('Settings saved.'); } };
@@ -127,7 +127,7 @@ changes.restore = async (el) => {
     for (const s of ['notes', 'chats']) for (const x of Array.isArray(d[`${s}Backup`]) ? d[`${s}Backup`] : []) if (typeof x?.id === 'string' && (s === 'notes' ? typeof x.text === 'string' && typeof x.title === 'string' : Array.isArray(x.msgs))) await db.put(s, x);
     theme(); toast('Backup restored.'); go('#/today'); } catch (e) { toast(e.message.startsWith('This') ? e.message : 'This file is not a Study Buddy backup.'); } finally { el.value = ''; }
 };
-actions.wipe = async () => { if (await ask('Delete everything?', 'This removes your progress, notes and chats from this device. The downloaded AI stays until you delete it on the AI page.', 'Delete all my data', true)) { reset(); await db.clear('notes'); await db.clear('chats'); location.hash = '#/welcome'; location.reload(); } };
+actions.wipe = async () => { if (await ask('Delete everything?', 'This removes your progress, notes and chats from this device.', 'Delete all my data', true)) { reset(); await db.clear('notes'); await db.clear('chats'); location.hash = '#/welcome'; location.reload(); } };
 const theme = () => { document.documentElement.dataset.theme = state.theme; };
 
 theme();

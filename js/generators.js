@@ -103,5 +103,6 @@ export const GENERATORS = {
 let serial = 0;
 export function make(topic) {
   const g = GENERATORS[topic]; if (!g) return null;
-  return { ...pick(...g)(), id: `${topic}:g${++serial}`, topic, made: true, wrong: [] };
+  const q = pick(...g)(); q.text = q.text.replace(/\b([Aa]) (?=(?:8|11|18|8\d)\b)/g, '$1n ');
+  return { ...q, id: `${topic}:g${++serial}`, topic, made: true, wrong: [] };
 }
