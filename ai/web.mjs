@@ -19,7 +19,7 @@ const known = new Set([...lines('../content/glossary.txt').flatMap((l) => cells(
 const has = (s) => { const k = key(s); return known.has(k) || known.has(k.replace(/s$/, '')) || known.has(`${k}s`); };
 
 export function tidy(s) {
-  let t = s.replace(/\s+/g, ' '); for (let i = 0; i < 3; i++) t = t.replace(/\s?\((?=[^()]*(?:\/|ˈ|ː|listen|pronounc|IPA|;|:|Greek|Latin|French|German|Arabic|born))[^()]*\)/gi, '').replace(/\s?\(\s*[,;]?\s*\)/g, '');
+  let t = s.replace(/\s+/g, ' ').replace(/^(?:This (?:article|page) is about [^.]*\. (?:Other [^.]*\. |For [^.]*\. )?)/, ''); for (let i = 0; i < 3; i++) t = t.replace(/\s?\((?=[^()]*(?:\/|ˈ|ː|listen|pronounc|IPA|;|:|Greek|Latin|French|German|Arabic|born))[^()]*\)/gi, '').replace(/\s?\(\s*[,;]?\s*\)/g, '');
   const parts = t.trim().split(/(?<=[.!?]["”’]?)\s+(?=[A-Z“"])/), out = []; for (const p of parts) { if (out.length && /(?:\b(?:St|Dr|Mr|Mrs|Ms|vs|etc|e\.g|i\.e|c|ca|No|approx|Jr|Sr)|\b[A-Z])\.$/.test(out.at(-1))) out[out.length - 1] += ` ${p}`; else out.push(p); }
   let r = ''; for (const p of out.slice(0, 3)) { if (r && (r.length + p.length > 360 || !/[.!?]["”’]?$/.test(p))) break; r = r ? `${r} ${p}` : p; } return r.replace(/\s+([,.;:])/g, '$1').replace(/\|/g, '/').trim();
 }
@@ -30,7 +30,7 @@ export function reason(p, now = Date.now()) {
 }
 export function names(p) {
   const title = p.title.replace(/\s*\(.*?\)$/, ''), out = [title], seen = new Set([key(title), key(title).replace(/s$/, ''), `${key(title)}s`]);
-  for (const r of p.redirects || []) { const n = r.title, k = key(n), w = k.split(' '); if (n.length < 5 || n.length > 32 || w.length > 3 || !/^[A-Za-z][A-Za-z' -]+$/.test(n) || seen.has(k) || seen.has(k.replace(/s$/, '')) || has(n) || w.every((x) => COMMON.has(x))) continue; seen.add(k); seen.add(`${k}s`); out.push(n); if (out.length > 4) break; } return out;
+  for (const r of p.redirects || []) { const n = r.title, k = key(n), w = k.split(' '); if (n.length < 5 || n.length > 32 || w.length > 3 || !/^[A-Za-z][A-Za-z' -]+$/.test(n) || seen.has(k) || seen.has(k.replace(/s$/, '')) || has(n) || /[a-z][A-Z]/.test(n) || w.every((x) => COMMON.has(x))) continue; seen.add(k); seen.add(`${k}s`); out.push(n); if (out.length > 4) break; } return out;
 }
 
 // ---- Polite requests: one at a time, with a name, and with a pause
@@ -47,19 +47,19 @@ async function pages(site, titles) {
 async function collect() {
   const S = json('web/state.json'), P = json('web/pending.json'), waiting = P.filter((x) => x.ok === null).length; if (waiting > 150) { console.log(`${waiting} suggestions are still waiting to be checked, so nothing new was collected.`); return; }
   const m = fs.readFileSync(at('model.bin')), meta = json('model.json'), net = new Net(m.buffer.slice(m.byteOffset, m.byteOffset + m.length), meta), ids = [...meta.topics, 'none'], guess = (t) => { const r = net.read(t).topic; return ids.map((id, i) => ({ id, p: r[i] })).sort((a, b) => b.p - a.p); };
-  const blocked = new Set(lines('web/blocked.txt').map((l) => key(cells(l)[0]))), taken = new Set([...lines('../content/web.txt'), ...lines('web/approved.txt')].map((l) => key(cells(l)[3])).concat(P.map((x) => key(x.title)))), skip = (t) => { const k = key(t); return !k || blocked.has(k) || taken.has(k) || S.done[k] || has(t) || BAD.test(t) || /^(?:List of|\d)|[:#/]/.test(t); };
+  const blocked = new Set(lines('web/blocked.txt').map((l) => key(cells(l)[0]))), taken = new Set([...lines('../content/web.txt'), ...lines('web/approved.txt')].map((l) => key(cells(l)[3])).concat(P.map((x) => key(x.title)))), skip = (t) => { const k = key(t); return !k || blocked.has(k) || taken.has(k) || S.done[k] || has(t) || BAD.test(t) || /^(?:List of|\d)|[:#/]|\(identifier\)/.test(t); };
   const [main] = SITES, want = [];
   // Questions nobody could answer
   for (const q of lines('unanswered.txt').filter((q) => !S.asked.includes(key(q))).slice(0, 10)) { S.asked.push(key(q)); used++; const j = await api(main.site, { action: 'query', list: 'search', srsearch: q.slice(0, 200), srlimit: '3', srnamespace: '0' }), w = new Set(terms(q)); const hit = (j.query?.search || []).find((s) => terms(s.title).some((x) => w.has(x)) && !skip(s.title)); if (hit) want.push({ title: hit.title, topic: null, q }); }
   // Ideas that the pages about our own words lead to
   const seeds = lines('../content/glossary.txt').map(cells).sort((a, b) => (a[1].length * 7919 + a[1].charCodeAt(0) * 31) % 997 - (b[1].length * 7919 + b[1].charCodeAt(0) * 31) % 997);
-  for (let i = 0; i < 20 && seeds.length; i++) { const [topic, n] = seeds[S.seeds++ % seeds.length]; used++; const j = await api(main.site, { action: 'parse', page: n.split(' / ')[0], prop: 'links', section: '0', redirects: '1' }); for (const l of j.parse?.links || []) if (l.ns === 0 && l.exists !== false && !skip(l.title) && !S.queue.some((x) => key(x.title) === key(l.title))) S.queue.push({ title: l.title, topic, from: n.split(' / ')[0] }); }
+  for (let i = 0; i < 20 && seeds.length; i++) { const [topic, n] = seeds[S.seeds++ % seeds.length]; used++; const j = await api(main.site, { action: 'parse', page: n.split(' / ')[0], prop: 'links|properties', section: '0', redirects: '1' }); const pr = j.parse?.properties; if (pr && (Array.isArray(pr) ? pr.some((x) => x.name === 'disambiguation') : 'disambiguation' in pr)) continue; for (const l of j.parse?.links || []) if (l.ns === 0 && l.exists !== false && !skip(l.title) && !S.queue.some((x) => key(x.title) === key(l.title))) S.queue.push({ title: l.title, topic, from: n.split(' / ')[0] }); }
   S.queue = S.queue.filter((x) => !skip(x.title)); const by = {}; for (const x of S.queue) (by[x.topic] ||= []).push(x); const room = Math.max(0, PAGES - used - want.length); const turn = Object.values(by); for (let i = 0; want.length < room && turn.some((t) => t[i]); i++) for (const t of turn) if (t[i] && want.length < room) want.push(t[i]);
   const why = {}, got = []; for (let i = 0; i < want.length; i += 20) {
     const part = want.slice(i, i + 20); for (const p of await pages(main.site, part.map((x) => x.title))) {
       const w = part.find((x) => key(x.title) === key(p.asked)) || part.find((x) => key(x.title) === key(p.title)); if (!w) continue; let r = reason(p); const text = r ? '' : tidy(p.extract); let topic = null;
       if (!r && (skip(p.title) || got.some((x) => x.title === p.title))) r = 'already known';
-      if (!r) { const g = guess(`${p.title}. ${text}`); const mine = g.find((x) => x.id === w.topic); topic = mine && (g[0] === mine || mine.p > 0.25) ? w.topic : g[0].id !== 'none' && g[0].p > 0.6 ? g[0].id : w.q ? 'general' : null; if (!topic) r = 'not close to a lesson'; }
+      if (!r) { const g = guess(`${p.title}. ${text}`); const mine = g.find((x) => x.id === w.topic); topic = mine && (g.indexOf(mine) < 4 || mine.p > 0.06) ? w.topic : g[0].id !== 'none' && g[0].p > 0.6 ? g[0].id : w.q ? 'general' : null; if (!topic) r = 'not close to a lesson'; }
       if (r !== 'recent') { S.done[key(w.title)] = r || 'suggested'; S.queue = S.queue.filter((x) => x !== w); } if (r) { why[r.split(':')[0]] = (why[r.split(':')[0]] || 0) + 1; continue; }
       got.push({ ok: null, topic, lesson: BY_ID[topic]?.title || 'General', title: p.title, names: names(p), text, site: main.site, version: p.revisions[0].revid, edited: p.revisions[0].timestamp.slice(0, 10), ...(w.q ? { question: w.q } : { from: w.from }) });
     }

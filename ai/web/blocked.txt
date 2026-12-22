@@ -1,1 +1,4 @@
 // Pages the AI must never use: title | reason
+Reduction (chemistry) | the lesson explains it better
+Transition state | the page mixes up the peak energy and the activation energy
+Nucleus (brain) | about the brain, not about cells
