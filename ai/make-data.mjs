@@ -47,7 +47,7 @@ Object.values(terms).forEach((o) => add(o.n, o.t, o.p, 2)); for (const t of TOPI
 for (const l of `${txt('asking.txt').trim()}\n${txt('more-words.txt').trim()}`.split('\n')) { const [id, w] = l.split('|').map((s) => s.trim()); if (!(id in T)) throw new Error(id); w.split(',').forEach((x) => add(x, T[id], terms[x.trim().toLowerCase()]?.p || [], 3)); }
 const daily = []; for (const l of txt('everyday.txt').trim().split('\n')) { const [id, ...q] = l.split('|').map((s) => s.trim()); if (!(id in T)) throw new Error(id); q.forEach((x) => daily.push([x, T[id]])); }
 const kindOf = (s) => (/^(?:why|what causes|what makes|how come)\b/i.test(s) ? 'why' : /^how\b(?! (?:many|much|long|far|fast|big|old|tall|high|steep|close|likely|strong|bright|spread))/i.test(s) ? 'how' : /^what (?:is|are|does \S+ mean)\b(?! the)/i.test(s) && s.split(' ').length < 6 ? 'define' : 'question');
-const off = txt('off-topic.txt').split('\n'), nouns = off[0].split(',').map((s) => s.trim()), lines = off.slice(2).join('|').split('|').map((s) => s.trim()).filter(Boolean);
+const off = txt('off-topic.txt').split('\n'), nouns = off[0].split(',').map((s) => s.trim()), lines = `${off.slice(2).join('|')}|${txt('../content/general.txt').split('\n').map((l) => l.split('|')[0].replace(/\?\s*$/, '')).join('|')}`.split('|').map((s) => s.trim()).filter(Boolean);
 const bag = things.flatMap((x) => Array(x.k).fill(x)), byT = {}; things.forEach((x) => (byT[x.t[0]] ||= []).push(x));
 
 const out = [], put = (s, t, i, p = []) => out.push([s, [].concat(t), I[i], p]); const N = Number(process.argv[2] || 230000), Qk = Object.keys(Q), Ck = Object.keys(CJK), Ak = Object.keys(ALONE), sub = Object.keys(T).reduce((m, id) => ((m[id[0]] ||= []).push(T[id]), m), {});

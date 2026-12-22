@@ -49,3 +49,7 @@ Put maths between `$` signs in LaTeX. Write a dollar sign as `\$`. Start a line 
 | `answers.txt` | topic \| a common question \| its answer |
 
 The AI can use a new line at once. Train it again if students would ask about it in new words.
+
+## General facts
+
+`general.txt` holds short answers that are not part of a lesson: `question | answer`, one on each line.

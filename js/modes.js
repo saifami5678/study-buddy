@@ -27,6 +27,7 @@ export const OPTIONS = {
 export const SWITCHES = {
   notes: { name: 'Use my notes', note: 'Lets the AI answer from notes you have added.', start: true },
   how: { name: 'Show how it decided', note: 'Shows which topics the network considered, and how sure it was.', start: false },
+  type: { name: 'Show replies gradually', note: 'Replies appear a few words at a time. Tap the reply to see it all.', start: true },
   speak: { name: 'Read replies aloud', note: 'Speaks each reply when it is ready.', start: false },
 };
 export const defaults = () => Object.fromEntries([...Object.entries(OPTIONS), ...Object.entries(SWITCHES)].map(([k, o]) => [k, o.start]));

@@ -1,0 +1,64 @@
+How do black holes form? | Most form when a very massive star runs out of fuel and its core collapses under its own gravity. Not even light can escape from inside a black hole.
+What is a black hole? | It is a region of space where gravity is so strong that nothing, not even light, can escape.
+What is the capital of France? | Paris.
+What is the capital of Japan? | Tokyo.
+What is the capital of China? | Beijing.
+What is the capital of Australia? | Canberra, not Sydney.
+How many planets are in the solar system? | Eight: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+What are the names of the planets? | Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune, in order from the Sun.
+Which is the biggest planet? | Jupiter.
+Why is Pluto not a planet? | In 2006 astronomers decided that a planet must have cleared its orbit of other objects. Pluto has not, so it is called a dwarf planet.
+How old is the Earth? | About 4.5 billion years.
+How old is the universe? | About 13.8 billion years.
+What is the Big Bang? | It is the best supported explanation of how the universe began: it was once extremely hot and dense, and it has been expanding ever since.
+How far away is the Moon? | About 384 000 km on average.
+How far away is the Sun? | About 150 million km. Its light takes about 8 minutes to reach us.
+How did the dinosaurs die? | The leading explanation is that a huge asteroid hit the Earth about 66 million years ago and changed the climate. Birds are descended from dinosaurs that survived.
+How many continents are there? | Seven is the usual count: Asia, Africa, North America, South America, Antarctica, Europe and Australia (Oceania).
+What is the biggest ocean? | The Pacific Ocean.
+What is the longest river in the world? | The Nile is usually named, at about 6650 km. Some measurements put the Amazon close to it or ahead.
+What is the highest mountain in the world? | Mount Everest, about 8849 m above sea level.
+What is the largest country in the world? | Russia, by area.
+What is the smallest country in the world? | Vatican City.
+What is the largest animal? | The blue whale.
+What is the fastest animal? | The peregrine falcon in a dive, at over 300 km/h. On land it is the cheetah, at about 100 km/h.
+How do aeroplanes fly? | The wings push air downwards as the plane moves forward, and the air pushes the wings up. When this lift is at least equal to the weight, the plane can climb or stay up.
+How do rainbows form? | Sunlight enters raindrops, bends, reflects inside and bends again as it leaves. Each colour bends by a slightly different amount, so they spread out.
+How does the internet work? | Computers all over the world are joined by cables and radio links. Data is split into small packets, which are sent from router to router and put together again at the other end.
+How does Wi-Fi work? | A router turns data into radio waves, and your device turns the radio waves back into data.
+How do computers work? | They store everything as 0s and 1s. A processor follows simple instructions billions of times a second to change those numbers.
+What is artificial intelligence? | It is making computers do things that seem to need intelligence, such as recognising pictures or understanding language. Many AIs learn patterns from examples.
+What is machine learning? | It is a way to make a program improve by learning from examples instead of being given every rule.
+What is a neural network? | It is a program made of many simple connected units. Training changes the strength of the connections until it gives good answers. I use a small one to understand your questions.
+What is a variable in programming? | It is a named place to store a value, such as score = 10. The program can read or change it later.
+What is an algorithm? | It is a clear list of steps for solving a problem, like a recipe.
+How do vaccines work? | They show your immune system a harmless form or part of a germ. Your body learns to recognise it, so it can respond faster if the real germ arrives.
+What is the difference between a virus and a bacterium? | Bacteria are living cells, and many are harmless or useful. Viruses are much smaller and can multiply only inside living cells. Antibiotics do not work on viruses.
+Why do we dream? | Scientists are not sure. Dreams happen mostly in a stage called REM sleep, and they may help the brain with memory and feelings.
+Why do cats purr? | They often purr when they are relaxed, but also when they are hurt or want something. The sound comes from fast movements of muscles in the voice box.
+Why do dogs bark? | To communicate. A bark can be a warning, a greeting, a call for attention or a sign of excitement.
+Who invented the telephone? | Alexander Graham Bell got the first patent in 1876. Others, including Elisha Gray and Antonio Meucci, were working on similar ideas.
+Who invented the light bulb? | Several people built early versions. Thomas Edison's team and Joseph Swan made practical ones around 1879.
+Who invented the World Wide Web? | Tim Berners-Lee, in 1989, while he was working at CERN.
+Who discovered gravity? | People always knew that things fall. Isaac Newton described gravity with a mathematical law in 1687, and Albert Einstein explained it in a new way in 1915.
+Who was Albert Einstein? | A physicist born in Germany in 1879. He is best known for the theory of relativity and E = mc².
+Who was Isaac Newton? | An English mathematician and physicist (1642 to 1727). He set out the laws of motion and gravity and helped to create calculus.
+Who was Marie Curie? | A physicist and chemist who studied radioactivity. She was the first person to win Nobel Prizes in two different sciences.
+What does E = mc² mean? | Energy equals mass times the speed of light squared. It says that a small amount of mass is equal to a huge amount of energy.
+What is pi? | The distance round any circle divided by the distance across it, about 3.14159. Its decimals never end and never repeat in a pattern.
+Is zero an even number? | Yes. It can be divided by 2 with nothing left over.
+Why can't you divide by zero? | Division asks what number times 0 gives the first number. For 6 ÷ 0 no number works, so it has no answer.
+Is one a prime number? | No. A prime number has exactly two factors, and 1 has only one.
+Who built the pyramids? | The ancient Egyptians. Most evidence points to organised teams of paid workers, not slaves.
+What was the Roman Empire? | A state centred on Rome that ruled much of Europe, North Africa and the Middle East. Its western half fell in 476, and its eastern half lasted until 1453.
+What was the French Revolution? | From 1789 the French overthrew their king and the privileges of the nobles. It spread ideas of equality and rights, and it also led to great violence and the rise of Napoleon.
+Who wrote Romeo and Juliet? | William Shakespeare, in the 1590s.
+Who was William Shakespeare? | An English playwright and poet (1564 to 1616). His plays include Hamlet, Macbeth and Romeo and Juliet.
+How many bones are in the human body? | An adult usually has 206. Babies are born with more, and some join together as they grow.
+How long is a light year? | It is a distance: how far light travels in one year, about 9.5 million million km.
+What is the speed of light? | About 300 000 km every second in empty space.
+What is the speed of sound? | About 340 m/s in air at normal temperatures. It is faster in water and faster still in steel.
+How do I memorise things faster? | Test yourself instead of reading again, space your practice over several days, and link new facts to a picture or a story.
+How do I concentrate better? | Put your phone in another room, choose one small task, work for 25 minutes, then rest for 5. Sleep helps more than most people expect.
+How do I stop procrastinating? | Make the first step tiny, such as opening the book and doing one question. Starting is usually the hardest part.
+How many hours of sleep do I need? | Health organisations advise about 8 to 10 hours for teenagers, 9 to 12 for ages 6 to 12, and at least 7 for adults.

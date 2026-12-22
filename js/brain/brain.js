@@ -1,7 +1,7 @@
 // The Study Buddy AI. Its network works out what is being asked. The answer is then built from checked lessons,
 // exact working, or the learner's own notes, so it does not make facts up.
 import { Net, dot } from './net.js';
-import { library } from './library.js';
+import { library, rows } from './library.js';
 import { solve, nice } from './skills.js';
 import * as A from './algebra.js';
 import * as W from './words.js';
@@ -16,17 +16,17 @@ const ASKING = new Set(W.terms('give example show another explain more please te
 const content = (s) => W.terms(s).filter((w) => !ASKING.has(w));
 
 export class Brain {
-  constructor(buffer, meta, glossary, simple, answers) {
+  constructor(buffer, meta, glossary, simple, answers, general = '') {
     this.net = new Net(buffer, meta); this.meta = meta; this.lib = library(TOPICS, glossary, simple, answers); this.names = [...meta.topics, 'none'];
     const df = {}; for (const p of this.lib) { p.z = this.net.read(p.text).z; p.w = new Set(W.terms(p.text)); p.w.forEach((w) => (df[w] = (df[w] || 0) + 1)); } this.idf = (w) => Math.log(1 + this.lib.length / (df[w] || 0.4)) ** 1.3; this.known = (w) => !!df[w];
     this.dict = []; for (const p of this.lib) if (p.kind === 'def') p.names.forEach((n) => this.dict.push({ n: n.toLowerCase(), p, re: new RegExp(`(?<![a-z])${n.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[’']/g, "['’]?").replace(/ /g, '[ -]')}(?:s|es)?(?![a-z])`) })); this.dict.sort((a, b) => b.n.length - a.n.length);
-    this.ctx = {}; this.memo = new Map();
+    this.ctx = {}; this.memo = new Map(); this.general = rows(general).map(([q, ...a]) => ({ q, a: a.join('|') }));
   }
   vec(text) { if (!this.memo.has(text)) this.memo.set(text, this.net.read(text).z); return this.memo.get(text); }
   reset(ctx = {}) { this.ctx = ctx || {}; }
 
   // ---- Understanding
-  read(text, me) {
+  read(text, me) { text = text.replace(/\b(?:world war|ww)\s*(?:2|ii|two)\b/gi, 'second world war').replace(/\b(?:world war|ww)\s*(?:1|i|one)\b/gi, 'first world war');
     const r = this.net.read(text), mine = me.tracks, T = this.names.map((id, i) => ({ id, p: r.topic[i] * (id === 'none' ? 1 : !mine.length || fits(BY_ID[id].tracks, mine) ? 1 : 0.3) })); let taught = null;
     for (const t of me.taught || []) { const c = dot(this.vec(t.text), r.z); if (c > 0.86 && (!taught || c > taught.c)) taught = { c, topic: t.topic }; } if (taught) T.forEach((t) => (t.p = t.id === taught.topic ? 5 : t.p * 0.2));
     const found = this.termsIn(text, me); for (const f of found) { const t = T.find((x) => x.id === f.topic); t.p += 0.45; } const sum = T.reduce((s, t) => s + t.p, 0) || 1; T.forEach((t) => (t.p /= sum)); T.sort((a, b) => b.p - a.p);
@@ -43,7 +43,7 @@ export class Brain {
 
   // ---- Voice
   say(style, kind) {
-    const S = { friendly: { open: ['', '', 'Good question. ', ''], right: ['That is right!', 'Yes, well done!', 'Correct, nice work.'], wrong: ['Not quite, but good try.', 'Close, but not this time.'], end: [''] }, coach: { open: ['Let\'s go. ', 'You can do this. ', ''], right: ['Yes! Keep that going.', 'Correct. Next level.'], wrong: ['Not yet. Shake it off and look again.', 'Not this time. Learn it and go again.'], end: ['Now try one yourself. Say **quiz me**.'] }, strict: { open: [''], right: ['Correct.'], wrong: ['Incorrect.'], end: [''] }, calm: { open: ['Take your time with this. ', 'Let\'s go step by step. ', ''], right: ['Yes, that is right.', 'That is correct. Well done.'], wrong: ['Not quite. That is fine, mistakes help you learn.', 'Not this time, and that is okay.'], end: [''] } }; return pick((S[style] || S.friendly)[kind]);
+    const S = { friendly: { open: [''], right: ['That is right!', 'Yes, well done!', 'Correct, nice work.'], wrong: ['Not quite, but good try.', 'Close, but not this time.'], end: [''] }, coach: { open: ['Let\'s go. ', 'You can do this. ', ''], right: ['Yes! Keep that going.', 'Correct. Next level.'], wrong: ['Not yet. Shake it off and look again.', 'Not this time. Learn it and go again.'], end: ['Now try one yourself. Say **quiz me**.'] }, strict: { open: [''], right: ['Correct.'], wrong: ['Incorrect.'], end: [''] }, calm: { open: ['Take your time with this. ', 'Let\'s go step by step. ', ''], right: ['Yes, that is right.', 'That is correct. Well done.'], wrong: ['Not quite. That is fine, mistakes help you learn.', 'Not this time, and that is okay.'], end: [''] } }; return pick((S[style] || S.friendly)[kind]);
   }
 
   // ---- The conversation
@@ -53,7 +53,7 @@ export class Brain {
     if (c.pending && mode !== 'essay') { const a = this.answerPending(text, me, r); if (a) return out(a); }
     const own = content(text), alone = !!c.topic && !r.found.length && own.length < (text.length < 45 ? 1 : 0) + (r.topic.id === 'none' ? 1 : 0), hits = this.find(text, r.z, me, (p) => p.kind !== 'simple'); this.vote(r, hits, alone);
     const topic = r.topic.id !== 'none' ? r.topic.id : null, proof = topic ? hits.find((h) => h.p.topic === topic) : null, strong = topic && (r.taught || r.found.some((f) => f.topic === topic) || (r.topic.p > 0.55 && (proof?.s > 0.4 || own.length < 3)));
-    const T = alone ? c.topic : topic, best = hits[0], F = { hint: 'hint', socratic: 'socratic', teach: 'teach', check: 'check', essay: 'essay', summary: 'summary', quiz: 'quiz', cards: 'cards', map: 'map', simple: 'simple', steps: 'steps', compare: 'compare', words: 'translate', coach: 'study', example: 'example' }[mode];
+    const T = alone ? c.topic : topic || r.found[0]?.topic || null, best = hits[0], F = { hint: 'hint', socratic: 'socratic', teach: 'teach', check: 'check', essay: 'essay', summary: 'summary', quiz: 'quiz', cards: 'cards', map: 'map', simple: 'simple', steps: 'steps', compare: 'compare', words: 'translate', coach: 'study', example: 'example' }[mode];
     const chat = ['greet', 'thanks', 'bye', 'about', 'study', 'feeling'].includes(r.intent.id) && r.intent.p > 0.55 && !r.found.length && !(topic && r.topic.p > 0.6); if (chat && !(F && (text.length > 60 || ['about', 'study'].includes(r.intent.id)))) return out(this.chat(r.intent.id, me, text));
     if (F === 'essay') return out(this.essay(text)); if (F === 'check') return out(this.check(text, me, r)); if (F === 'teach') return out(this.teach(text, T, me)); if (F === 'study') return out(this.chat('study', me));
     if (['summary', 'quiz', 'cards', 'map'].includes(F) && text.length > 260) return out(this.fromSource(text, { ...me, source: { title: 'Your text', text } }, F));
@@ -63,7 +63,7 @@ export class Brain {
     const facts = this.recall(text, r.z, me); if (facts) return out(facts);
     // Notes the learner added can answer things the lessons do not cover
     const note = me.notes?.length ? this.inNotes(text, me) : null;
-    const lost = !alone && !r.taught && !r.found.length && (!T || (r.topics.find((t) => t.id === 'none').p > 0.35 && (best?.s || 0) < 0.6) || ((proof?.s || 0) < 0.45 && own.length > 1 && r.topic.p < 0.33)); if (lost) return out(note || this.unknown(text, r, me));
+    const lost = !alone && !r.taught && !r.found.length && (!T || (r.topics.find((t) => t.id === 'none').p > 0.35 && (best?.s || 0) < 0.6) || ((proof?.s || 0) < 0.45 && own.length > 1 && r.topic.p < 0.33)); if (lost || !BY_ID[T]) return out(note || this.unknown(text, r, me));
     if (note && note.score > 0.62 && !r.found.length && r.topic.p < 0.75) return out(note);
     const a = this.compose(k, T, text, r, me, alone); const sure = strong || alone; if (!sure) a.guess = true, a.text = `I am not certain, but this looks like **${BY_ID[T].title}**.\n\n${a.text}`; if (!sure || (r.topic.p < 0.5 && !r.taught && !alone && !r.found.length)) a.alts = r.topics.filter((t) => t.id !== 'none' && t.id !== T).slice(0, 3).map((t) => t.id);
     if (note && !a.made) { a.text += `\n\n**From your notes, ${note.title}:** ${note.quote}`; a.notes = [note.title]; } a.topic = T; return out(a);
@@ -79,7 +79,7 @@ export class Brain {
     if (k === 'define' && !r.found.length) k = 'explain'; if (k === 'other') k = 'question';
     switch (k) {
       case 'define': { const d = r.found.slice(0, 2), one = notes().find((x) => d.some((p) => p.names.some((n) => x.p.show.toLowerCase().includes(n.toLowerCase()))) && !d.some((p) => p.names.some((n) => new RegExp(`\\*\\*${n}s?:?\\*\\*`, 'i').test(x.p.show)))); c.term = d[0]; const s = d.map((p) => `**${cap(p.names[0])}** is ${/^(?:when|what|how|the pattern)/.test(p.show) ? p.show : p.show}`.replace(/ is (plants|electrons|atoms|people|words|events|numbers|molecules|shapes|vibrations|two or more|several|small nuclei|the parts|tiny|conditions|letters)\b/, ' are $1')).map(stop); if (me.length !== 'short' && one) { s.push(stop(one.p.show)); seen(one.p); } if (me.length === 'long') s.push(`**In plain words:** ${simple.show}`); return { text: tail(open + s.join('\n\n')) }; }
-      case 'compare': return this.compare(text, T, r, me, tail);
+      case 'compare': { const c = this.compare(text, T, r, me, tail); if (!c.short || me.mode === 'compare' || !T || !BY_ID[T]) return c; const w = this.find(text, r.z, me, (p) => p.kind === 'why' && p.topic === T)[0]; return w && w.s > 0.42 ? { text: tail(w.p.show), soft: w.s < 0.52 } : this.compose('question', T, text, r, me, alone); }
       case 'example': { const g = GENERATORS[T] && (c.shown === T || /another|more|new|different/i.test(text)); if (g) { const q = make(T); c.sol = { topic: T, num: q.num, steps: [q.why] }; return { text: `**Question:** ${q.text}\n\n**Working:** ${q.why}\n\n**Answer:** ${q.num}${q.unit ? ` ${q.unit}` : ''}` }; } c.shown = T; return { text: tail(`${open}Here is a worked example from **${t.title}**.\n\n**Question:** ${t.example.q.join(' ')}\n\n${numbered(t.example.steps)}`) }; }
       case 'mistakes': return { text: tail(`Watch out for these in **${t.title}**:\n\n${bullets(t.watch.filter(ok).map((x) => x.text))}${me.length === 'long' ? `\n\n**Remember:**\n\n${bullets(allNotes.slice(0, 3))}` : ''}`) };
       case 'formula': { const f = allNotes.filter((x) => /[=∝]|\\propto|→|\\to/.test(x)); return f.length ? { text: tail(`The formulas and rules for **${t.title}**:\n\n${bullets(f)}`) } : { text: tail(`**${t.title}** has no formula to learn. These are its main rules:\n\n${bullets(allNotes.slice(0, 4))}`) }; }
@@ -103,7 +103,7 @@ export class Brain {
   compare(text, T, r, me, tail) {
     let D = r.found.slice(0, 2); if (D.length === 1 && this.ctx.term && this.ctx.term !== D[0] && /\b(?:it|this|that|one)\b/i.test(text)) D.unshift(this.ctx.term); if (D.length < 2) { const parts = text.replace(/^.*?\b(?:between|compare|distinguish|confuse|mix up)\b/i, '').split(/\b(?:and|vs\.?|versus|v|or|with|from|than)\b|[,，]|和|と/i).map((s) => s.trim()).filter((s) => s.length > 2).slice(0, 2); const g = parts.map((p) => this.find(p, this.net.read(p).z, me, (x) => x.kind === 'def')[0]).filter((x) => x && x.s > 0.55).map((x) => x.p); D = [...new Set([...D, ...g])].slice(0, 2); }
     const place = (d) => Math.max(...d.names.map((n) => { const i = text.toLowerCase().indexOf(n.toLowerCase().split(' ')[0]); return i < 0 ? -1 : i; })); if (D.length === 2) D.sort((a, b) => place(a) - place(b));
-    if (D.length === 2) this.ctx.term = D[1]; if (D.length < 2) return { text: D.length ? `I know **${D[0].names[0]}**: ${stop(D[0].show)}\n\nName the second thing you want to compare it with.` : 'Name two things to compare, such as **mitosis and meiosis**.' };
+    if (D.length === 2) this.ctx.term = D[1]; if (D.length < 2) return { short: true, text: D.length ? `I know **${D[0].names[0]}**: ${stop(D[0].show)}\n\nName the second thing you want to compare it with.` : 'Name two things to compare, such as **mitosis and meiosis**.' };
     const both = D.map((d) => this.find(d.names[0], this.net.read(d.names[0]).z, me, (p) => p.kind !== 'simple' && p.kind !== 'example' && p.kind !== 'def' && p.kind !== 'quiz' && p.kind !== 'why' && d.names.some((n) => (p.front || p.show).toLowerCase().includes(n.toLowerCase())))), shared = both[0].filter((x) => D[1].names.some((n) => x.p.text.toLowerCase().includes(n.toLowerCase()))).slice(0, me.length === 'short' ? 1 : 3), own = both.map((b) => b.filter((x) => !shared.includes(x)).slice(0, me.length === 'long' ? 3 : 1)), f = (p) => (p.kind === 'card' ? `${p.front} **${p.show}**` : p.show); const dt = [...new Set(D.map((d) => d.topic))];
     return { text: tail(`${D.map((d, i) => `**${cap(d.names[0])}:** ${stop(d.show)}${own[i].length && me.length !== 'short' ? `\n${bullets(own[i].map((x) => f(x.p)))}` : ''}`).join('\n\n')}${shared.length ? `\n\n**Side by side**\n\n${bullets(shared.map((x) => f(x.p)))}` : ''}`), topic: dt.includes(T) ? T : dt[0], used: dt };
   }
@@ -172,7 +172,11 @@ export class Brain {
     const q = [...new Set(W.terms(text))].filter((w) => !/^(?:explain|tell|give|note|teach|say|mean|happen|work|find|show|help)$/.test(w)); if (!q.length) return null; const z = this.net.read(text).z, all = q.reduce((s, w) => s + this.idf(w), 0); let best = [];
     for (const n of me.notes) { const S = W.sentences(n.text); S.forEach((s, i) => { const w = new Set(W.terms(`${s} ${n.title}`)); const c = q.filter((x) => w.has(x)).reduce((t, x) => t + this.idf(x), 0) / all; if (c > 0.34) best.push({ n, i, S, c, s: 0.75 * c + 0.25 * dot(this.net.read(s).z, z) }); }); } best.sort((a, b) => b.s - a.s); const b = best[0]; if (!b || b.s < 0.42 || (q.length > 1 && b.c < 0.45)) return null; const extra = b.S[b.i + 1] && b.S[b.i].length < 160 ? ` ${b.S[b.i + 1]}` : ''; const quote = `${b.S[b.i]}${extra}`; return { text: `From your notes, **${b.n.title}**:\n\n${quote}`, quote, title: b.n.title, notes: [b.n.title], score: b.s };
   }
-  recall(text, z, me) { let best = null; const q = [...new Set(W.terms(text))]; for (const f of me.facts || []) { const k = new Set(W.terms(f.q)), hit = q.filter((w) => k.has(w)).length, s = 0.5 * dot(this.vec(f.q), z) + 0.5 * (hit / Math.max(1, Math.max(k.size, q.length))); if (!best || s > best.s) best = { f, s }; } return best && best.s > 0.72 ? { text: `${best.f.a}\n\nYou taught me this.`, taught: true } : null; }
+  recall(text, z, me) {
+    const q = [...new Set(W.terms(text))]; if (!q.length) return null; let best = null;
+    for (const [list, mine] of [[me.facts || [], true], [this.general, false]]) for (const f of list) { const k = new Set(W.terms(f.q)), hit = q.filter((w) => k.has(w)).length; if (!hit) continue; const s = 0.4 * dot(this.vec(f.q), z) + 0.6 * (hit / Math.max(k.size, q.length)) + (mine ? 0.04 : 0); if (!best || s > best.s) best = { f, s, mine }; }
+    return best && best.s > 0.74 ? { text: best.mine ? `${best.f.a}\n\nYou taught me this.` : best.f.a, taught: true } : null;
+  }
 
   // ---- Small talk and limits
   chat(k, me, text = '') {
@@ -189,5 +193,5 @@ export class Brain {
 }
 let ready = null;
 export function wake() {
-  return (ready ||= Promise.all(['ai/model.json', 'ai/model.bin', 'content/glossary.txt', 'content/simple.txt', 'content/answers.txt'].map(async (u, i) => { const r = await fetch(u); if (!r.ok) throw new Error(`${u}: ${r.status}`); return i === 0 ? r.json() : i === 1 ? r.arrayBuffer() : r.text(); })).then(([meta, buf, g, s, a]) => new Brain(buf, meta, g, s, a)).catch((e) => { ready = null; throw e; }));
+  return (ready ||= Promise.all(['ai/model.json', 'ai/model.bin', 'content/glossary.txt', 'content/simple.txt', 'content/answers.txt', 'content/general.txt'].map(async (u, i) => { const r = await fetch(u); if (!r.ok) throw new Error(`${u}: ${r.status}`); return i === 0 ? r.json() : i === 1 ? r.arrayBuffer() : r.text(); })).then(([meta, buf, g, s, a, x]) => new Brain(buf, meta, g, s, a, x)).catch((e) => { ready = null; throw e; }));
 }

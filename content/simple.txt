@@ -68,3 +68,16 @@ h-weather | Weather is your mood today. Climate is your personality. Greenhouse 
 h-river | Moving water is a worker that picks up, carries and drops. Fast water picks up and carves the land. Slow water drops its load and builds new land.
 h-pop | A population is like a bath. Births and people arriving are the taps. Deaths and people leaving are the drain. Compare the two and you know whether the level goes up or down.
 h-econ | You cannot have everything, so you choose. If many people want something and there is little of it, the price goes up. If there is plenty and few want it, the price goes down.
+m-whole | Doing a sum is like getting dressed. Order matters: socks go on before shoes, and brackets come before multiplying, which comes before adding.
+m-decP | A decimal is like money. In $3.45 you have 3 whole dollars, 4 ten-cent coins and 5 one-cent coins. Each place is worth ten times less than the one before.
+m-angP | An angle is a turn. Turning right round is 360°, and turning to face the other way is 180°. Tear the corners off any paper triangle, put them together, and they always make a straight line.
+m-graphP | A graph is a picture of numbers. A pattern is a rule in disguise. Find what gets added each time, and you can jump straight to figure 100 without drawing it.
+s-lightP | Light is like a ball thrown in a straight line. If something stands in the way, the ball cannot reach the wall behind, and that empty patch is the shadow.
+s-heatP | Heat always runs downhill from hot to cold. Metal is a fast slide and wood is a slow one. A blanket does not make heat, it just blocks the slide.
+s-lifeP | A life cycle is a circle: egg or seed, young, adult, then new eggs or seeds. Living things keep making more of their own kind, so the kind does not die out.
+e-punct | Punctuation marks are traffic signs for readers. A comma says slow down, a full stop says stop, and speech marks show whose voice you are hearing.
+e-prep | "A" points at any one, and "the" points at the one we both know. Prepositions are tiny signposts that show where or when: at a point, on a line or surface, in a box.
+e-cond | Conditionals are "what if" machines. Step back one tense to show that you are only imagining: "if I had" for now, "if I had had" for the past.
+e-situ | Writing a letter is like choosing clothes. You would not wear pyjamas to meet the principal, so match your words to the reader.
+e-oral | Speaking well is like playing catch. Catch the question, then throw back an answer with a reason and a story, so the other person has something to catch.
+e-argu | An argument is a bridge from evidence to a claim. Your job is to be the inspector. Find the weak plank and explain why it would break.

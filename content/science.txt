@@ -1118,3 +1118,138 @@ nitrogen cycle | 氮循环 | 窒素循環
 - too much oxygen from algae
 - the water getting colder
 ! Bacteria decaying the dead plants use up the oxygen.
+
+# s-lightP | Primary science | Light and shadows | 光与影子 | 光と影 | p s
+## notes
+- We see an object when light from it, or light **reflected** by it, enters our eyes.
+- Light travels in **straight lines**.
+- **Transparent** materials let most light through, **translucent** ones let some through, and **opaque** ones let none through.
+- A **shadow** forms when an object blocks light.
+- Moving the object **closer to the light source** makes its shadow **bigger**.
+- The Moon is **not** a light source. It reflects light from the Sun.
+## example
+A toy stands between a torch and a wall. How can you make its shadow bigger without moving the torch or the wall?
+1. The shadow is the space where light is blocked.
+2. Closer to the torch, the toy blocks more of the spreading light.
+3. So **move the toy closer to the torch**.
+## watch
+- Saying that our eyes give out light. Light must **enter** the eye.
+- Saying a shadow is a reflection. It is a place where light is **missing**.
+## cards
+A material that lets no light through :: Opaque
+Why can we see the Moon? :: It reflects light from the Sun
+Object closer to the torch: the shadow is :: Bigger
+## terms
+shadow | 影子 | 影
+reflection | 反射 | 反射
+## quiz
+? Which is a source of light?
+= A burning candle
+- The Moon
+- A mirror
+- A shiny coin
+! The others only reflect light.
+? A shadow forms because light
+= travels in straight lines and is blocked
+- bends round objects
+- is made by the object
+- moves slowly
+! If light could bend round the object, there would be no clear shadow.
+? Frosted glass lets some light through but you cannot see clearly through it. It is
+= translucent
+- transparent
+- opaque
+- a light source
+! Translucent materials let only some light pass clearly.
+
+# s-heatP | Primary science | Heat and temperature | 热与温度 | 熱と温度 | p s
+## notes
+- **Heat** is a form of energy. **Temperature** tells you how hot something is, in °C.
+- Heat flows from a **hotter** place to a **colder** place until both are at the same temperature.
+- **Good conductors** of heat, such as metals, pass heat on quickly. **Poor conductors**, such as wood, plastic, wool and air, pass it on slowly.
+- Most things **expand** when they gain heat and **contract** when they lose heat.
+- Trapped **air** keeps things warm or cold because it is a poor conductor.
+## example
+Why does a metal chair feel colder than a wooden chair in the same room?
+1. Both are at the **same temperature**.
+2. Metal is a better conductor of heat than wood.
+3. It takes heat from your body **faster**, so it feels colder.
+## watch
+- Saying that "coldness" moves. Only **heat** moves, from hot to cold.
+- Saying a blanket makes heat. It **slows down heat loss**.
+## cards
+Which way does heat flow? :: From a hotter place to a colder place
+Is wood a good conductor of heat? :: No, it is a poor conductor
+What happens to a metal ball when heated? :: It expands
+## terms
+temperature | 温度 | 温度
+expand / contract | 膨胀 / 收缩 | 膨張 / 収縮
+## quiz
+? Why do cooking pots often have plastic handles?
+= Plastic is a poor conductor of heat
+- Plastic is a good conductor of heat
+- Plastic makes the pot hotter
+- Plastic is lighter than air
+! Heat reaches your hand more slowly.
+? A cold drink is left in a warm room. What happens?
+= The drink gains heat from the room
+- The room gains coldness from the drink
+- The drink loses heat to the room
+- Nothing happens
+! Heat flows from the warmer room to the colder drink.
+? A tight metal lid is hard to open. Why does running hot water over it help?
+= The lid expands when it gains heat
+- The lid contracts when it gains heat
+- The jar melts
+- The water adds glue
+! The metal lid expands more than the glass, so it loosens.
+
+# s-lifeP | Primary science | Life cycles and reproduction | 生命周期与繁殖 | 生き物の一生とふえ方 | p
+## notes
+- All living things **grow, respond, reproduce, need air, food and water, and die**.
+- **Three-stage** cycles, such as the grasshopper and chicken: egg, young, adult. The young **looks like the adult** in the grasshopper.
+- **Four-stage** cycles, such as the butterfly and mosquito: egg, larva, pupa, adult. The young looks **different** from the adult.
+- **Pollination:** pollen moves from an anther to a stigma. **Fertilisation:** the male cell joins the female cell in an ovule.
+- After fertilisation the **ovary becomes the fruit** and the **ovules become seeds**.
+- Seeds are **dispersed** by wind, water, animals or splitting. This stops young plants from **crowding** and competing.
+- Seeds need **water, air (oxygen) and warmth** to germinate. Most do not need light.
+## example
+A fruit has hooks on its outside. How are its seeds dispersed?
+1. Hooks can catch on fur or clothing.
+2. An animal carries the fruit away, and it drops off somewhere else.
+3. The seeds are dispersed **by animals**.
+## watch
+- Mixing up pollination and fertilisation. **Pollination comes first.**
+- Saying seeds need light to germinate. They need **water, air and warmth**.
+## cards
+Four stages of a butterfly :: Egg, larva, pupa, adult
+What does the ovary become? :: The fruit
+What do seeds need to germinate? :: Water, air and warmth
+## terms
+life cycle | 生命周期 | 一生（ライフサイクル）
+pollination | 传粉 | 受粉
+## quiz
+? Which animal has a pupa stage?
+= Mosquito
+- Grasshopper
+- Chicken
+- Cockroach
+! The mosquito has four stages: egg, larva, pupa, adult.
+? What happens just after pollination if a flower goes on to make a fruit?
+= Fertilisation
+- Seed dispersal
+- Germination
+- The petals grow larger
+! The male cell travels to the ovule and joins the female cell.
+? Seeds with wing-like parts are most likely dispersed by
+= wind
+- water
+- animals
+- splitting
+! The wings keep them in the air for longer.
+? Why is it useful for seeds to be scattered far away?
+= Less competition for light, water and mineral salts
+- They grow without water
+- They turn into animals
+- They become heavier
+! Young plants that crowd together compete.

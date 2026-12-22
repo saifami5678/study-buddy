@@ -433,3 +433,285 @@ irony | 反讽 | 皮肉・アイロニー
 - hide the writer's purpose
 - make the text formal
 ! Direct address builds a personal link with the audience.
+
+# e-punct | Grammar | Punctuation | 标点符号 | 句読点 | p s o
+## notes
+- End a sentence with a **full stop**, not a comma. Two full sentences joined by only a comma is a **comma splice**.
+- Use **commas** in lists, after an opening phrase, and around extra information.
+- **Apostrophe:** for missing letters (*don't*) and for belonging (*the girl's bag*, *the girls' bags*).
+- **Speech marks** go round the exact words spoken. The comma or full stop goes **inside** them: "I'm late," she said.
+- **Semicolon:** joins two closely linked full sentences. **Colon:** introduces a list or an explanation.
+## example
+Correct this: its late said Tom lets go home
+1. Mark the exact words spoken: *it's late* and *let's go home*.
+2. Add apostrophes for missing letters.
+3. **"It's late," said Tom. "Let's go home."**
+## watch
+- **Its** means belonging to it. **It's** means it is or it has.
+- Adding an apostrophe to make a plural. Write *apples*, not *apple's*.
+## cards
+"It's" stands for :: It is or it has
+A bag that belongs to two girls :: The girls' bag
+What does a colon introduce? :: A list or an explanation
+## terms
+comma | 逗号 | コンマ
+apostrophe | 撇号 | アポストロフィ
+## quiz
+? Which sentence is correct?
+= The dog wagged its tail.
+- The dog wagged it's tail.
+- The dog wagged its' tail.
+- The dog's wagged its tail.
+! *Its* shows belonging and has no apostrophe.
+? Which is punctuated correctly?
+= "Where are you going?" asked Mei.
+- "Where are you going"? asked Mei.
+- "Where are you going? asked Mei."
+- Where are you going? "asked Mei."
+! The question mark belongs to the spoken words, so it goes inside the speech marks.
+? Choose the correct repair of "It was late, we went home."
+= It was late, so we went home.
+- It was late we went home.
+- It was late, we, went home.
+- It was, late we went home.
+! A joining word after the comma mends the comma splice.
+? The toys that belong to several children are
+= the children's toys
+- the childrens toys
+- the childrens' toys
+- the childs' toys
+! *Children* is already plural, so add 's.
+
+# e-prep | Grammar | Articles and prepositions | 冠词与介词 | 冠詞と前置詞 | p s o g j
+## notes
+- Use **a** before a consonant **sound** and **an** before a vowel **sound**: *a university*, *an hour*.
+- Use **the** when both people know which one you mean, or when there is only one: *the Sun*.
+- Use **no article** for things in general: *Dogs are loyal. Water is essential.*
+- Time: **at** 6 o'clock, **on** Monday, **in** July or 2027.
+- Place: **at** a point, **on** a surface, **in** an enclosed space.
+- Learn fixed pairs: *good **at**, interested **in**, afraid **of**, depend **on**, different **from**, married **to***.
+## example
+Fill in: "She arrived ___ Tokyo ___ 5 May and stayed ___ an old friend."
+1. Use *in* for a city: arrived **in** Tokyo.
+2. Use *on* for a date: **on** 5 May.
+3. Use *with* for a person: stayed **with** an old friend.
+## watch
+- "Discuss **about** a plan" is wrong. *Discuss* needs no preposition.
+- Say *arrive **at** the station* or *arrive **in** Japan*, never *arrive to*.
+## cards
+a or an: "___ honest man" :: an
+at, on or in: "___ Friday" :: on
+Preposition after "depend" :: on
+## terms
+article | 冠词 | 冠詞
+preposition | 介词 | 前置詞
+## quiz
+? He is very good ___ mathematics.
+= at
+- in
+- on
+- for
+! *Good at* is a fixed pair.
+? We reached ___ island after ___ hour.
+= the / an
+- an / a
+- the / a
+- a / an
+! *Hour* starts with a vowel sound, so use *an*. *Island* also starts with a vowel sound, so *a island* is wrong.
+? The meeting is ___ 3 p.m. ___ Tuesday.
+= at / on
+- on / at
+- in / on
+- at / in
+! Use *at* for a clock time and *on* for a day.
+? Which sentence is correct?
+= Let's discuss the problem.
+- Let's discuss about the problem.
+- Let's discuss on the problem.
+- Let's discuss for the problem.
+! *Discuss* takes an object straight away.
+
+# e-cond | Grammar | Conditionals and modal verbs | 条件句与情态动词 | 仮定法と助動詞 | s o g j
+## notes
+- **Zero:** always true. *If you heat ice, it **melts**.*
+- **First:** likely future. *If it rains, we **will stay** in.*
+- **Second:** unlikely or imagined now. *If I **had** wings, I **would fly**.*
+- **Third:** imagined past. *If she **had studied**, she **would have passed**.*
+- Never put *will* or *would* in the *if* part of these sentences.
+- **Must** shows duty or near certainty, **should** advice, **may / might** possibility, **can't have** near certainty that something did not happen.
+## example
+Complete: "If he (leave) earlier, he would have caught the train."
+1. *Would have caught* shows an imagined past.
+2. So it is the third conditional, with *had* + past participle.
+3. **"If he had left earlier, he would have caught the train."**
+## watch
+- "If I **would** know" is wrong. Say "If I **knew**".
+- *Mustn't* means it is forbidden. *Don't have to* means it is not necessary.
+## cards
+Third conditional pattern :: If + had + past participle, would have + past participle
+"Mustn't" means :: It is not allowed
+Second conditional describes :: Something unlikely or imagined now
+## terms
+conditional | 条件句 | 条件文
+modal verb | 情态动词 | 助動詞
+## quiz
+? If I ___ more time, I would learn the piano.
+= had
+- have
+- would have
+- will have
+! This is imagined now, so use the past form.
+? If they had left on time, they ___ the film.
+= would not have missed
+- will not miss
+- would not miss
+- had not missed
+! The third conditional talks about an imagined past.
+? The lights are off. They ___ out.
+= must have gone
+- mustn't go
+- should go
+- can go
+! It is a near certain conclusion about the past.
+? You ___ wear a tie. It is your choice.
+= don't have to
+- mustn't
+- can't
+- must
+! There is no duty, so it is not necessary.
+
+# e-situ | Writing | Letters, emails and reports | 应用文写作 | 手紙・メール・報告文 | p s o g
+## notes
+- Check **PAC** first: **purpose, audience, context**. They decide your tone.
+- **Formal** (principal, company): full sentences, no slang, *Dear Sir or Madam* with *Yours faithfully*, or *Dear Ms Tan* with *Yours sincerely*.
+- **Informal** (friend, relative): friendly words, short forms, *Best wishes*.
+- Say **why you are writing** in the first paragraph.
+- Cover **every point** in the task, and add a detail of your own to each.
+- End with the **action you want** and a polite closing.
+## example
+Plan an email to your principal suggesting a school garden.
+1. **PAC:** to persuade, principal, formal.
+2. Opening: say who you are and what you suggest.
+3. Body: benefits, cost, who will look after it.
+4. Close: ask for a meeting and thank her. Sign off with **Yours sincerely** and your full name.
+## watch
+- Mixing tones, such as *Hey* to a principal.
+- Copying the notes word for word. **Join and explain** them.
+## cards
+PAC stands for :: Purpose, audience, context
+Dear Ms Tan ends with :: Yours sincerely
+Dear Sir or Madam ends with :: Yours faithfully
+## terms
+formal | 正式的 | 改まった
+audience | 读者对象 | 読み手
+## quiz
+? Which opening suits a letter to a company?
+= I am writing to report a fault with a kettle I bought on 3 May.
+- Hey guys, your kettle is rubbish!
+- What's up? Got a problem here.
+- Hope you're having loads of fun!
+! It is formal and gives the purpose at once.
+? A letter starts "Dear Mr Lim". How should it end?
+= Yours sincerely
+- Yours faithfully
+- Love
+- Cheers
+! Use *Yours sincerely* when you name the person.
+? What should you do with each point given in the task?
+= Include it and add a supporting detail
+- Copy it without change
+- Leave out the difficult ones
+- Put them all in one sentence
+! Marks are given for covering and developing every point.
+
+# e-oral | Speaking | Speaking and oral exams | 口语考试 | スピーキング | p s o g j
+## notes
+- Reading aloud: **pause at punctuation**, stress important words and read at a steady pace.
+- Structure an answer with **PREP: Point, Reason, Example, Point again**.
+- Give a **personal example**. It is easier to say and more interesting.
+- Look at the examiner, speak clearly, and it is fine to **pause and think**.
+- If you do not understand, ask: "**Could you repeat the question, please?**"
+- Practise by **recording yourself** and listening for unclear words.
+## example
+"Do you think students should do volunteer work?" Give a PREP answer.
+1. **Point:** Yes, I think they should.
+2. **Reason:** It teaches them to understand other people's lives.
+3. **Example:** Last year I helped at a care home and learned to be patient.
+4. **Point again:** So I believe every student should try it at least once.
+## watch
+- One-word answers. Always add **because**.
+- Learning a whole speech by heart. It sounds unnatural and may not fit the question.
+## cards
+PREP stands for :: Point, Reason, Example, Point again
+What do you do at a full stop when reading aloud? :: Pause
+How can you hear your own mistakes? :: Record yourself and listen
+## terms
+pronunciation | 发音 | 発音
+fluency | 流利度 | 流暢さ
+## quiz
+? The examiner asks if you like reading. Which answer is best?
+= Yes, because stories help me relax. Last week I finished a mystery novel in two days.
+- Yes.
+- I don't know.
+- Reading is a word with seven letters.
+! It gives a point, a reason and an example.
+? You did not hear the question. What should you do?
+= Politely ask the examiner to repeat it
+- Stay silent
+- Answer a different question
+- Leave the room
+! Asking is normal and does not harm your answer.
+? What makes reading aloud sound natural?
+= Pausing at punctuation and stressing key words
+- Reading as fast as possible
+- Reading every word in the same tone
+- Skipping hard words
+! Pauses and stress help the listener follow the meaning.
+
+# e-argu | Reading | Evaluating arguments | 论证评析 | 議論の評価 | o a i
+## notes
+- Find the **claim**, the **reasons** and the **evidence**. Then find the **assumption** that links them.
+- Test the evidence: is it **relevant, recent, from enough people and from a fair source**?
+- Common flaws: **hasty generalisation**, **false cause**, **attacking the person**, **only two choices**, **slippery slope**.
+- An evaluation needs a **judgement with a reason**, not only "I agree".
+- For an application question, link the writer's idea to **your own society** with a specific example, then say how far it holds.
+## example
+"My uncle smoked and lived to 95, so smoking is not harmful." Evaluate this.
+1. **Claim:** smoking is not harmful. **Evidence:** one man.
+2. **Flaw:** hasty generalisation from a single case.
+3. Large studies of many people show that smoking raises the risk of disease, so the argument is **weak**.
+## watch
+- Summarising the writer instead of **evaluating**.
+- Naming a flaw without explaining **how it weakens** the claim.
+## cards
+An assumption is :: An unstated idea that the argument needs
+Hasty generalisation means :: Drawing a wide conclusion from too few cases
+False cause means :: Assuming that one thing caused another only because it came first or happened together
+## terms
+assumption | 假设 | 前提
+fallacy | 谬误 | 誤謬
+## quiz
+? "Everyone I asked in the gym exercises daily, so most people exercise daily." What is the main flaw?
+= The people asked do not represent everyone
+- It attacks a person
+- It gives only two choices
+- It uses too many people
+! People in a gym are more likely to exercise.
+? "Either we ban phones or grades will collapse." This argument
+= pretends there are only two choices
+- uses a large study
+- gives a counter-argument
+- defines its terms
+! There are other options, such as limited use.
+? Ice cream sales and sunburn rise together, so ice cream causes sunburn. This is
+= a false cause
+- a strong argument
+- an attack on the person
+- a definition
+! Hot, sunny weather explains both.
+? Which is an evaluation?
+= The claim is weak because it rests on one survey from 1998.
+- The writer talks about schools.
+- The article has five paragraphs.
+- The writer says phones are harmful.
+! It gives a judgement with a reason.

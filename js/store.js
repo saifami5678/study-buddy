@@ -2,7 +2,7 @@
 const KEY = 'study-buddy-v1';
 const fresh = () => ({
   v: 1, name: '', tracks: [], subjects: ['math', 'science', 'english', 'humanities'], goal: 10, lang: '', theme: 'auto',
-  exam: null, topics: {}, qs: {}, cards: {}, days: {}, marks: [], mocks: [], chat: [], read: {}, opts: {}, plan: null, myCards: [], micOk: false, taught: [], facts: [],
+  exam: null, topics: {}, qs: {}, cards: {}, days: {}, marks: [], mocks: [], chat: [], read: {}, opts: {}, plan: null, myCards: [], micOk: false, taught: [], facts: [], missed: [],
 });
 let memory = null;
 function read() {

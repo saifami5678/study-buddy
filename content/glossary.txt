@@ -347,3 +347,47 @@ h-econ | price elasticity of demand | how strongly the amount people buy respond
 h-econ | fiscal policy | a government using taxes and spending to influence the economy
 h-econ | monetary policy | a central bank using interest rates, money or the exchange rate to influence the economy
 h-econ | unemployment | when people who want to work cannot find a job
+m-whole | factor | a number that divides exactly into another number
+m-whole | multiple | a number in the times table of another number
+m-whole | place value | what a digit is worth because of its position
+m-whole | order of operations / BODMAS / PEMDAS | the agreed order for a sum: brackets, powers, multiply and divide, then add and subtract
+m-whole | estimate | a sensible rough answer, found by rounding
+m-decP | decimal | a number with a point that separates whole numbers from tenths, hundredths and so on
+m-angP | isosceles triangle | a triangle with two equal sides and two equal angles
+m-angP | equilateral triangle | a triangle with three equal sides and three angles of 60°
+m-angP | parallelogram | a four-sided shape with two pairs of parallel sides
+m-angP | trapezium | a four-sided shape with one pair of parallel sides
+m-angP | right angle | an angle of exactly 90°
+m-graphP | pie chart | a circle cut into slices that show parts of a whole
+m-graphP | line graph | a graph that joins points to show change, usually over time
+s-lightP | shadow | a dark area where an object blocks light
+s-lightP | opaque | letting no light pass through
+s-lightP | transparent | letting most light pass through, so you can see clearly
+s-lightP | translucent | letting only some light pass through
+s-heatP | temperature | how hot or cold something is
+s-heatP | heat | energy that flows from a hotter place to a colder place
+s-heatP | expansion | getting bigger, often because of gaining heat
+s-lifeP | life cycle | the stages a living thing goes through, from young to adult to having young of its own
+s-lifeP | pollination | the movement of pollen from an anther to a stigma
+s-lifeP | fertilisation | a male reproductive cell joining with a female reproductive cell
+s-lifeP | germination | a seed starting to grow into a young plant
+s-lifeP | seed dispersal | the scattering of seeds away from the parent plant
+e-punct | comma splice | two full sentences wrongly joined with only a comma
+e-punct | apostrophe | the mark ' that shows missing letters or belonging
+e-punct | semicolon | the mark ; that joins two closely linked full sentences
+e-prep | article | the words a, an and the
+e-prep | preposition | a word that shows place, time or a link, such as at, on, in or of
+e-cond | conditional sentence | a sentence with an if part and a result part
+e-cond | modal verb | a helping verb such as can, must, should or might
+e-situ | audience | the people you are writing or speaking to
+e-situ | register | how formal or informal your language is
+e-oral | PREP | Point, Reason, Example, Point again: a plan for a spoken answer
+e-oral | fluency | speaking smoothly, without long stops
+e-argu | assumption | an unstated idea that an argument depends on
+e-argu | fallacy | a common mistake in reasoning
+e-argu | hasty generalisation | a wide conclusion drawn from too few cases
+s-bodyP | water-carrying tubes | the tubes in a plant that take water and mineral salts from the roots to the leaves
+s-bodyP | food-carrying tubes | the tubes in a plant that take food from the leaves to all other parts
+s-bodyP | digestive system | the organs that break down food: mouth, gullet, stomach, small intestine and large intestine
+s-bodyP | respiratory system | the nose, windpipe and lungs, which take in oxygen and give out carbon dioxide
+s-bodyP | circulatory system | the heart, blood and blood vessels, which carry substances round the body

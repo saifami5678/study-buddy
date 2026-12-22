@@ -1,0 +1,92 @@
+// A fourth exam, written while version 3 was still training, before any of its answers were seen. Never used in training.
+how do i share 24 sweets if one third are gone | m-frac,m-whole
+mix red and yellow paint 3 to 5 how much red in 40 litres | m-ratio
+two trains leave towards each other when do they meet | m-speed
+how do i get the edge length of a cube from its volume | m-area,m-index
+what is the mean if i know the total | m-word,m-stats
+how do i get rid of the brackets | m-linear
+two apples and one pear cost 5 dollars, one apple and one pear cost 3 | m-simul,m-word
+what does a negative power do | m-index
+the parabola touches the x axis once what does that say | m-quad
+how steep is this line | m-coord
+i know two sides of a right angled triangle, how do i get the last one | m-trig
+two tangents from the same point outside | m-circle
+picking two marbles without putting the first back | m-prob
+when is the median better than the mean | m-stats
+how long until my savings double | m-log,m-seq
+does this series ever stop growing | m-seq
+where does the sine curve reach its top | m-trigf
+how do i know if a turning point is a max or min | m-diff
+area trapped between two curves | m-int
+how do i check if two arrows are at right angles | m-vec
+what is the square root of minus one | m-complex
+how many ways can five friends sit in a row | m-pnc
+heights follow a bell curve what fraction is above average | m-dist
+do i add before i divide | m-whole
+what is 3 tenths plus 4 hundredths | m-decP
+the angles at the bottom of this triangle are equal | m-angP
+how many sticks for the fiftieth shape | m-graphP,m-seq
+where does the puddle go after the rain | s-states
+what eats the grasshopper | s-ecoP
+the bulb does not light up when i press the switch | s-circP,s-elec
+why is it harder to push a box on carpet | s-forceP,s-force
+what do the lungs do | s-bodyP,s-body
+the line on the speed graph slopes down | s-kin
+why do i jerk forward when the bus stops | s-force
+is energy ever used up | s-energy
+why does an ambulance sound different after it passes | s-wave
+what happens to the current if i double the voltage | s-elec
+what keeps satellites up there | s-circ
+how does a coil of wire turn into a magnet | s-em
+why does a balloon shrink in the freezer | s-heat
+why do some atoms fall apart by themselves | s-quant
+why does sodium give away its electron | s-atom
+how do i know which reactant runs out first | s-mole
+what do i get when vinegar meets baking soda | s-acid
+how do they coat a spoon with silver | s-redox
+why does milk go off slower in the fridge | s-equil
+what makes a compound unsaturated | s-org
+why do raisins get fat in water | s-cell
+what happens in my small intestine | s-body,s-bodyP
+do plants breathe at night | s-photo
+can two brown eyed parents have a blue eyed baby | s-gene
+where does the carbon in a dead tree go | s-eco
+why is there no shadow on a cloudy day | s-lightP
+why does the tiled floor feel colder than the rug | s-heatP,s-heat
+how is a frog egg different from a frog | s-lifeP
+should i write has gone or went | e-tense
+everybody is or everybody are | e-sva
+how do i put these two sentences into one | e-join
+how do i work out a word i have never seen | e-vocab
+the question says in your own words | e-comp,e-summ
+i have to cut the passage to 80 words | e-summ
+how do i start an argument essay | e-essay
+how do i make my story exciting | e-narr
+why did the poet repeat this line | e-lit
+does the question mark go before or after the quotation marks | e-punct
+married with or married to | e-prep
+if it will rain or if it rains | e-cond
+how do i write to the town council about rubbish | e-situ
+my mind goes blank when the examiner looks at me | e-oral
+the writer only talked to three people is that enough proof | e-argu,h-source
+can i trust this cartoon from 1940 | h-source
+why did people leave farms for factories | h-indrev
+why did japan copy western armies | h-meiji
+what was the long march | h-china
+how did one shooting start a war in 1914 | h-ww1
+why did hitler attack poland | h-ww2
+why did they build a wall in berlin | h-cold
+why did singapore leave malaysia | h-sg
+why are there volcanoes round the pacific | h-plate
+why does it rain nearly every day in singapore | h-weather
+how does a meander turn into a lake | h-river
+why do people move to big cities | h-pop
+why does the government tax cigarettes | h-econ
+what should i cook tonight | none
+who won the match last night | none
+how do i fix my bicycle chain | none
+recommend me a movie | none
+what is the best phone to buy | none
+how much is a flight to paris | none
+write me a love poem | none
+is my friend angry with me | none

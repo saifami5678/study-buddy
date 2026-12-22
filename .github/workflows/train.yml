@@ -1,0 +1,40 @@
+name: Train the AI
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ai/inbox/*.json']
+permissions:
+  contents: write
+  pages: write
+concurrency: train
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install numpy scipy
+      - name: Add what the app learned
+        run: node ai/improve.mjs
+      - name: Train
+        run: |
+          node ai/make-data.mjs 330000
+          python3 ai/train.py 9
+      - name: Test. Nothing is published if a test fails
+        run: npm test
+      - name: Publish
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          sed -i -E "s/study-buddy-app-[0-9a-z-]+/study-buddy-app-t${{ github.run_number }}/" sw.js
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Train the AI" || exit 0
+          git pull --rebase origin main
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Published to the repository. The website updates with the next change."

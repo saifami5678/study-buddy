@@ -68,3 +68,36 @@ h-weather | why is it always hot in singapore | why does it rain so much in dece
 h-river | why do rivers bend | how do waterfalls move back | why do floods happen | how is sand carried along the beach | how do we stop the sea taking the land | what makes flat land near a river | why do people live near rivers | how is a cliff worn away | why does the river drop mud at the sea | do mangroves protect the coast
 h-pop | why are japanese people getting older | why do people move to other countries | what happens if there are too many old people | why do rich countries have fewer babies | which places are most crowded | how do we compare rich and poor countries | why do slums grow | why is singapore giving money for babies | how many people per square kilometre | where do most people live and why | problems of a big city
 h-econ | why did bubble tea go up in price | what happens when there is a shortage | why does the government tax cigarettes | what do i give up when i choose | who decides the price | why do banks change interest | why is a strong dollar good or bad | why are concert tickets so expensive | what makes a country richer | why do people lose jobs in a recession | if price doubles will people stop buying | why not just print more money
+m-whole | which part of the sum do i do first | how do i round to the nearest ten | what is the 5 worth in this number | is this number even | how do i divide a big number by hand | do i do plus or times first | how do i check my sum quickly | what numbers go into 36 | how do i write a number in words
+m-decP | how many grams in a kilo | where does the point go | which is bigger 0.8 or 0.75 | how do i line up the numbers | how much change will i get | how many cups from the jug | how do i change cm to m | how do i divide by 1000 | what comes after tenths
+m-angP | what do the corners of a triangle add up to | how do i find angle x | what shape has two pairs of parallel sides | how do i use a protractor | why are these two angles the same | is a square a rectangle | what do i do with crossing lines | folded paper angle question | how many lines of symmetry
+m-graphP | how do i read the chart | what is each line on the scale worth | how many dots in the tenth picture | which graph should i draw | how many children chose red | what does the slice stand for | how do i find a rule for the figures | the graph goes flat, what does that mean
+s-lightP | why do i have a shadow | why does the shadow get bigger | how do we see things | does the moon make its own light | why is it dark behind the box | can light go through paper | why can i see through a window | why does a mirror show my face | what shape is the shadow
+s-heatP | why does the soup cool down | why is the metal slide so hot | how does a jacket work | which cup keeps tea hot longer | why does the bridge have gaps | does ice give out cold | what happens to a ball when it is heated | why wrap ice in newspaper | how do i measure how hot something is
+s-lifeP | how does a caterpillar change | how do plants have babies | why do bees visit flowers | how do seeds travel | what does a seed need to grow | which insects have a pupa | what does the flower turn into | how is a chick like a hen | why do coconuts float | why do plants spread their seeds
+e-punct | do i need a comma here | where do speech marks go | when do i use capital letters | is it dogs or dog's | what is that dot and comma together called | how do i write what someone said | one long sentence with commas everywhere | does the full stop go inside | your or you're
+e-prep | is it in monday or on monday | do i need the before school | is it a or an before hour | arrived to or arrived at | what word goes after afraid | when do i leave out the | listen to or listen | is it in the bus or on the bus | which small word goes here
+e-cond | if i was rich or if i were rich | how do i talk about something that never happened | is it would or will | what does could have mean | must or have to | how do i give advice in english | i wish i had or have | sentences with if | can i say if i would
+e-situ | how do i write to my teacher | how do i start an email | how do i sign off | how do i complain politely | how do i write to a company | how do i invite someone | what is the layout of a letter | how do i write an accident report | how do i ask for permission in writing
+e-oral | what do i say to the examiner | i am shy about speaking english | how do i talk for one minute | how do i sound more natural | what if i forget the word | how do i describe a picture out loud | how do i give a longer answer | how do i improve my accent | how do i do a class presentation
+e-argu | is this a good argument | what is wrong with this reasoning | how do i disagree with the writer | how do i answer the application question | how do i find what the author takes for granted | how do i judge the proof | is one example enough | how do i criticise an article fairly | how do i relate the passage to my country
+m-frac | which of these fractions is bigger | how do i tell which slice is larger | reduced by a quarter
+m-ratio | price before it was cut | what did it cost at the start | a jacket is cheaper by a third
+m-speed | how fast was the cyclist | pace of a runner | how quickly someone was going
+m-area | how much soil or sand fills it | how much fits in a round pot | how much water in a pool
+m-word | ages of a parent and a child | sum of two ages | together they have
+m-simul | how do i check my values of x and y | put both numbers back in
+m-trig | height of a tower from the ground | looking up at the top of a tree | how far away is the boat
+m-prob | rolling the same number twice | two in a row | getting it twice
+s-heat | spoon in a hot drink | handle gets hot | pan on a stove
+s-equil | breaking it into bits makes it faster | crushed or whole | dissolve quicker
+s-cell | egg in water swells | things swelling in water | things shrinking in salt
+s-gene | why does he look like his dad | why do brothers look different | features from parents
+s-mole | how many grams should i use | how much of the chemical do i weigh out
+s-force | how do crash barriers work | why do cars crush at the front | how a helmet protects your head
+s-ecoP | what would happen to the birds if the worms went away | the rabbits all die, what next
+s-photo | plant in a cupboard | seedlings without light | why is the plant pale
+h-econ | there is not enough to go round | things get dearer | everything costs more
+h-pop | not enough babies | school closing because of few children | who will look after old people
+h-china | why did the villagers like the red army | how did mao become popular
+e-comp | how do i prove it from the text | point to the line that shows it

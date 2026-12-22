@@ -158,3 +158,49 @@ h-pop | Why do rich countries have low birth rates? | Children cost more to rais
 h-econ | Why do prices rise every year? | Inflation can come from demand growing faster than supply, from higher costs such as oil and wages, or from too much money in the economy. Many central banks aim for about 2% a year.
 h-econ | What happens to price when demand falls? | The demand curve shifts left, so both the price and the quantity sold fall, if supply stays the same.
 h-econ | Why can't a government just print more money? | More money chasing the same goods pushes prices up. Each note then buys less, so people are not richer.
+m-whole | Why do you multiply before you add? | It is an agreed rule, so that everyone gets the same answer. 2 + 3 × 4 means 2 plus three fours, which is 14.
+m-whole | How do you know if a number divides by 3? | Add its digits. If the total divides by 3, so does the number. For 582, 5 + 8 + 2 = 15, so it does.
+m-decP | Why is 0.5 bigger than 0.45? | Compare the tenths first. 0.5 has 5 tenths and 0.45 has only 4 tenths. Writing 0.50 and 0.45 makes it clear.
+m-decP | How do you change metres to centimetres? | Multiply by 100, because each metre has 100 centimetres.
+m-angP | Why do the angles in a triangle add up to 180°? | Draw a line through one corner, parallel to the opposite side. The three angles then fit together along that straight line, which is 180°.
+m-graphP | How do you find the 100th figure in a pattern? | Find the amount added each time, multiply it by 100, then add or subtract the adjustment that makes figure 1 correct.
+s-lightP | Why is my shadow longer in the evening? | The Sun is low in the sky, so your body blocks light at a slant and the shadow stretches further along the ground.
+s-lightP | Why can't we see in a completely dark room? | We see when light enters our eyes. With no light source, nothing is reflected into them.
+s-heatP | Why does a blanket keep you warm? | It traps air, which is a poor conductor of heat, so your body loses heat more slowly. The blanket does not make heat.
+s-heatP | Why are there gaps between railway tracks? | Metal expands on hot days. The gaps give it room, so the tracks do not bend.
+s-lifeP | Why do flowers have bright petals? | Bright colours and scent attract insects and other animals, which carry pollen from flower to flower.
+s-lifeP | What is the difference between pollination and fertilisation? | Pollination is pollen reaching the stigma. Fertilisation comes later, when the male cell joins the female cell inside the ovule.
+s-lifeP | How is a butterfly's life cycle different from a grasshopper's? | A butterfly has four stages with a pupa, and its caterpillar looks nothing like the adult. A grasshopper has three stages, and its young looks like a small adult without full wings.
+e-punct | When do you use its and it's? | Use it's only when you can say "it is" or "it has". Use its for belonging, as in "The cat licked its paw".
+e-punct | When do you use a semicolon? | Use it between two full sentences that are closely linked: "It was late; we went home."
+e-prep | Why do we say an hour but a university? | It depends on the sound and not the letter. Hour starts with a vowel sound, and university starts with a "y" sound.
+e-prep | Which preposition comes after good? | Usually "at" for a skill: good at drawing. Use "for" for a benefit: good for you. Use "with" for handling people or things: good with children.
+e-cond | What is the difference between "if I have" and "if I had"? | "If I have time, I will come" is a real possibility. "If I had time, I would come" means you do not have time.
+e-situ | When do you write Yours sincerely or Yours faithfully? | Use Yours sincerely when you name the person, as in Dear Ms Tan. Use Yours faithfully after Dear Sir or Madam.
+e-oral | How do you stop being nervous in an oral exam? | Practise answers aloud with PREP, breathe out slowly before you start, and remember that a short pause to think is fine.
+e-argu | How do you evaluate an argument? | Find the claim, evidence and hidden assumption, test whether the evidence is relevant and fair, then judge how strong the argument is and say why.
+s-states | Why does sweating cool you down? | Water in sweat needs heat to evaporate. It takes that heat from your skin, so your skin cools.
+s-states | Why does a wet towel dry? | Water at its surface gains heat and evaporates into the air. It dries faster when it is warm, windy and spread out.
+s-force | Why do cars have crumple zones? | They crush slowly in a crash, so the car takes longer to stop. The change in momentum is the same, so the force on the people inside is smaller.
+s-heat | Why does a metal spoon get hot in soup? | Heat is conducted along the metal. Its free electrons and vibrating ions pass the energy quickly from the hot end to the handle.
+s-circ | Why do you feel thrown outwards on a roundabout? | Your body tends to keep moving in a straight line. The seat must push you inwards to turn you, and that feels like being thrown out.
+s-cell | Why does an egg without its shell swell in water? | Its membrane is partially permeable. The water outside has a higher water potential than the inside of the egg, so water enters by osmosis.
+s-equil | Why does a crushed tablet react faster? | Crushing gives a larger surface area, so more particles can collide with the liquid each second.
+s-gene | Why do children look like their parents? | They get half their genes from each parent. Which alleles are dominant, and the mix each child gets, decide whether they look more like one of them.
+s-body | How does digested food get into the blood? | It passes through the thin walls of the villi in the small intestine, by diffusion and active transport, into the capillaries.
+s-photo | Why do plants grow badly in the dark? | Without light they cannot photosynthesise, so they cannot make the glucose that they need to grow.
+s-mole | How many grams of a substance do I need? | Multiply the number of moles you need by its molar mass. For 0.5 mol of sodium chloride, 0.5 × 58.5 = 29.25 g.
+s-ecoP | What happens to hawks if the mice disappear? | Hawks lose a source of food, so their number is likely to fall unless they can eat something else.
+m-trig | How do you find the height of a tall object from an angle? | Measure your distance from its base and the angle up to its top. Then height = distance × tan(angle), plus the height of your eyes.
+m-prob | What is the chance of rolling two sixes in a row? | Each six has a probability of 1/6 and the rolls are independent, so it is 1/6 × 1/6 = 1/36.
+m-word | How do you solve age problems? | The difference between two people's ages never changes. Draw the difference as units, or let one age be x and write an equation.
+h-econ | Why does a shortage make prices rise? | Buyers compete for too few goods, so sellers can charge more. The higher price cuts the amount people want and encourages more supply.
+h-pop | What happens when too few babies are born? | Later there are fewer workers and more old people for each worker. That can mean slower growth, higher taxes and more need for care.
+h-china | How did Mao win support from peasants? | The Communists took land from landlords and gave it to poor farmers, and the Red Army was told to treat villagers well.
+h-cold | How did the Cuban Missile Crisis end? | The USSR agreed to remove its missiles from Cuba. The USA promised not to invade Cuba and secretly agreed to remove its missiles from Turkey.
+h-weather | How do cows add to climate change? | They release methane when they digest food, and methane is a strong greenhouse gas. Forests are also cleared for grazing land.
+s-mole | How do you balance a chemical equation? | Count the atoms of each element on both sides. Put whole numbers in front of the formulas until the counts match, never changing the small numbers inside a formula. Leave oxygen and hydrogen until last. Paste an equation such as H2 + O2 -> H2O and I will balance it.
+h-ww2 | When did the Second World War end and who won? | Germany surrendered on 8 May 1945 and Japan announced its surrender on 15 August 1945, signing it on 2 September. The Allies won, led by the USA, the USSR and Britain.
+h-ww1 | When did the First World War end and who won? | Fighting stopped on 11 November 1918. The Allies won, including France, Britain and the USA, and the Treaty of Versailles was signed in 1919.
+e-sva | When do you use do or does? | Use does with he, she, it or one person or thing, and do with I, you, we and they: "Does she know?" and "Do they know?"
+s-lifeP | Why do plants spread their seeds? | Young plants that grow far apart do not have to compete for light, water, mineral salts and space.
