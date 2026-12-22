@@ -177,7 +177,7 @@ export class Brain {
   }
   fromWeb(text, r, me, need) {
     if (!this.webDict.length) return null; const low = text.toLowerCase(), hit = this.webDict.find((d) => d.re.test(low) && !(me.noweb || []).includes(d.p.title)); if (!hit) return null;
-    const mine = new Set(W.terms(hit.n)), ask = content(text); if (ask.length && ask.filter((w) => mine.has(w)).length / ask.length < need) return null;
+    const mine = new Set(W.terms(hit.n)), ask = content(text.replace(/\b(?:what'?s|wat'?s|who'?s)\b/gi, ' ')); if (ask.length && ask.filter((w) => mine.has(w)).length / ask.length < need) return null;
     const p = hit.p, all = !ask.length || ask.every((w) => mine.has(w)); return { text: all ? p.text : `I cannot answer exactly that, but this is what I know about **${p.names[0]}**.\n\n${p.text}`, web: [{ title: p.title, site: p.site }], topic: BY_ID[p.topic] ? p.topic : undefined, used: [], taught: true };
   }
   recall(text, z, me) {
