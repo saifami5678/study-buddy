@@ -1,1 +1,826 @@
-[]
+[
+ {
+  "ok": null,
+  "topic": "m-trig",
+  "lesson": "Pythagoras and trigonometry",
+  "title": "Mathematics",
+  "names": [
+   "Mathematics",
+   "Mathematical",
+   "Mathemathics",
+   "Mathamatics",
+   "Mathematically"
+  ],
+  "text": "Mathematics is the study of numbers, shapes and patterns. The word comes from Greek μάθημα (máthema), meaning \"science, knowledge, or learning\", and is sometimes shortened to math or maths. It is the study of: Numbers: including how things can be counted.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11098993,
+  "edited": "2026-12-08",
+  "from": "sine rule"
+ },
+ {
+  "ok": null,
+  "topic": "s-bodyP",
+  "lesson": "Plants and human body systems",
+  "title": "Mammal",
+  "names": [
+   "Mammal",
+   "Mammalia",
+   "Mammle",
+   "Mammalian",
+   "Theriimorpha"
+  ],
+  "text": "Mammals are in the class Mammalia. They are a group of vertebrate animals. They have fur or hair and very precise temperature regulation.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11008426,
+  "edited": "2026-09-26",
+  "from": "circulatory system"
+ },
+ {
+  "ok": null,
+  "topic": "m-stats",
+  "lesson": "Averages and spread",
+  "title": "Number",
+  "names": [
+   "Number"
+  ],
+  "text": "A number is a mathematical object used to count, measure, and label: People use symbols to represent numbers; they call them numerals. Common places where numerals are used are for labeling, as in telephone numbers, for ordering, as in serial numbers, or to put a unique identifier, as in an ISBN, a unique number that can identify a book.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11103733,
+  "edited": "2026-12-11",
+  "from": "median"
+ },
+ {
+  "ok": null,
+  "topic": "s-equil",
+  "lesson": "Rates and equilibrium",
+  "title": "Calorimeter",
+  "names": [
+   "Calorimeter"
+  ],
+  "text": "A calorimeter is a tool that measures the amount of thermal energy contained in a substance, or released in a reaction. A commonplace use is to measure heat of combustion.",
+  "site": "simple.wikipedia.org",
+  "version": 10486008,
+  "edited": "2025-08-30",
+  "from": "exothermic reaction"
+ },
+ {
+  "ok": null,
+  "topic": "s-heatP",
+  "lesson": "Heat and temperature",
+  "title": "Energy",
+  "names": [
+   "Energy",
+   "System energy",
+   "Energies",
+   "Transfer energy"
+  ],
+  "text": "Energy can mean various things: In physics, energy is a property of matter and space. It can be transferred between objects. It can be converted in its form.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10798167,
+  "edited": "2026-03-28",
+  "from": "heat"
+ },
+ {
+  "ok": null,
+  "topic": "s-heat",
+  "lesson": "Heat and gases",
+  "title": "Material",
+  "names": [
+   "Material"
+  ],
+  "text": "Material is what everything that you can touch is made of. Even material that is too small to touch, is called material. We use materials to make things.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11095398,
+  "edited": "2026-12-04",
+  "from": "radiation"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Lion",
+  "names": [
+   "Lion",
+   "Panthera leo",
+   "Lioness",
+   "Congo lion",
+   "Panthera leo melanochaita"
+  ],
+  "text": "The lion (Panthera leo) is a large mammal of the Felidae (cat) family. Some large males weigh over 250 kg (550 lb). Today, wild lions live in sub-Saharan Africa and western India.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11083248,
+  "edited": "2026-11-24",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "m-trig",
+  "lesson": "Pythagoras and trigonometry",
+  "title": "Theorem",
+  "names": [
+   "Theorem",
+   "Mathematical theorem"
+  ],
+  "text": "A theorem is a proven idea in mathematics. Theorems are proved using logic and other theorems that have already been proved. A minor theorem that one must prove to prove a major theorem is called a lemma.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11105423,
+  "edited": "2026-12-13",
+  "from": "sine rule"
+ },
+ {
+  "ok": null,
+  "topic": "m-stats",
+  "lesson": "Averages and spread",
+  "title": "Even number",
+  "names": [
+   "Even number"
+  ],
+  "text": "An even number is an integer that can be divided by two and remain an integer or has no not real remainder. For example, 16 is an even number, because 16÷2=8, and 8 is an integer. An even number may be either a negative integer like -16, a positive integer like 20, or zero.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10826093,
+  "edited": "2026-04-20",
+  "from": "median"
+ },
+ {
+  "ok": null,
+  "topic": "s-cell",
+  "lesson": "Cells, transport and enzymes",
+  "title": "Solution (chemistry)",
+  "names": [
+   "Solution",
+   "Solute"
+  ],
+  "text": "In chemistry, a solution is a homogeneous mixture of two or more substances. The substances that are dissolved are called solutes. The substance the solutes are dissolved in is called the solvent.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10997032,
+  "edited": "2026-09-15",
+  "from": "osmosis"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Autotroph",
+  "names": [
+   "Autotroph"
+  ],
+  "text": "An autotroph is an organism that makes organic compounds from simple molecules.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 8916053,
+  "edited": "2023-07-02",
+  "from": "producer"
+ },
+ {
+  "ok": null,
+  "topic": "s-force",
+  "lesson": "Forces and Newton's laws",
+  "title": "Physical object",
+  "names": [
+   "Physical object",
+   "Physical body"
+  ],
+  "text": "In physics, a physical object (or body) is a collection of masses, which you look at as one object only. It applies to both living and non-living things. A human's and animal's physical body is made up of organs and tissues.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10589037,
+  "edited": "2025-10-24",
+  "from": "resultant force"
+ },
+ {
+  "ok": null,
+  "topic": "s-heat",
+  "lesson": "Heat and gases",
+  "title": "Beta particle",
+  "names": [
+   "Beta particle",
+   "Beta Radiation"
+  ],
+  "text": "Beta particles are electrons or positrons emitted by some radioactive nuclei such as potassium-40 or carbon-14 (which becomes nitrogen-14). The beta particles emitted are a form of ionizing radiation sometimes called beta rays. Henri Becquerel and Ernest Rutherford discovered beta rays in the 1890s.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 8472671,
+  "edited": "2022-10-05",
+  "from": "radiation"
+ },
+ {
+  "ok": null,
+  "topic": "s-equil",
+  "lesson": "Rates and equilibrium",
+  "title": "Calcium oxide",
+  "names": [
+   "Calcium oxide",
+   "Quicklime"
+  ],
+  "text": "Calcium oxide is a chemical compound of calcium and oxygen. Its chemical formula is CaO. It is known as quicklime.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10759035,
+  "edited": "2026-02-21",
+  "from": "exothermic reaction"
+ },
+ {
+  "ok": null,
+  "topic": "s-cell",
+  "lesson": "Cells, transport and enzymes",
+  "title": "Molar concentration",
+  "names": [
+   "Molar concentration",
+   "Molarity"
+  ],
+  "text": "Molar concentration, or molarity, or simply concentration, is a term in chemistry, and its physical chemistry branch. It measures the moles of solute in a given volume of a solution or mixture.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10354689,
+  "edited": "2025-06-26",
+  "from": "osmosis"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Circle",
+  "names": [
+   "Circle",
+   "Circular"
+  ],
+  "text": "A circle is a round, two-dimensional shape. All points on the edge of the circle are at the same distance from the center. The point on the side.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10839423,
+  "edited": "2026-04-30",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-heat",
+  "lesson": "Heat and gases",
+  "title": "Physics",
+  "names": [
+   "Physics",
+   "Hard Science",
+   "Physical science",
+   "Theoretical physicist",
+   "Theoretical physics"
+  ],
+  "text": "Physics is the science of how things move in space and time and how the universe works. It studies matter and forces. The word physics comes from the Greek word ἡ φύσις or physis meaning “nature”.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10979726,
+  "edited": "2026-08-31",
+  "from": "radiation"
+ },
+ {
+  "ok": null,
+  "topic": "m-stats",
+  "lesson": "Averages and spread",
+  "title": "Ordinal number",
+  "names": [
+   "Ordinal number"
+  ],
+  "text": "Ordinal numbers (or ordinals) are numbers that show something's order, for example: 1th, 2th, 3th, 4th, 5th. Suppose a person has 5 different T-shirts, and then lays them in front of the person, from left to right. At the far left, there is the red T-shirt.",
+  "site": "simple.wikipedia.org",
+  "version": 10833987,
+  "edited": "2026-04-26",
+  "from": "median"
+ },
+ {
+  "ok": null,
+  "topic": "h-plate",
+  "lesson": "Plate tectonics and earthquakes",
+  "title": "Seattle",
+  "names": [
+   "Seattle"
+  ],
+  "text": "Seattle ( see-AT-əl) is the largest city in the U.S. state of Washington. It is the home of the Space Needle and a monorail, both of which were built for the 1962 World's Fair. It is also the American headquarters of Microsoft, Starbucks coffee, Boeing, Amazon.com and Nordstrom.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10914896,
+  "edited": "2026-07-09",
+  "from": "subduction"
+ },
+ {
+  "ok": null,
+  "topic": "h-plate",
+  "lesson": "Plate tectonics and earthquakes",
+  "title": "Washington (state)",
+  "names": [
+   "Washington",
+   "Washington state",
+   "State of Washington"
+  ],
+  "text": "Washington, officially the State of Washington, is a state in the Pacific Northwest region of the United States. It is north of Oregon, west of Idaho, east of the Pacific Ocean, and south of British Columbia. (British Columbia is part of Canada.) There are more than 7,000,000 people in Washington.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11045961,
+  "edited": "2026-10-29",
+  "from": "subduction"
+ },
+ {
+  "ok": null,
+  "topic": "s-heat",
+  "lesson": "Heat and gases",
+  "title": "Particle",
+  "names": [
+   "Particle"
+  ],
+  "text": "A particle is a tiny bit of matter that makes up everything in the universe. In particle physics, an elementary particle is a particle which cannot be split up into smaller pieces. There are many different types of particles, with different particle sizes and properties.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10872097,
+  "edited": "2026-05-27",
+  "from": "radiation"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Crocodile",
+  "names": [
+   "Crocodile",
+   "Crocodylidae",
+   "Crocodylus"
+  ],
+  "text": "A crocodile is a large amphibious reptile. It lives mostly in large tropical rivers, where it is an ambush predator. The Crocodylia is an order of mostly large, predatory, semiaquatic reptiles.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11095223,
+  "edited": "2026-12-03",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Approximation",
+  "names": [
+   "Approximation",
+   "Approximated",
+   "Approximate",
+   "Approximating",
+   "Approximately"
+  ],
+  "text": "An approximation is a version of a piece of information that doesn't describe it exactly, but is close enough to be used. An approximation may be used either when the exact piece of information is not known, or when it's too long or complicated and people need something simpler. The most common simple adjective for an approximation is \"about\".",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10786376,
+  "edited": "2026-03-18",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "m-stats",
+  "lesson": "Averages and spread",
+  "title": "Odd number",
+  "names": [
+   "Odd number",
+   "Uneven number"
+  ],
+  "text": "An odd number is an integer when divided by two, either leaves a remainder or the result is a fraction. One is the first odd positive number. Some examples of odd numbers are 1, 3, 5, 7, 9, and 11.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10959730,
+  "edited": "2026-08-11",
+  "from": "median"
+ },
+ {
+  "ok": null,
+  "topic": "s-heat",
+  "lesson": "Heat and gases",
+  "title": "Particle physics",
+  "names": [
+   "Particle physics"
+  ],
+  "text": "Particle physics is a branch of physics that studies tiny pieces of elements, known as particles. These particles are extremely small pieces that build up the world around us. They are best described in the language of math: calculus, the imaginary number, and group theory (which describes symmetry).",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11087522,
+  "edited": "2026-11-27",
+  "from": "radiation"
+ },
+ {
+  "ok": null,
+  "topic": "s-cell",
+  "lesson": "Cells, transport and enzymes",
+  "title": "Solvent",
+  "names": [
+   "Solvent"
+  ],
+  "text": "A solvent is a substance that becomes a solution by dissolving a solid, liquid, or gaseous solute. A solvent is usually a liquid, but can also be a solid or gas. The most common solvent in everyday life is water.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 9850604,
+  "edited": "2024-10-27",
+  "from": "osmosis"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Nashville Predators",
+  "names": [
+   "Nashville Predators"
+  ],
+  "text": "The Nashville Predators are a professional ice hockey team based in Nashville, Tennessee. They play in the National Hockey League (NHL). Their name is sometimes shortened to the \"Preds.\"",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11073177,
+  "edited": "2026-11-16",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "s-heatP",
+  "lesson": "Heat and temperature",
+  "title": "Thermodynamic system",
+  "names": [
+   "Thermodynamic system"
+  ],
+  "text": "In thermodynamics, a thermodynamic system, originally called a working substance, is defined as that part of the universe that is under consideration. It may be a closed system or not.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10934933,
+  "edited": "2026-07-25",
+  "from": "heat"
+ },
+ {
+  "ok": null,
+  "topic": "s-heatP",
+  "lesson": "Heat and temperature",
+  "title": "Thermodynamic equilibrium",
+  "names": [
+   "Thermodynamic equilibrium",
+   "Thermal equilibrium"
+  ],
+  "text": "In thermodynamics, a thermodynamic system is said to be in thermodynamic equilibrium when it is in thermal equilibrium, mechanical equilibrium, radiative equilibrium, and chemical equilibrium.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10244196,
+  "edited": "2025-05-08",
+  "from": "heat"
+ },
+ {
+  "ok": null,
+  "topic": "m-stats",
+  "lesson": "Averages and spread",
+  "title": "Probability theory",
+  "names": [
+   "Probability theory"
+  ],
+  "text": "Probability theory is the part of mathematics that studies random situations. Probability theory usually studies random events, random variables, stochastic processes, and non-deterministic events (events that do not follow a simple pattern). Tossing a coin, winning the lottery, or rolling a die are random events.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10974786,
+  "edited": "2026-08-26",
+  "from": "median"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "African buffalo",
+  "names": [
+   "African buffalo",
+   "Cape Buffalo",
+   "Syncerus caffer"
+  ],
+  "text": "The African buffalo (Syncerus caffer), is a bovine (cloven hoofed animal). It is also known as the Cape buffalo. They are not closely related to other bovines.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10987837,
+  "edited": "2026-09-07",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Catenary",
+  "names": [
+   "Catenary",
+   "Chainette",
+   "Alysoid"
+  ],
+  "text": "A catenary is a type of curve. An ideal chain hanging between two supports and acted on by a uniform gravitational force makes the shape of a catenary. (An ideal chain is one that can bend perfectly, cannot be stretched and has the same density throughout.) The supports can be at different heights and the shape will still be a catenary.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 9168779,
+  "edited": "2023-11-03",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-heatP",
+  "lesson": "Heat and temperature",
+  "title": "Photosphere",
+  "names": [
+   "Photosphere"
+  ],
+  "text": "A photosphere is a layer of stars from which light is radiated. It is the deepest region of a star that is transparent to photons of certain wavelengths.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10682380,
+  "edited": "2025-12-20",
+  "from": "heat"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Apollonius of Perga",
+  "names": [
+   "Apollonius of Perga"
+  ],
+  "text": "Apollonius of Pergaeus was an ancient Greek astronomer and mathematician, well-known for his works related to conics. His innovative methods and terminology, especially in the field of conics, influenced many later scholars including Ptolemaeus, Francesco Maurolico, Johannes Kepler, Isaac Newton, and René Descartes.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10269631,
+  "edited": "2025-05-19",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-heat",
+  "lesson": "Heat and gases",
+  "title": "Sound",
+  "names": [
+   "Sound",
+   "Sonic energy"
+  ],
+  "text": "Sound can also mean a body of water, like a bay or channel. Sound is caused by waves of pressure called sound waves. It can be heard when it goes through a medium to the ear.",
+  "site": "simple.wikipedia.org",
+  "version": 10921598,
+  "edited": "2026-07-15",
+  "from": "radiation"
+ },
+ {
+  "ok": null,
+  "topic": "s-heat",
+  "lesson": "Heat and gases",
+  "title": "Light",
+  "names": [
+   "Light",
+   "Visible light"
+  ],
+  "text": "Light is a form of electromagnetic radiation. It is natural agent that stimulates sight and makes things easier to see. Light is the opposite of darkness Light has a wavelength.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11102168,
+  "edited": "2026-12-10",
+  "from": "radiation"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Plane (mathematics)",
+  "names": [
+   "Plane"
+  ],
+  "text": "A plane is a perfectly flat surface extending in all directions. It can be thought of as the ceiling of a room, only extended into all directions infinitely. A plane has two dimensions: length and width.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11037906,
+  "edited": "2026-10-22",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "National Hockey League",
+  "names": [
+   "National Hockey League",
+   "NHL teams"
+  ],
+  "text": "The National Hockey League or NHL, is the highest-level professional ice hockey league in the world. It has 32 teams - 7 from Canada and 25 from the United States. The championship trophy is the Stanley Cup.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11038329,
+  "edited": "2026-10-22",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Shark",
+  "names": [
+   "Shark",
+   "Selachimorpha",
+   "Selachian",
+   "Selachii"
+  ],
+  "text": "Sharks are a superorder of fish. This superorder is also known by its scientific name Selachimorpha. Like other Chondrichthyes, sharks have skeletons made of cartilage instead of bone.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10887500,
+  "edited": "2026-06-14",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Constant",
+  "names": [
+   "Constant"
+  ],
+  "text": "A constant is something that does not change. Constants (numbers) are used in maths and computer programming.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10476913,
+  "edited": "2025-08-25",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Wolf",
+  "names": [
+   "Wolf",
+   "Canis lupus",
+   "Gray Wolf",
+   "Grey Wolf",
+   "Timber wolf"
+  ],
+  "text": "The wolf (Canis lupus) is a wild dog of the order Carnivora. It is sometimes called the grey wolf. It is the ancestor of the domestic dog.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10972266,
+  "edited": "2026-08-24",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Spider",
+  "names": [
+   "Spider",
+   "Araneae"
+  ],
+  "text": "Spiders (class Arachnida, order Araneae) are air-breathing arthropods. They have eight legs, and mouthparts (chelicerae) with fangs that inject venom. Most make silk.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11105206,
+  "edited": "2026-12-13",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Surface",
+  "names": [
+   "Surface"
+  ],
+  "text": "A surface is the outer part of something. Most surfaces have a width and a length, but no depth. Surfaces are studied in geometry.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 7505360,
+  "edited": "2021-05-03",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "St. Louis",
+  "names": [
+   "St. Louis",
+   "Gateway City"
+  ],
+  "text": "St. Louis is a large and major city in the U.S. state of Missouri. It is by the Mississippi River. It was founded by the French.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 11057190,
+  "edited": "2026-11-07",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Killer whale",
+  "names": [
+   "Killer whale",
+   "Orcas",
+   "Orcinus orca"
+  ],
+  "text": "Killer whales, or Orcas (Orcinus orca) is a toothed whale and largest dolphin. They have black skin with white patches. They are found in all the world's oceans, from the cold of the Arctic to the tropical seas.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10940754,
+  "edited": "2026-07-26",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Parallel (geometry)",
+  "names": [
+   "Parallel"
+  ],
+  "text": "Parallel is a term in geometry and in everyday life that refers to a property of lines or planes. Parallel lines or planes are next to each other, but never touch each other. This means they never intersect at any point.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 9025394,
+  "edited": "2023-08-26",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Lobster",
+  "names": [
+   "Lobster",
+   "Nephorpidae",
+   "Homaridae",
+   "Nephropidae"
+  ],
+  "text": "Lobsters are large crustaceans that live in the sea. They form the family of Nephropidae, which is sometimes also called Homaridae. People make a lot of money from catching lobsters and selling them to make seafood.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10410600,
+  "edited": "2025-07-22",
+  "from": "predator"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Fountain",
+  "names": [
+   "Fountain"
+  ],
+  "text": "A Fountain is an arrangement, usually made by man; in it, the water from a source is captured in some way. Most often, it is used to fill a basin of some kind. Sometimes there are many basins, and water runs from one into the next.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10105921,
+  "edited": "2025-02-27",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-heat",
+  "lesson": "Heat and gases",
+  "title": "Seismology",
+  "names": [
+   "Seismology",
+   "Seismologist",
+   "Seismic"
+  ],
+  "text": "Seismology is the study of what is under the surface of the Earth by measuring vibrations on the Earth's surface. A person who does this is called a seismologist. It is part of the science of geophysics, which studies the physics of the processes that formed the Earth and other planets.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 9037819,
+  "edited": "2023-09-01",
+  "from": "radiation"
+ },
+ {
+  "ok": null,
+  "topic": "m-quad",
+  "lesson": "Quadratics",
+  "title": "Gateway Arch",
+  "names": [
+   "Gateway Arch"
+  ],
+  "text": "The Gateway Arch is a metal structure in St. Louis, Missouri that stands 630 feet (190 m). An elevator allows people to go to the top of it. Each year, about 4 million people visit the Gateway Arch.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 9886399,
+  "edited": "2024-11-16",
+  "from": "parabola"
+ },
+ {
+  "ok": null,
+  "topic": "s-ecoP",
+  "lesson": "Food chains and living together",
+  "title": "Python molurus",
+  "names": [
+   "Python molurus",
+   "Indian python",
+   "Black-tailed python",
+   "Indian rock python"
+  ],
+  "text": "Python molurus is a large nonvenomous python species. It is found in many tropic and subtropic areas of South Asia and Southeast Asia. It has various common names: Indian python, black-tailed python and Indian rock python.",
+  "site": "simple.wikipedia.org",
+  "doubt": true,
+  "version": 10539742,
+  "edited": "2025-09-28",
+  "from": "predator"
+ }
+]
