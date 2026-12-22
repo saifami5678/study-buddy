@@ -68,7 +68,7 @@ export class Brain {
     const note = me.notes?.length ? this.inNotes(text, me) : null;
     const lost = !alone && !r.taught && !r.found.length && (!T || (own.length && own.every((w) => !this.known(w)) && r.topic.p < 0.6) || (r.topics.find((t) => t.id === 'none').p > 0.35 && (best?.s || 0) < 0.6) || ((proof?.s || 0) < 0.45 && own.length > 1 && r.topic.p < 0.33)); if (lost || !BY_ID[T]) return out(note || (!F && this.fromWeb(text, r, me, 0.5)) || this.unknown(text, r, me));
     if (note && note.score > 0.62 && !r.found.length && r.topic.p < 0.75) return out(note);
-    const a = this.compose(k, T, text, r, me, alone); const sure = strong || alone; if (!sure) a.guess = true, a.text = `I am not certain, but this looks like **${BY_ID[T].title}**.\n\n${a.text}`; if (!sure || (r.topic.p < 0.5 && !r.taught && !alone && !r.found.length)) a.alts = r.topics.filter((t) => t.id !== 'none' && t.id !== T).slice(0, 3).map((t) => t.id);
+    const sure = strong || alone; if (!sure && !F) { const w = this.fromWeb(text, r, me, 0.5); if (w) { if (!w.topic) c.topic = undefined; return out(w); } } const a = this.compose(k, T, text, r, me, alone); if (!sure) a.guess = true, a.text = `I am not certain, but this looks like **${BY_ID[T].title}**.\n\n${a.text}`; if (!sure || (r.topic.p < 0.5 && !r.taught && !alone && !r.found.length)) a.alts = r.topics.filter((t) => t.id !== 'none' && t.id !== T).slice(0, 3).map((t) => t.id);
     if (note && !a.made) { a.text += `\n\n**From your notes, ${note.title}:** ${note.quote}`; a.notes = [note.title]; } a.topic = T; return out(a);
   }
   // Facts that match the question vote for their topic
@@ -178,7 +178,7 @@ export class Brain {
   fromWeb(text, r, me, need) {
     if (!this.webDict.length) return null; const low = text.toLowerCase(), hit = this.webDict.find((d) => d.re.test(low) && !(me.noweb || []).includes(d.p.title)); if (!hit) return null;
     const mine = new Set(W.terms(hit.n)), ask = content(text); if (ask.length && ask.filter((w) => mine.has(w)).length / ask.length < need) return null;
-    const p = hit.p; return { text: p.text, web: [{ title: p.title, site: p.site }], topic: BY_ID[p.topic] ? p.topic : undefined, used: [], taught: true };
+    const p = hit.p, all = !ask.length || ask.every((w) => mine.has(w)); return { text: all ? p.text : `I cannot answer exactly that, but this is what I know about **${p.names[0]}**.\n\n${p.text}`, web: [{ title: p.title, site: p.site }], topic: BY_ID[p.topic] ? p.topic : undefined, used: [], taught: true };
   }
   recall(text, z, me) {
     const q = [...new Set(W.terms(text))]; if (!q.length) return null; let best = null;

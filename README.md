@@ -38,7 +38,8 @@ Study Buddy's AI was built from scratch for this app. It uses no other company's
 1. **A neural network** (1.9 million numbers, 1.9 MB) reads the question and works out the topic and the kind of request. It started from random numbers and was trained on 330,000 practice questions made from the lessons and phrase lists in this repository. The training code uses only numpy, with the gradients written out by hand: [`ai/train.py`](ai/train.py).
 2. **It finds the answer** in the lessons, the glossary, a bank of common questions or the learner's notes. It does not generate sentences, so it does not invent facts. A conversation layer ([`js/brain/talk.js`](js/brain/talk.js)) follows up on offers, answers two questions at once, remembers what the chat covered and puts things another way when a question is repeated.
 3. **It works problems out exactly** with its own algebra system and formula solver: equations, calculus, statistics, chemistry equations, physics formulas and more.
-4. **It learns on the device** when the learner corrects a topic or teaches it an answer.
+4. **It learns from open sites.** Each week it collects facts from Wikipedia. They are checked, trained on and published only if the tests hold. The tutor shows the source and licence.
+5. **It learns on the device** when the learner corrects a topic or teaches it an answer.
 
 **How good is it?** These are the scores on questions that were written by hand and never used in training.
 
@@ -74,6 +75,7 @@ node tests/check.mjs            # checks every lesson and answer key
 | Part | Licence |
 | --- | --- |
 | KaTeX (`lib/katex`) | MIT |
+| Facts from Wikipedia (`content/web.txt`), shortened and edited, by the contributors of each page listed there | CC BY-SA 4.0 |
 | Tesseract.js and language data, only for reading photos (`lib/ocr`) | Apache 2.0 |
 | PDF.js (`lib/pdf`) | Apache 2.0 |
 | Atkinson Hyperlegible Next, Klee One (`fonts`) | SIL Open Font License |

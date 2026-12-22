@@ -19,6 +19,18 @@ Four things make it better. The first two need no programming.
 
 You can also start the job by hand: **Actions → Train the AI → Run workflow**. If it says it may not write to the repository, open **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**.
 
+## How it trains itself
+
+1. Every Monday the **Look for new facts** job asks the sites in [`web/sources.json`](web/sources.json) for up to 100 pages. It starts from the glossary and from [`unanswered.txt`](unanswered.txt), and saves suggestions in [`web/pending.json`](web/pending.json). Nothing in that file is used yet.
+2. Every suggestion is checked: `"ok": true` or `"ok": false` with a `"why"`. Then `node ai/web.mjs approve` moves it to `web/approved.txt` or `web/blocked.txt`.
+3. A new `approved.txt` starts the **Train the AI** job. It publishes only if every test passes and the exam scores hold.
+
+**Only openly licensed sites belong in `sources.json`**, and the collector works only with sites that run MediaWiki. Facts from Wikipedia are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): the app must show the page, a link and the licence, and `content/web.txt` keeps that licence. OpenStax is left out, because its books may not be used commercially or for training large language models without permission.
+
+### How to check a batch
+
+Refuse a suggestion if it is wrong, unclear, badly written, about a living person, unsuitable for children, or no use for studying. Refuse it if a lesson already explains it better. Otherwise fix the `topic` (a lesson id, or `general`), delete odd `names`, and shorten `text`. Items with `"doubt": true` need the most care with the topic. When unsure, refuse.
+
 ## On a computer
 
 ```
